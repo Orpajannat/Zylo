@@ -1,0 +1,4 @@
+Tool: built-in image_gen (imagegen skill)
+Asset: public/image/hero-bg.webp
+
+Use case: ads-marketing. Asset type: background image for a data management company website hero. A very subtle, elegant abstract data network on an almost-white light gray background, whisper-faint ice blue curved connection lines and a few tiny cyan nodes confined to the far left lower corner and far right upper corner, soft pale blue flowing wave contours at the edges. Keep the large central 80 percent of the image empty near-white so navy heading text and a white contact form will be readable. Flat clean corporate visual, airy, quiet, minimal contrast, no busy texture, no dark areas, no words, no letters, no logos, no charts or UI elements. Wide landscape composition about 2.2:1. The image should read as pale gray at a glance, with only subtle data motif detail.

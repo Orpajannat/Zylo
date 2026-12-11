@@ -1,0 +1,1508 @@
+{
+  "results": [
+    {
+      "popup": "320x568",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 16,
+        "right": 304,
+        "top": 288,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "documentWidth": 320,
+      "tiles": [
+        {
+          "width": 288,
+          "contentWidth": 288,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 288,
+          "contentWidth": 288,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 288,
+          "contentWidth": 288,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 288,
+          "contentWidth": 288,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 288,
+          "contentWidth": 288,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 288,
+          "contentWidth": 288,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "360x640",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 16,
+        "right": 344,
+        "top": 360,
+        "bottom": 624
+      },
+      "viewport": [
+        360,
+        640
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "documentWidth": 360,
+      "tiles": [
+        {
+          "width": 328,
+          "contentWidth": 328,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 328,
+          "contentWidth": 328,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 328,
+          "contentWidth": 328,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 328,
+          "contentWidth": 328,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 328,
+          "contentWidth": 328,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 328,
+          "contentWidth": 328,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "375x667",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 16,
+        "right": 359,
+        "top": 387,
+        "bottom": 651
+      },
+      "viewport": [
+        375,
+        667
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        375,
+        667
+      ],
+      "documentWidth": 375,
+      "tiles": [
+        {
+          "width": 343,
+          "contentWidth": 343,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 343,
+          "contentWidth": 343,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 343,
+          "contentWidth": 343,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 343,
+          "contentWidth": 343,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 343,
+          "contentWidth": 343,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 343,
+          "contentWidth": 343,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "390x844",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 19,
+        "right": 371,
+        "top": 564,
+        "bottom": 828
+      },
+      "viewport": [
+        390,
+        844
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "documentWidth": 390,
+      "tiles": [
+        {
+          "width": 358,
+          "contentWidth": 358,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 358,
+          "contentWidth": 358,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 358,
+          "contentWidth": 358,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 358,
+          "contentWidth": 358,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 358,
+          "contentWidth": 358,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 358,
+          "contentWidth": 358,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "430x932",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 39,
+        "right": 391,
+        "top": 652,
+        "bottom": 916
+      },
+      "viewport": [
+        430,
+        932
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "documentWidth": 430,
+      "tiles": [
+        {
+          "width": 398,
+          "contentWidth": 398,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 398,
+          "contentWidth": 398,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 398,
+          "contentWidth": 398,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 398,
+          "contentWidth": 398,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 398,
+          "contentWidth": 398,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 398,
+          "contentWidth": 398,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "568x320",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 108,
+        "right": 460,
+        "top": 40,
+        "bottom": 304
+      },
+      "viewport": [
+        568,
+        320
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        568,
+        320
+      ],
+      "documentWidth": 568,
+      "tiles": [
+        {
+          "width": 536,
+          "contentWidth": 536,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 536,
+          "contentWidth": 536,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 536,
+          "contentWidth": 536,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 536,
+          "contentWidth": 536,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 536,
+          "contentWidth": 536,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 536,
+          "contentWidth": 536,
+          "height": 320,
+          "contentHeight": 320,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "844x390",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 430,
+        "right": 782,
+        "top": 16,
+        "bottom": 288
+      },
+      "viewport": [
+        844,
+        390
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "documentWidth": 844,
+      "tiles": [
+        {
+          "width": 720,
+          "contentWidth": 720,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 350,
+          "contentWidth": 350,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 350,
+          "contentWidth": 350,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 350,
+          "contentWidth": 350,
+          "height": 352,
+          "contentHeight": 352,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 350,
+          "contentWidth": 350,
+          "height": 352,
+          "contentHeight": 352,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 720,
+          "contentWidth": 720,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "768x1024",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 392,
+        "right": 744,
+        "top": 578,
+        "bottom": 850
+      },
+      "viewport": [
+        768,
+        1024
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "documentWidth": 768,
+      "tiles": [
+        {
+          "width": 720,
+          "contentWidth": 720,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 350,
+          "contentWidth": 350,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 350,
+          "contentWidth": 350,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 350,
+          "contentWidth": 350,
+          "height": 352,
+          "contentHeight": 352,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 350,
+          "contentWidth": 350,
+          "height": 352,
+          "contentHeight": 352,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 720,
+          "contentWidth": 720,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "1024x768",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 316,
+        "right": 668,
+        "top": 450,
+        "bottom": 722
+      },
+      "viewport": [
+        1024,
+        768
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "documentWidth": 1024,
+      "tiles": [
+        {
+          "width": 644,
+          "contentWidth": 644,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 312,
+          "contentWidth": 312,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 312,
+          "contentWidth": 312,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 312,
+          "contentWidth": 312,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 312,
+          "contentWidth": 312,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 976,
+          "contentWidth": 976,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "1280x600",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 855,
+        "right": 1207,
+        "top": 16,
+        "bottom": 288
+      },
+      "viewport": [
+        1280,
+        600
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        1280,
+        600
+      ],
+      "documentWidth": 1280,
+      "tiles": [
+        {
+          "width": 815,
+          "contentWidth": 815,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 1232,
+          "contentWidth": 1232,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "1280x720",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 855,
+        "right": 1207,
+        "top": 16,
+        "bottom": 288
+      },
+      "viewport": [
+        1280,
+        720
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "documentWidth": 1280,
+      "tiles": [
+        {
+          "width": 815,
+          "contentWidth": 815,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 1232,
+          "contentWidth": 1232,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "1440x900",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 935,
+        "right": 1287,
+        "top": 107,
+        "bottom": 379
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "documentWidth": 1440,
+      "tiles": [
+        {
+          "width": 815,
+          "contentWidth": 815,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 397,
+          "contentWidth": 397,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 1232,
+          "contentWidth": 1232,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "1920x1080",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 1217,
+        "right": 1569,
+        "top": 196,
+        "bottom": 468
+      },
+      "viewport": [
+        1920,
+        1080
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "documentWidth": 1920,
+      "tiles": [
+        {
+          "width": 985,
+          "contentWidth": 985,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 483,
+          "contentWidth": 483,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 483,
+          "contentWidth": 483,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 483,
+          "contentWidth": 483,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 483,
+          "contentWidth": 483,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 1488,
+          "contentWidth": 1488,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "2560x1440",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 1537,
+        "right": 1889,
+        "top": 376,
+        "bottom": 648
+      },
+      "viewport": [
+        2560,
+        1440
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "documentWidth": 2560,
+      "tiles": [
+        {
+          "width": 985,
+          "contentWidth": 985,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 483,
+          "contentWidth": 483,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 483,
+          "contentWidth": 483,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 483,
+          "contentWidth": 483,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 483,
+          "contentWidth": 483,
+          "height": 366,
+          "contentHeight": 366,
+          "graphicOverlapsText": false,
+          "clipped": false
+        },
+        {
+          "width": 1488,
+          "contentWidth": 1488,
+          "height": 398,
+          "contentHeight": 398,
+          "graphicOverlapsText": false,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "popup": "benefit 0 at 1440",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 935,
+        "right": 1287,
+        "top": 107,
+        "bottom": 379
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "benefit 1 at 1440",
+      "title": "Dedicated Team",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 571,
+        "right": 923,
+        "top": 107,
+        "bottom": 379
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "benefit 2 at 1440",
+      "title": "Proven Results",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 517,
+        "right": 869,
+        "top": 524,
+        "bottom": 772
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "benefit 3 at 1440",
+      "title": "Data Security",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 935,
+        "right": 1287,
+        "top": 524,
+        "bottom": 796
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "benefit 4 at 1440",
+      "title": "24/7 Support",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 571,
+        "right": 923,
+        "top": 524,
+        "bottom": 772
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "benefit 5 at 1440",
+      "title": "Scalable Solutions",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 984,
+        "right": 1336,
+        "top": 123,
+        "bottom": 371
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "benefit 0 at 320",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 16,
+        "right": 304,
+        "top": 288,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "benefit 1 at 320",
+      "title": "Dedicated Team",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 16,
+        "right": 304,
+        "top": 264,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "benefit 2 at 320",
+      "title": "Proven Results",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 16,
+        "right": 304,
+        "top": 288,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "benefit 3 at 320",
+      "title": "Data Security",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 16,
+        "right": 304,
+        "top": 288,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "benefit 4 at 320",
+      "title": "24/7 Support",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 16,
+        "right": 304,
+        "top": 288,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "benefit 5 at 320",
+      "title": "Scalable Solutions",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 16,
+        "right": 304,
+        "top": 288,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "popup": "keyboard Enter",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 935,
+        "right": 1287,
+        "top": 107,
+        "bottom": 379
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "motion": {
+        "live": true,
+        "pausedOffscreen": true
+      }
+    },
+    {
+      "popup": "reduced motion",
+      "title": "Industry Expertise",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 935,
+        "right": 1287,
+        "top": 251,
+        "bottom": 523
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "reducedMotion": {
+        "words": true,
+        "tiles": true,
+        "paths": true
+      }
+    },
+    {
+      "popup": "enlarged text at 1440",
+      "title": "Scalable Solutions",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 688,
+        "right": 1392,
+        "top": 16,
+        "bottom": 510
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "enlargedText": {
+        "width": 1440,
+        "sectionWidth": 1440,
+        "contentWidth": 1440,
+        "documentWidth": 1782,
+        "tiles": [
+          {
+            "width": 883,
+            "contentWidth": 883,
+            "height": 881,
+            "contentHeight": 881
+          },
+          {
+            "width": 421,
+            "contentWidth": 421,
+            "height": 881,
+            "contentHeight": 881
+          },
+          {
+            "width": 421,
+            "contentWidth": 421,
+            "height": 881,
+            "contentHeight": 881
+          },
+          {
+            "width": 421,
+            "contentWidth": 421,
+            "height": 881,
+            "contentHeight": 881
+          },
+          {
+            "width": 421,
+            "contentWidth": 421,
+            "height": 881,
+            "contentHeight": 881
+          },
+          {
+            "width": 1344,
+            "contentWidth": 1344,
+            "height": 795,
+            "contentHeight": 795
+          }
+        ]
+      }
+    },
+    {
+      "popup": "enlarged text at 320",
+      "title": "Scalable Solutions",
+      "visible": "visible",
+      "opacity": 1,
+      "inert": false,
+      "hidden": "false",
+      "rect": {
+        "left": 32,
+        "right": 288,
+        "top": 48,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "horizontalOverflow": false,
+      "focus": true
+    },
+    {
+      "enlargedText": {
+        "width": 320,
+        "sectionWidth": 320,
+        "contentWidth": 320,
+        "documentWidth": 486,
+        "tiles": [
+          {
+            "width": 256,
+            "contentWidth": 256,
+            "height": 911,
+            "contentHeight": 911
+          },
+          {
+            "width": 256,
+            "contentWidth": 256,
+            "height": 855,
+            "contentHeight": 855
+          },
+          {
+            "width": 256,
+            "contentWidth": 256,
+            "height": 855,
+            "contentHeight": 855
+          },
+          {
+            "width": 256,
+            "contentWidth": 256,
+            "height": 799,
+            "contentHeight": 799
+          },
+          {
+            "width": 256,
+            "contentWidth": 256,
+            "height": 799,
+            "contentHeight": 799
+          },
+          {
+            "width": 256,
+            "contentWidth": 256,
+            "height": 911,
+            "contentHeight": 911
+          }
+        ]
+      }
+    }
+  ],
+  "failures": []
+}

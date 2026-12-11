@@ -1,0 +1,1099 @@
+{
+  "results": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "width": 320,
+      "contentWidth": 320,
+      "documentWidth": 320,
+      "card": {
+        "width": 288,
+        "contentWidth": 288,
+        "height": 496,
+        "contentHeight": 496
+      },
+      "selectors": [
+        {
+          "width": 89,
+          "contentWidth": 89,
+          "height": 56
+        },
+        {
+          "width": 89,
+          "contentWidth": 89,
+          "height": 56
+        },
+        {
+          "width": 89,
+          "contentWidth": 89,
+          "height": 56
+        }
+      ]
+    },
+    {
+      "dialog": "320x568",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 286,
+      "contentWidth": 286,
+      "bounds": {
+        "left": 16,
+        "right": 304,
+        "top": 16,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ]
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "width": 360,
+      "contentWidth": 360,
+      "documentWidth": 360,
+      "card": {
+        "width": 328,
+        "contentWidth": 328,
+        "height": 476,
+        "contentHeight": 476
+      },
+      "selectors": [
+        {
+          "width": 102,
+          "contentWidth": 102,
+          "height": 56
+        },
+        {
+          "width": 102,
+          "contentWidth": 102,
+          "height": 56
+        },
+        {
+          "width": 102,
+          "contentWidth": 102,
+          "height": 56
+        }
+      ]
+    },
+    {
+      "dialog": "360x640",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 326,
+      "contentWidth": 326,
+      "bounds": {
+        "left": 16,
+        "right": 344,
+        "top": 16,
+        "bottom": 624
+      },
+      "viewport": [
+        360,
+        640
+      ]
+    },
+    {
+      "viewport": [
+        375,
+        667
+      ],
+      "width": 375,
+      "contentWidth": 375,
+      "documentWidth": 375,
+      "card": {
+        "width": 343,
+        "contentWidth": 343,
+        "height": 476,
+        "contentHeight": 476
+      },
+      "selectors": [
+        {
+          "width": 107,
+          "contentWidth": 107,
+          "height": 56
+        },
+        {
+          "width": 107,
+          "contentWidth": 107,
+          "height": 56
+        },
+        {
+          "width": 107,
+          "contentWidth": 107,
+          "height": 56
+        }
+      ]
+    },
+    {
+      "dialog": "375x667",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 341,
+      "contentWidth": 341,
+      "bounds": {
+        "left": 16,
+        "right": 359,
+        "top": 16,
+        "bottom": 651
+      },
+      "viewport": [
+        375,
+        667
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "width": 390,
+      "contentWidth": 390,
+      "documentWidth": 390,
+      "card": {
+        "width": 358,
+        "contentWidth": 358,
+        "height": 476,
+        "contentHeight": 476
+      },
+      "selectors": [
+        {
+          "width": 112,
+          "contentWidth": 112,
+          "height": 56
+        },
+        {
+          "width": 112,
+          "contentWidth": 112,
+          "height": 56
+        },
+        {
+          "width": 112,
+          "contentWidth": 112,
+          "height": 56
+        }
+      ]
+    },
+    {
+      "dialog": "390x844",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 356,
+      "contentWidth": 356,
+      "bounds": {
+        "left": 16,
+        "right": 374,
+        "top": 78.75,
+        "bottom": 765.25
+      },
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "width": 430,
+      "contentWidth": 430,
+      "documentWidth": 430,
+      "card": {
+        "width": 398,
+        "contentWidth": 398,
+        "height": 456,
+        "contentHeight": 456
+      },
+      "selectors": [
+        {
+          "width": 125,
+          "contentWidth": 125,
+          "height": 56
+        },
+        {
+          "width": 125,
+          "contentWidth": 125,
+          "height": 56
+        },
+        {
+          "width": 125,
+          "contentWidth": 125,
+          "height": 56
+        }
+      ]
+    },
+    {
+      "dialog": "430x932",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 396,
+      "contentWidth": 396,
+      "bounds": {
+        "left": 16,
+        "right": 414,
+        "top": 137.375,
+        "bottom": 794.625
+      },
+      "viewport": [
+        430,
+        932
+      ]
+    },
+    {
+      "viewport": [
+        568,
+        320
+      ],
+      "width": 568,
+      "contentWidth": 568,
+      "documentWidth": 568,
+      "card": {
+        "width": 536,
+        "contentWidth": 536,
+        "height": 456,
+        "contentHeight": 456
+      },
+      "selectors": [
+        {
+          "width": 171,
+          "contentWidth": 171,
+          "height": 56
+        },
+        {
+          "width": 171,
+          "contentWidth": 171,
+          "height": 56
+        },
+        {
+          "width": 171,
+          "contentWidth": 171,
+          "height": 56
+        }
+      ]
+    },
+    {
+      "dialog": "568x320",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 534,
+      "contentWidth": 534,
+      "bounds": {
+        "left": 16,
+        "right": 552,
+        "top": 16,
+        "bottom": 304
+      },
+      "viewport": [
+        568,
+        320
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "width": 844,
+      "contentWidth": 844,
+      "documentWidth": 844,
+      "card": {
+        "width": 720,
+        "contentWidth": 720,
+        "height": 470,
+        "contentHeight": 470
+      },
+      "selectors": [
+        {
+          "width": 230,
+          "contentWidth": 230,
+          "height": 62
+        },
+        {
+          "width": 230,
+          "contentWidth": 230,
+          "height": 62
+        },
+        {
+          "width": 230,
+          "contentWidth": 230,
+          "height": 62
+        }
+      ]
+    },
+    {
+      "dialog": "844x390",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 574,
+      "contentWidth": 574,
+      "bounds": {
+        "left": 134,
+        "right": 710,
+        "top": 16,
+        "bottom": 374
+      },
+      "viewport": [
+        844,
+        390
+      ]
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "width": 768,
+      "contentWidth": 768,
+      "documentWidth": 768,
+      "card": {
+        "width": 720,
+        "contentWidth": 720,
+        "height": 470,
+        "contentHeight": 470
+      },
+      "selectors": [
+        {
+          "width": 230,
+          "contentWidth": 230,
+          "height": 62
+        },
+        {
+          "width": 230,
+          "contentWidth": 230,
+          "height": 62
+        },
+        {
+          "width": 230,
+          "contentWidth": 230,
+          "height": 62
+        }
+      ]
+    },
+    {
+      "dialog": "768x1024",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 574,
+      "contentWidth": 574,
+      "bounds": {
+        "left": 96,
+        "right": 672,
+        "top": 202.5,
+        "bottom": 821.5
+      },
+      "viewport": [
+        768,
+        1024
+      ]
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "width": 1024,
+      "contentWidth": 1024,
+      "documentWidth": 1024,
+      "card": {
+        "width": 548,
+        "contentWidth": 548,
+        "height": 522,
+        "contentHeight": 522
+      },
+      "selectors": [
+        {
+          "width": 315,
+          "contentWidth": 315,
+          "height": 62
+        },
+        {
+          "width": 315,
+          "contentWidth": 315,
+          "height": 62
+        },
+        {
+          "width": 315,
+          "contentWidth": 315,
+          "height": 62
+        }
+      ]
+    },
+    {
+      "dialog": "1024x768",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 574,
+      "contentWidth": 574,
+      "bounds": {
+        "left": 224,
+        "right": 800,
+        "top": 74.5,
+        "bottom": 693.5
+      },
+      "viewport": [
+        1024,
+        768
+      ]
+    },
+    {
+      "viewport": [
+        1280,
+        600
+      ],
+      "width": 1280,
+      "contentWidth": 1280,
+      "documentWidth": 1280,
+      "card": {
+        "width": 689,
+        "contentWidth": 689,
+        "height": 552,
+        "contentHeight": 552
+      },
+      "selectors": [
+        {
+          "width": 401,
+          "contentWidth": 401,
+          "height": 62
+        },
+        {
+          "width": 401,
+          "contentWidth": 401,
+          "height": 62
+        },
+        {
+          "width": 401,
+          "contentWidth": 401,
+          "height": 62
+        }
+      ]
+    },
+    {
+      "dialog": "1280x600",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 574,
+      "contentWidth": 574,
+      "bounds": {
+        "left": 352,
+        "right": 928,
+        "top": 16,
+        "bottom": 584
+      },
+      "viewport": [
+        1280,
+        600
+      ]
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "width": 1280,
+      "contentWidth": 1280,
+      "documentWidth": 1280,
+      "card": {
+        "width": 689,
+        "contentWidth": 689,
+        "height": 552,
+        "contentHeight": 552
+      },
+      "selectors": [
+        {
+          "width": 401,
+          "contentWidth": 401,
+          "height": 62
+        },
+        {
+          "width": 401,
+          "contentWidth": 401,
+          "height": 62
+        },
+        {
+          "width": 401,
+          "contentWidth": 401,
+          "height": 62
+        }
+      ]
+    },
+    {
+      "dialog": "1280x720",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 574,
+      "contentWidth": 574,
+      "bounds": {
+        "left": 352,
+        "right": 928,
+        "top": 50.5,
+        "bottom": 669.5
+      },
+      "viewport": [
+        1280,
+        720
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "width": 1440,
+      "contentWidth": 1440,
+      "documentWidth": 1440,
+      "card": {
+        "width": 689,
+        "contentWidth": 689,
+        "height": 552,
+        "contentHeight": 552
+      },
+      "selectors": [
+        {
+          "width": 401,
+          "contentWidth": 401,
+          "height": 62
+        },
+        {
+          "width": 401,
+          "contentWidth": 401,
+          "height": 62
+        },
+        {
+          "width": 401,
+          "contentWidth": 401,
+          "height": 62
+        }
+      ]
+    },
+    {
+      "dialog": "1440x900",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 574,
+      "contentWidth": 574,
+      "bounds": {
+        "left": 432,
+        "right": 1008,
+        "top": 140.5,
+        "bottom": 759.5
+      },
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "width": 1920,
+      "contentWidth": 1920,
+      "documentWidth": 1920,
+      "card": {
+        "width": 840,
+        "contentWidth": 840,
+        "height": 552,
+        "contentHeight": 552
+      },
+      "selectors": [
+        {
+          "width": 486,
+          "contentWidth": 486,
+          "height": 62
+        },
+        {
+          "width": 486,
+          "contentWidth": 486,
+          "height": 62
+        },
+        {
+          "width": 486,
+          "contentWidth": 486,
+          "height": 62
+        }
+      ]
+    },
+    {
+      "dialog": "1920x1080",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 574,
+      "contentWidth": 574,
+      "bounds": {
+        "left": 672,
+        "right": 1248,
+        "top": 230.5,
+        "bottom": 849.5
+      },
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "width": 2560,
+      "contentWidth": 2560,
+      "documentWidth": 2560,
+      "card": {
+        "width": 840,
+        "contentWidth": 840,
+        "height": 552,
+        "contentHeight": 552
+      },
+      "selectors": [
+        {
+          "width": 486,
+          "contentWidth": 486,
+          "height": 62
+        },
+        {
+          "width": 486,
+          "contentWidth": 486,
+          "height": 62
+        },
+        {
+          "width": 486,
+          "contentWidth": 486,
+          "height": 62
+        }
+      ]
+    },
+    {
+      "dialog": "2560x1440",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 574,
+      "contentWidth": 574,
+      "bounds": {
+        "left": 992,
+        "right": 1568,
+        "top": 410.5,
+        "bottom": 1029.5
+      },
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "choice": 0,
+      "viewport": [
+        1440,
+        900
+      ],
+      "active": 0,
+      "reviews": [
+        0
+      ],
+      "impacts": [
+        0
+      ]
+    },
+    {
+      "dialog": "review 0 at 1440",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 574,
+      "contentWidth": 574,
+      "bounds": {
+        "left": 432,
+        "right": 1008,
+        "top": 140.5,
+        "bottom": 759.5
+      },
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "choice": 1,
+      "viewport": [
+        1440,
+        900
+      ],
+      "active": 1,
+      "reviews": [
+        1
+      ],
+      "impacts": [
+        1
+      ]
+    },
+    {
+      "dialog": "review 1 at 1440",
+      "open": true,
+      "title": "Michael Chen’s experience",
+      "quote": "“The Odoo ERP implementation was flawless. Zylo understood our complex healthcare workflows and delivered a solution that improved our efficiency by 45%. Highly recommend their services to any healthcare organization.”",
+      "focus": true,
+      "width": 574,
+      "contentWidth": 574,
+      "bounds": {
+        "left": 432,
+        "right": 1008,
+        "top": 124.25,
+        "bottom": 775.75
+      },
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "choice": 2,
+      "viewport": [
+        1440,
+        900
+      ],
+      "active": 2,
+      "reviews": [
+        2
+      ],
+      "impacts": [
+        2
+      ]
+    },
+    {
+      "dialog": "review 2 at 1440",
+      "open": true,
+      "title": "Emily Rodriguez’s experience",
+      "quote": "“Working with Zylo on our business intelligence platform was a game-changer. The insights we now have into customer behavior have directly increased our revenue by 30%. Outstanding work!”",
+      "focus": true,
+      "width": 574,
+      "contentWidth": 574,
+      "bounds": {
+        "left": 432,
+        "right": 1008,
+        "top": 140.5,
+        "bottom": 759.5
+      },
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "choice": 0,
+      "viewport": [
+        320,
+        568
+      ],
+      "active": 0,
+      "reviews": [
+        0
+      ],
+      "impacts": [
+        0
+      ]
+    },
+    {
+      "dialog": "review 0 at 320",
+      "open": true,
+      "title": "David Thompson’s experience",
+      "quote": "“Zylo’s big data solutions revolutionized our production processes. Real-time monitoring and predictive maintenance have reduced our downtime by 60%. The ROI has been phenomenal.”",
+      "focus": true,
+      "width": 286,
+      "contentWidth": 286,
+      "bounds": {
+        "left": 16,
+        "right": 304,
+        "top": 16,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ]
+    },
+    {
+      "choice": 1,
+      "viewport": [
+        320,
+        568
+      ],
+      "active": 1,
+      "reviews": [
+        1
+      ],
+      "impacts": [
+        1
+      ]
+    },
+    {
+      "dialog": "review 1 at 320",
+      "open": true,
+      "title": "Michael Chen’s experience",
+      "quote": "“The Odoo ERP implementation was flawless. Zylo understood our complex healthcare workflows and delivered a solution that improved our efficiency by 45%. Highly recommend their services to any healthcare organization.”",
+      "focus": true,
+      "width": 286,
+      "contentWidth": 286,
+      "bounds": {
+        "left": 16,
+        "right": 304,
+        "top": 16,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ]
+    },
+    {
+      "choice": 2,
+      "viewport": [
+        320,
+        568
+      ],
+      "active": 2,
+      "reviews": [
+        2
+      ],
+      "impacts": [
+        2
+      ]
+    },
+    {
+      "dialog": "review 2 at 320",
+      "open": true,
+      "title": "Emily Rodriguez’s experience",
+      "quote": "“Working with Zylo on our business intelligence platform was a game-changer. The insights we now have into customer behavior have directly increased our revenue by 30%. Outstanding work!”",
+      "focus": true,
+      "width": 286,
+      "contentWidth": 286,
+      "bounds": {
+        "left": 16,
+        "right": 304,
+        "top": 16,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ]
+    },
+    {
+      "autoplay": {
+        "movingA": 0.0468,
+        "movingB": 0.1246,
+        "hoverPaused": true,
+        "focusPaused": true,
+        "advanced": 1
+      }
+    },
+    {
+      "offscreenPaused": true
+    },
+    {
+      "touchSwipe": true
+    },
+    {
+      "reducedMotion": {
+        "active": 2,
+        "reviews": [
+          2
+        ],
+        "impacts": [
+          2
+        ]
+      }
+    },
+    {
+      "enlargedText": {
+        "width": 1440,
+        "contentWidth": 1440,
+        "cardWidth": 717,
+        "cardContentWidth": 717,
+        "selectors": [
+          {
+            "width": 430,
+            "contentWidth": 430
+          },
+          {
+            "width": 430,
+            "contentWidth": 430
+          },
+          {
+            "width": 430,
+            "contentWidth": 430
+          }
+        ]
+      }
+    },
+    {
+      "dialog": "enlarged text at 1440",
+      "open": true,
+      "title": "Michael Chen’s experience",
+      "quote": "“The Odoo ERP implementation was flawless. Zylo understood our complex healthcare workflows and delivered a solution that improved our efficiency by 45%. Highly recommend their services to any healthcare organization.”",
+      "focus": true,
+      "width": 1150,
+      "contentWidth": 1150,
+      "bounds": {
+        "left": 144,
+        "right": 1296,
+        "top": 32,
+        "bottom": 868
+      },
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "enlargedText": {
+        "width": 320,
+        "contentWidth": 320,
+        "cardWidth": 256,
+        "cardContentWidth": 256,
+        "selectors": [
+          {
+            "width": 73,
+            "contentWidth": 73
+          },
+          {
+            "width": 73,
+            "contentWidth": 73
+          },
+          {
+            "width": 73,
+            "contentWidth": 73
+          }
+        ]
+      }
+    },
+    {
+      "dialog": "enlarged text at 320",
+      "open": true,
+      "title": "Michael Chen’s experience",
+      "quote": "“The Odoo ERP implementation was flawless. Zylo understood our complex healthcare workflows and delivered a solution that improved our efficiency by 45%. Highly recommend their services to any healthcare organization.”",
+      "focus": true,
+      "width": 254,
+      "contentWidth": 254,
+      "bounds": {
+        "left": 32,
+        "right": 288,
+        "top": 32,
+        "bottom": 536
+      },
+      "viewport": [
+        320,
+        568
+      ]
+    },
+    {
+      "smallScreenEnlargedText": [
+        {
+          "preference": "reduce",
+          "width": 320,
+          "contentWidth": 320,
+          "impacts": [
+            {
+              "width": 174,
+              "scroll": 174
+            },
+            {
+              "width": 174,
+              "scroll": 174
+            },
+            {
+              "width": 174,
+              "scroll": 174
+            }
+          ],
+          "header": {
+            "width": 176,
+            "scroll": 176
+          },
+          "controls": [
+            {
+              "width": 44,
+              "left": 32,
+              "right": 76
+            },
+            {
+              "width": 44,
+              "left": 92,
+              "right": 136
+            }
+          ]
+        },
+        {
+          "preference": "no-preference",
+          "width": 320,
+          "contentWidth": 320,
+          "impacts": [
+            {
+              "width": 174,
+              "scroll": 174
+            },
+            {
+              "width": 174,
+              "scroll": 174
+            },
+            {
+              "width": 174,
+              "scroll": 174
+            }
+          ],
+          "header": {
+            "width": 176,
+            "scroll": 176
+          },
+          "controls": [
+            {
+              "width": 44,
+              "left": 56,
+              "right": 100
+            },
+            {
+              "width": 44,
+              "left": 176,
+              "right": 220
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

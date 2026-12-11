@@ -1,0 +1,398 @@
+{
+  "results": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "documentWidth": 320,
+      "height": 567,
+      "pinned": false,
+      "scrollDistance": 0,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "documentWidth": 360,
+      "height": 517,
+      "pinned": true,
+      "scrollDistance": 517,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        375,
+        667
+      ],
+      "documentWidth": 375,
+      "height": 517,
+      "pinned": true,
+      "scrollDistance": 517,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "documentWidth": 390,
+      "height": 493,
+      "pinned": true,
+      "scrollDistance": 493,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "documentWidth": 430,
+      "height": 493,
+      "pinned": true,
+      "scrollDistance": 493,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        568,
+        320
+      ],
+      "documentWidth": 568,
+      "height": 444,
+      "pinned": false,
+      "scrollDistance": 0,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "documentWidth": 844,
+      "height": 550,
+      "pinned": false,
+      "scrollDistance": 0,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "documentWidth": 768,
+      "height": 547,
+      "pinned": true,
+      "scrollDistance": 547,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "documentWidth": 1024,
+      "height": 617,
+      "pinned": true,
+      "scrollDistance": 617,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        1280,
+        600
+      ],
+      "documentWidth": 1280,
+      "height": 632,
+      "pinned": false,
+      "scrollDistance": 0,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "documentWidth": 1280,
+      "height": 632,
+      "pinned": false,
+      "scrollDistance": 0,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "documentWidth": 1440,
+      "height": 632,
+      "pinned": true,
+      "scrollDistance": 632,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "documentWidth": 1920,
+      "height": 632,
+      "pinned": true,
+      "scrollDistance": 632,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "documentWidth": 2560,
+      "height": 632,
+      "pinned": true,
+      "scrollDistance": 632,
+      "popupClipped": false,
+      "labelsOverlap": false,
+      "buttonsFit": true
+    },
+    {
+      "button": 0,
+      "viewport": [
+        1440,
+        900
+      ],
+      "pressed": 0,
+      "visible": [
+        0
+      ],
+      "popupClipped": false
+    },
+    {
+      "button": 1,
+      "viewport": [
+        1440,
+        900
+      ],
+      "pressed": 1,
+      "visible": [
+        1
+      ],
+      "popupClipped": false
+    },
+    {
+      "button": 2,
+      "viewport": [
+        1440,
+        900
+      ],
+      "pressed": 2,
+      "visible": [
+        2
+      ],
+      "popupClipped": false
+    },
+    {
+      "button": 3,
+      "viewport": [
+        1440,
+        900
+      ],
+      "pressed": 3,
+      "visible": [
+        3
+      ],
+      "popupClipped": false
+    },
+    {
+      "button": 4,
+      "viewport": [
+        1440,
+        900
+      ],
+      "pressed": 4,
+      "visible": [
+        4
+      ],
+      "popupClipped": false
+    },
+    {
+      "button": 0,
+      "viewport": [
+        1440,
+        900
+      ],
+      "pressed": 0,
+      "visible": [
+        0
+      ],
+      "popupClipped": false
+    },
+    {
+      "button": 0,
+      "viewport": [
+        320,
+        568
+      ],
+      "pressed": 0,
+      "visible": [
+        0
+      ],
+      "popupClipped": false
+    },
+    {
+      "button": 1,
+      "viewport": [
+        320,
+        568
+      ],
+      "pressed": 1,
+      "visible": [
+        1
+      ],
+      "popupClipped": false
+    },
+    {
+      "button": 2,
+      "viewport": [
+        320,
+        568
+      ],
+      "pressed": 2,
+      "visible": [
+        2
+      ],
+      "popupClipped": false
+    },
+    {
+      "button": 3,
+      "viewport": [
+        320,
+        568
+      ],
+      "pressed": 3,
+      "visible": [
+        3
+      ],
+      "popupClipped": false
+    },
+    {
+      "button": 4,
+      "viewport": [
+        320,
+        568
+      ],
+      "pressed": 4,
+      "visible": [
+        4
+      ],
+      "popupClipped": false
+    },
+    {
+      "button": 0,
+      "viewport": [
+        320,
+        568
+      ],
+      "pressed": 0,
+      "visible": [
+        0
+      ],
+      "popupClipped": false
+    },
+    {
+      "reducedMotion": true,
+      "viewport": [
+        320,
+        568
+      ],
+      "pinned": false,
+      "items": [
+        {
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "visible": true,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "reducedMotion": true,
+      "viewport": [
+        1440,
+        900
+      ],
+      "pinned": false,
+      "items": [
+        {
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "visible": true,
+          "clipped": false
+        },
+        {
+          "visible": true,
+          "clipped": false
+        }
+      ]
+    },
+    {
+      "enlargedText": {
+        "pinned": false,
+        "height": 1119,
+        "clipped": false
+      }
+    }
+  ],
+  "failures": []
+}

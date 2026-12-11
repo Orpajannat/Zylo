@@ -1,0 +1,481 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "height": 568,
+      "scrollWidth": 320,
+      "pageWidth": 320,
+      "preview": {
+        "left": 16,
+        "right": 304,
+        "top": 41.46875,
+        "bottom": 767.859375
+      },
+      "list": {
+        "left": 16,
+        "right": 304,
+        "top": -168.71875,
+        "bottom": 9.46875
+      },
+      "selected": {
+        "left": 16,
+        "right": 265.59375,
+        "top": -168.71875,
+        "bottom": -2.53125
+      },
+      "previewHeight": 726,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "scrollWidth": 360,
+      "pageWidth": 360,
+      "preview": {
+        "left": 16,
+        "right": 344,
+        "top": 83.84375,
+        "bottom": 776.734375
+      },
+      "list": {
+        "left": 16,
+        "right": 344,
+        "top": -105.546875,
+        "bottom": 51.84375
+      },
+      "selected": {
+        "left": 16,
+        "right": 296.796875,
+        "top": -105.546875,
+        "bottom": 39.84375
+      },
+      "previewHeight": 693,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "scrollWidth": 375,
+      "pageWidth": 375,
+      "preview": {
+        "left": 16,
+        "right": 359,
+        "top": 92.9375,
+        "bottom": 794.265625
+      },
+      "list": {
+        "left": 16,
+        "right": 359,
+        "top": -96.453125,
+        "bottom": 60.9375
+      },
+      "selected": {
+        "left": 16,
+        "right": 308.5,
+        "top": -96.453125,
+        "bottom": 48.9375
+      },
+      "previewHeight": 701,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "pageWidth": 390,
+      "preview": {
+        "left": 16,
+        "right": 374,
+        "top": 191.859375,
+        "bottom": 872.203125
+      },
+      "list": {
+        "left": 16,
+        "right": 374,
+        "top": 2.46875,
+        "bottom": 159.859375
+      },
+      "selected": {
+        "left": 16,
+        "right": 320.1875,
+        "top": 2.46875,
+        "bottom": 147.859375
+      },
+      "previewHeight": 680,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "scrollWidth": 430,
+      "pageWidth": 430,
+      "preview": {
+        "left": 16,
+        "right": 414,
+        "top": 227.890625,
+        "bottom": 902.734375
+      },
+      "list": {
+        "left": 16,
+        "right": 414,
+        "top": 59.296875,
+        "bottom": 195.890625
+      },
+      "selected": {
+        "left": 16,
+        "right": 351.390625,
+        "top": 59.296875,
+        "bottom": 183.890625
+      },
+      "previewHeight": 675,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "scrollWidth": 568,
+      "pageWidth": 568,
+      "preview": {
+        "left": 16,
+        "right": 552,
+        "top": -88.625,
+        "bottom": 607.84375
+      },
+      "list": {
+        "left": 16,
+        "right": 552,
+        "top": -257.21875,
+        "bottom": -120.625
+      },
+      "selected": {
+        "left": 16,
+        "right": 352,
+        "top": -257.21875,
+        "bottom": -132.625
+      },
+      "previewHeight": 696,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scrollWidth": 844,
+      "pageWidth": 844,
+      "preview": {
+        "left": 62,
+        "right": 782,
+        "top": -75.453125,
+        "bottom": 668.84375
+      },
+      "list": {
+        "left": 62,
+        "right": 782,
+        "top": -247.234375,
+        "bottom": -107.453125
+      },
+      "selected": {
+        "left": 62,
+        "right": 398,
+        "top": -247.234375,
+        "bottom": -119.453125
+      },
+      "previewHeight": 744,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "pageWidth": 768,
+      "preview": {
+        "left": 24,
+        "right": 744,
+        "top": 241.453125,
+        "bottom": 985.75
+      },
+      "list": {
+        "left": 24,
+        "right": 744,
+        "top": 69.671875,
+        "bottom": 209.453125
+      },
+      "selected": {
+        "left": 24,
+        "right": 360,
+        "top": 69.671875,
+        "bottom": 197.453125
+      },
+      "previewHeight": 744,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scrollWidth": 1024,
+      "pageWidth": 1024,
+      "preview": {
+        "left": 24,
+        "right": 506.03125,
+        "top": -54.53125,
+        "bottom": 641.328125
+      },
+      "list": {
+        "left": 546.03125,
+        "right": 1000,
+        "top": -23.53125,
+        "bottom": 783.15625
+      },
+      "selected": {
+        "left": 546.03125,
+        "right": 1000,
+        "top": -23.53125,
+        "bottom": 104.25
+      },
+      "previewHeight": 696,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "scrollWidth": 1280,
+      "pageWidth": 1280,
+      "preview": {
+        "left": 24,
+        "right": 629.625,
+        "top": -97.34375,
+        "bottom": 654.78125
+      },
+      "list": {
+        "left": 685.625,
+        "right": 1256,
+        "top": -66.34375,
+        "bottom": 657.65625
+      },
+      "selected": {
+        "left": 685.625,
+        "right": 1256,
+        "top": -66.34375,
+        "bottom": 47.65625
+      },
+      "previewHeight": 752,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scrollWidth": 1280,
+      "pageWidth": 1280,
+      "preview": {
+        "left": 24,
+        "right": 629.625,
+        "top": -37.15625,
+        "bottom": 714.96875
+      },
+      "list": {
+        "left": 685.625,
+        "right": 1256,
+        "top": -6.15625,
+        "bottom": 717.84375
+      },
+      "selected": {
+        "left": 685.625,
+        "right": 1256,
+        "top": -6.15625,
+        "bottom": 107.84375
+      },
+      "previewHeight": 752,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "pageWidth": 1440,
+      "preview": {
+        "left": 104,
+        "right": 709.625,
+        "top": 86.046875,
+        "bottom": 847.359375
+      },
+      "list": {
+        "left": 765.625,
+        "right": 1336,
+        "top": 83.359375,
+        "bottom": 807.359375
+      },
+      "selected": {
+        "left": 765.625,
+        "right": 1336,
+        "top": 83.359375,
+        "bottom": 197.359375
+      },
+      "previewHeight": 761,
+      "sticky": "true",
+      "position": "sticky",
+      "top": "102px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scrollWidth": 1920,
+      "pageWidth": 1920,
+      "preview": {
+        "left": 216,
+        "right": 953.46875,
+        "top": 135.21875,
+        "bottom": 944.53125
+      },
+      "list": {
+        "left": 1009.46875,
+        "right": 1704,
+        "top": 166.21875,
+        "bottom": 890.21875
+      },
+      "selected": {
+        "left": 1009.46875,
+        "right": 1704,
+        "top": 166.21875,
+        "bottom": 280.21875
+      },
+      "previewHeight": 809,
+      "sticky": "true",
+      "position": "sticky",
+      "top": "102px",
+      "background": "rgb(250, 252, 255)"
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "scrollWidth": 2560,
+      "pageWidth": 2560,
+      "preview": {
+        "left": 536,
+        "right": 1273.46875,
+        "top": 478,
+        "bottom": 1287.3125
+      },
+      "list": {
+        "left": 1329.46875,
+        "right": 2024,
+        "top": 509,
+        "bottom": 1233
+      },
+      "selected": {
+        "left": 1329.46875,
+        "right": 2024,
+        "top": 509,
+        "bottom": 623
+      },
+      "previewHeight": 809,
+      "sticky": "true",
+      "position": "sticky",
+      "top": "102px",
+      "background": "rgb(250, 252, 255)"
+    }
+  ],
+  "previews": [
+    {
+      "width": 1440,
+      "story": "ai-and-automation",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "story": "workflow-automation",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "story": "ai-business-operations",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "story": "data-driven-decisions",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "story": "data-analytics-decisions",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "story": "ai-marketing-cost",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "story": "ai-and-automation",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "story": "workflow-automation",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "story": "ai-business-operations",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "story": "data-driven-decisions",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "story": "data-analytics-decisions",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "story": "ai-marketing-cost",
+      "passed": true
+    }
+  ],
+  "checks": [
+    "All topic filters return the correct stories and maintain a valid selection",
+    "Arrow keys, wrapping, Home/End, and focus navigation",
+    "Rapid story selection settles on the final complete preview",
+    "Continuous motion runs onscreen and pauses offscreen; ScrollTrigger progress follows scroll",
+    "Reduced motion shows complete previews immediately and stops ambient animation",
+    "320px and desktop remain contained with 200% text"
+  ],
+  "errors": []
+}

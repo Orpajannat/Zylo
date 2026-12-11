@@ -1,0 +1,10 @@
+Built-in image_gen tool. Use case: stylized-concept.
+Asset: public/image/industries/connected-city.webp
+Prompt: Cinematic professional website background for Zylo's data-management industry explorer. A premium architectural visualization of one connected modern city, high three-quarter aerial perspective, wide landscape. One coherent city with glass offices and residential architecture, a manufacturing campus, logistics warehouse, retail street, hotel, hospital, and communications infrastructure. Fine cyan data pathways along real street grids link districts. Architectural photography-quality materials, midnight navy and steel blue palette, restrained warm window lights, blue-hour atmosphere. Main city in center and right two-thirds, left third darker for HTML copy. No text, numbers, labels, logos, watermark, charts, or UI frames. Avoid cartoon toys and excessive neon.
+Generated original kept at C:/Users/Tcl/.codex/generated_images/01a26454-e85d-7f63-94fa-51ee19631072/exec-4bc3eba3-7a7b-4aff-9df4-12d9da721c51.png
+Optimized with sharp to WebP quality 85 for the project.
+
+Final light version: public/image/industries/connected-city-daylight.webp
+Built-in image_gen edit with connected-city.webp as the edit target.
+Prompt: Preserve the same aerial city, buildings, industry districts, street routes, and architectural composition. Convert the entire scene to bright, airy natural morning daylight for a light-colored professional enterprise website. Pale blue sky, soft white atmosphere, silver glass towers, clean white architecture, natural greenery, gentle realistic shadows. Remove the midnight grade and nighttime lights. Keep subtle cyan data routes along streets. Luminous, clean, premium, calm; softly atmospheric blue-white space at the left. No text, labels, UI, logos, watermark, charts, or added objects.
+Generated source: C:/Users/Tcl/.codex/generated_images/01a26454-e85d-7f63-94fa-51ee19631072/exec-2e7b0172-a6b9-4bd0-a65f-acc8559e3f68.png

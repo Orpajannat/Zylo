@@ -1,0 +1,110 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "page": 320,
+      "clipped": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "scroll": 360,
+      "page": 360,
+      "clipped": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "scroll": 375,
+      "page": 375,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "page": 390,
+      "clipped": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "scroll": 430,
+      "page": 430,
+      "clipped": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "scroll": 568,
+      "page": 568,
+      "clipped": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "page": 844,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "page": 768,
+      "clipped": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "page": 1024,
+      "clipped": []
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "scroll": 1280,
+      "page": 1280,
+      "clipped": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scroll": 1280,
+      "page": 1280,
+      "clipped": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "page": 1440,
+      "clipped": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scroll": 1920,
+      "page": 1920,
+      "clipped": []
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "scroll": 2560,
+      "page": 2560,
+      "clipped": []
+    }
+  ],
+  "checks": [
+    "Six separate sections, source contact information, seven service choices, and an always-present real Google map",
+    "Native validation, original optional fields, correct email-draft encoding, retained form values, and no false delivery confirmation",
+    "Hero and footer actions focus the local contact form",
+    "Phone, tablet and desktop remain contained at 200% text",
+    "Live SVG motion and ScrollTrigger entry/replay verified in rendered animation frames"
+  ],
+  "errors": []
+}

@@ -1,0 +1,567 @@
+{
+  "results": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "layout": "stacked",
+      "height": 1674,
+      "documentWidth": 320,
+      "headerHeight": 64,
+      "panels": [
+        {
+          "height": 499,
+          "scrollHeight": 499,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 499,
+          "scrollHeight": 499,
+          "clipped": false,
+          "color": "rgb(234, 243, 252)"
+        },
+        {
+          "height": 496,
+          "scrollHeight": 496,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "layout": "stacked",
+      "height": 1662,
+      "documentWidth": 360,
+      "headerHeight": 64,
+      "panels": [
+        {
+          "height": 502,
+          "scrollHeight": 502,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 502,
+          "scrollHeight": 502,
+          "clipped": false,
+          "color": "rgb(234, 243, 252)"
+        },
+        {
+          "height": 502,
+          "scrollHeight": 502,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        375,
+        667
+      ],
+      "layout": "stacked",
+      "height": 1672,
+      "documentWidth": 375,
+      "headerHeight": 64,
+      "panels": [
+        {
+          "height": 513,
+          "scrollHeight": 513,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 489,
+          "scrollHeight": 489,
+          "clipped": false,
+          "color": "rgb(234, 243, 252)"
+        },
+        {
+          "height": 513,
+          "scrollHeight": 513,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "layout": "sliding",
+      "height": 780,
+      "documentWidth": 390,
+      "headerHeight": 64,
+      "panels": [
+        {
+          "height": 560,
+          "scrollHeight": 560,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 560,
+          "scrollHeight": 560,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 560,
+          "scrollHeight": 560,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "layout": "sliding",
+      "height": 868,
+      "documentWidth": 430,
+      "headerHeight": 64,
+      "panels": [
+        {
+          "height": 645,
+          "scrollHeight": 645,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 645,
+          "scrollHeight": 645,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 645,
+          "scrollHeight": 645,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        568,
+        320
+      ],
+      "layout": "stacked",
+      "height": 1839,
+      "documentWidth": 568,
+      "headerHeight": 64,
+      "panels": [
+        {
+          "height": 562,
+          "scrollHeight": 562,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 562,
+          "scrollHeight": 562,
+          "clipped": false,
+          "color": "rgb(234, 243, 252)"
+        },
+        {
+          "height": 562,
+          "scrollHeight": 562,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "layout": "stacked",
+      "height": 1283,
+      "documentWidth": 844,
+      "headerHeight": 82.78125,
+      "panels": [
+        {
+          "height": 368,
+          "scrollHeight": 368,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 368,
+          "scrollHeight": 368,
+          "clipped": false,
+          "color": "rgb(234, 243, 252)"
+        },
+        {
+          "height": 368,
+          "scrollHeight": 368,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "layout": "sliding",
+      "height": 941,
+      "documentWidth": 768,
+      "headerHeight": 82.78125,
+      "panels": [
+        {
+          "height": 690,
+          "scrollHeight": 690,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 690,
+          "scrollHeight": 690,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 690,
+          "scrollHeight": 690,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "layout": "sliding",
+      "height": 685,
+      "documentWidth": 1024,
+      "headerHeight": 82.78125,
+      "panels": [
+        {
+          "height": 510,
+          "scrollHeight": 510,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 510,
+          "scrollHeight": 510,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 510,
+          "scrollHeight": 510,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "layout": "sliding",
+      "height": 634,
+      "documentWidth": 1280,
+      "headerHeight": 85.609375,
+      "panels": [
+        {
+          "height": 443,
+          "scrollHeight": 443,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 443,
+          "scrollHeight": 443,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 443,
+          "scrollHeight": 443,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "layout": "sliding",
+      "height": 814,
+      "documentWidth": 1440,
+      "headerHeight": 85.609375,
+      "panels": [
+        {
+          "height": 606,
+          "scrollHeight": 606,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 606,
+          "scrollHeight": 606,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 606,
+          "scrollHeight": 606,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "layout": "sliding",
+      "height": 994,
+      "documentWidth": 1920,
+      "headerHeight": 85.609375,
+      "panels": [
+        {
+          "height": 779,
+          "scrollHeight": 779,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 779,
+          "scrollHeight": 779,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 779,
+          "scrollHeight": 779,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "layout": "sliding",
+      "height": 1354,
+      "documentWidth": 2560,
+      "headerHeight": 85.609375,
+      "panels": [
+        {
+          "height": 1134,
+          "scrollHeight": 1134,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 1134,
+          "scrollHeight": 1134,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "height": 1134,
+          "scrollHeight": 1134,
+          "clipped": false,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "stage": "integration",
+      "color": "rgb(14, 42, 77)",
+      "top": 86.234375,
+      "backgrounds": [
+        {
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        }
+      ],
+      "panels": [
+        {
+          "left": 0,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "left": 1439.984375,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "left": 2879.96875,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "stage": "prediction",
+      "color": "rgb(234, 243, 252)",
+      "top": 86.234375,
+      "backgrounds": [
+        {
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        }
+      ],
+      "panels": [
+        {
+          "left": -1439.99853515625,
+          "color": "rgb(234, 243, 252)"
+        },
+        {
+          "left": -0.01416015625,
+          "color": "rgb(234, 243, 252)"
+        },
+        {
+          "left": 1439.97021484375,
+          "color": "rgb(234, 243, 252)"
+        }
+      ]
+    },
+    {
+      "stage": "scaling",
+      "color": "rgb(14, 42, 77)",
+      "top": 86.234375,
+      "backgrounds": [
+        {
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "opacity": 1,
+          "loaded": true
+        }
+      ],
+      "panels": [
+        {
+          "left": -2880.00146484375,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "left": -1440.01708984375,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "left": -0.03271484375,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "stage": "reverse",
+      "color": "rgb(14, 42, 77)",
+      "top": 86.234375,
+      "backgrounds": [
+        {
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "opacity": 0,
+          "loaded": true
+        }
+      ],
+      "panels": [
+        {
+          "left": 0,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "left": 1439.984375,
+          "color": "rgb(14, 42, 77)"
+        },
+        {
+          "left": 2879.96875,
+          "color": "rgb(14, 42, 77)"
+        }
+      ]
+    },
+    {
+      "reducedMotion": {
+        "layout": "stacked",
+        "panels": [
+          {
+            "top": 0,
+            "color": "rgb(14, 42, 77)"
+          },
+          {
+            "top": 466,
+            "color": "rgb(234, 243, 252)"
+          },
+          {
+            "top": 932,
+            "color": "rgb(14, 42, 77)"
+          }
+        ]
+      }
+    },
+    {
+      "enlargedText": {
+        "layout": "stacked",
+        "width": 321,
+        "contentWidth": 321,
+        "panels": [
+          {
+            "height": 1310,
+            "contentHeight": 1310
+          },
+          {
+            "height": 1310,
+            "contentHeight": 1310
+          },
+          {
+            "height": 1255,
+            "contentHeight": 1255
+          }
+        ]
+      }
+    }
+  ],
+  "failures": []
+}

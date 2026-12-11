@@ -1,0 +1,591 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "height": 568,
+      "sectionWidth": 320,
+      "pageWidth": 320,
+      "rail": {
+        "left": 17,
+        "right": 303
+      },
+      "tab": {
+        "left": 82.671875,
+        "right": 237.125
+      },
+      "panel": {
+        "left": 17,
+        "right": 303
+      },
+      "workspace": {
+        "left": 16,
+        "right": 304
+      },
+      "orientation": "horizontal",
+      "imageLoaded": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "sectionWidth": 360,
+      "pageWidth": 360,
+      "rail": {
+        "left": 17,
+        "right": 343
+      },
+      "tab": {
+        "left": 82.671875,
+        "right": 237.125
+      },
+      "panel": {
+        "left": 17,
+        "right": 343
+      },
+      "workspace": {
+        "left": 16,
+        "right": 344
+      },
+      "orientation": "horizontal",
+      "imageLoaded": true
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "sectionWidth": 375,
+      "pageWidth": 375,
+      "rail": {
+        "left": 17,
+        "right": 358
+      },
+      "tab": {
+        "left": 82.671875,
+        "right": 237.125
+      },
+      "panel": {
+        "left": 17,
+        "right": 358
+      },
+      "workspace": {
+        "left": 16,
+        "right": 359
+      },
+      "orientation": "horizontal",
+      "imageLoaded": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "sectionWidth": 390,
+      "pageWidth": 390,
+      "rail": {
+        "left": 17,
+        "right": 373
+      },
+      "tab": {
+        "left": 82.671875,
+        "right": 237.125
+      },
+      "panel": {
+        "left": 17,
+        "right": 373
+      },
+      "workspace": {
+        "left": 16,
+        "right": 374
+      },
+      "orientation": "horizontal",
+      "imageLoaded": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "sectionWidth": 430,
+      "pageWidth": 430,
+      "rail": {
+        "left": 17,
+        "right": 413
+      },
+      "tab": {
+        "left": 82.671875,
+        "right": 237.125
+      },
+      "panel": {
+        "left": 17,
+        "right": 413
+      },
+      "workspace": {
+        "left": 16,
+        "right": 414
+      },
+      "orientation": "horizontal",
+      "imageLoaded": true
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "sectionWidth": 568,
+      "pageWidth": 568,
+      "rail": {
+        "left": 17,
+        "right": 551
+      },
+      "tab": {
+        "left": 82.671875,
+        "right": 237.125
+      },
+      "panel": {
+        "left": 17,
+        "right": 551
+      },
+      "workspace": {
+        "left": 16,
+        "right": 552
+      },
+      "orientation": "horizontal",
+      "imageLoaded": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "sectionWidth": 844,
+      "pageWidth": 844,
+      "rail": {
+        "left": 63,
+        "right": 781
+      },
+      "tab": {
+        "left": 128.671875,
+        "right": 283.125
+      },
+      "panel": {
+        "left": 63,
+        "right": 781
+      },
+      "workspace": {
+        "left": 62,
+        "right": 782
+      },
+      "orientation": "horizontal",
+      "imageLoaded": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "sectionWidth": 768,
+      "pageWidth": 768,
+      "rail": {
+        "left": 25,
+        "right": 743
+      },
+      "tab": {
+        "left": 90.671875,
+        "right": 245.125
+      },
+      "panel": {
+        "left": 25,
+        "right": 743
+      },
+      "workspace": {
+        "left": 24,
+        "right": 744
+      },
+      "orientation": "horizontal",
+      "imageLoaded": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "sectionWidth": 1024,
+      "pageWidth": 1024,
+      "rail": {
+        "left": 25,
+        "right": 272
+      },
+      "tab": {
+        "left": 37,
+        "right": 260
+      },
+      "panel": {
+        "left": 273,
+        "right": 999
+      },
+      "workspace": {
+        "left": 24,
+        "right": 1000
+      },
+      "orientation": "vertical",
+      "imageLoaded": true
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "sectionWidth": 1280,
+      "pageWidth": 1280,
+      "rail": {
+        "left": 25,
+        "right": 272
+      },
+      "tab": {
+        "left": 37,
+        "right": 260
+      },
+      "panel": {
+        "left": 273,
+        "right": 1255
+      },
+      "workspace": {
+        "left": 24,
+        "right": 1256
+      },
+      "orientation": "vertical",
+      "imageLoaded": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "sectionWidth": 1280,
+      "pageWidth": 1280,
+      "rail": {
+        "left": 25,
+        "right": 272
+      },
+      "tab": {
+        "left": 37,
+        "right": 260
+      },
+      "panel": {
+        "left": 273,
+        "right": 1255
+      },
+      "workspace": {
+        "left": 24,
+        "right": 1256
+      },
+      "orientation": "vertical",
+      "imageLoaded": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "sectionWidth": 1440,
+      "pageWidth": 1440,
+      "rail": {
+        "left": 105,
+        "right": 352
+      },
+      "tab": {
+        "left": 117,
+        "right": 340
+      },
+      "panel": {
+        "left": 353,
+        "right": 1335
+      },
+      "workspace": {
+        "left": 104,
+        "right": 1336
+      },
+      "orientation": "vertical",
+      "imageLoaded": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "sectionWidth": 1920,
+      "pageWidth": 1920,
+      "rail": {
+        "left": 217,
+        "right": 464
+      },
+      "tab": {
+        "left": 229,
+        "right": 452
+      },
+      "panel": {
+        "left": 465,
+        "right": 1703
+      },
+      "workspace": {
+        "left": 216,
+        "right": 1704
+      },
+      "orientation": "vertical",
+      "imageLoaded": true
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "sectionWidth": 2560,
+      "pageWidth": 2560,
+      "rail": {
+        "left": 537,
+        "right": 784
+      },
+      "tab": {
+        "left": 549,
+        "right": 772
+      },
+      "panel": {
+        "left": 785,
+        "right": 2023
+      },
+      "workspace": {
+        "left": 536,
+        "right": 2024
+      },
+      "orientation": "vertical",
+      "imageLoaded": true
+    }
+  ],
+  "industries": [
+    {
+      "width": 1440,
+      "selected": "industry-tab-0",
+      "controls": "industry-panel-0",
+      "visiblePanels": 1,
+      "panel": "industry-panel-0",
+      "label": "industry-tab-0",
+      "title": "Retail",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 1440,
+      "selected": "industry-tab-1",
+      "controls": "industry-panel-1",
+      "visiblePanels": 1,
+      "panel": "industry-panel-1",
+      "label": "industry-tab-1",
+      "title": "Manufacturing",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 1440,
+      "selected": "industry-tab-2",
+      "controls": "industry-panel-2",
+      "visiblePanels": 1,
+      "panel": "industry-panel-2",
+      "label": "industry-tab-2",
+      "title": "Real Estate",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 1440,
+      "selected": "industry-tab-3",
+      "controls": "industry-panel-3",
+      "visiblePanels": 1,
+      "panel": "industry-panel-3",
+      "label": "industry-tab-3",
+      "title": "Healthcare",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 1440,
+      "selected": "industry-tab-4",
+      "controls": "industry-panel-4",
+      "visiblePanels": 1,
+      "panel": "industry-panel-4",
+      "label": "industry-tab-4",
+      "title": "Logistics",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 1440,
+      "selected": "industry-tab-5",
+      "controls": "industry-panel-5",
+      "visiblePanels": 1,
+      "panel": "industry-panel-5",
+      "label": "industry-tab-5",
+      "title": "Telecommunications",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 1440,
+      "selected": "industry-tab-6",
+      "controls": "industry-panel-6",
+      "visiblePanels": 1,
+      "panel": "industry-panel-6",
+      "label": "industry-tab-6",
+      "title": "Fintech",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 1440,
+      "selected": "industry-tab-7",
+      "controls": "industry-panel-7",
+      "visiblePanels": 1,
+      "panel": "industry-panel-7",
+      "label": "industry-tab-7",
+      "title": "Food & Beverage",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 1440,
+      "selected": "industry-tab-8",
+      "controls": "industry-panel-8",
+      "visiblePanels": 1,
+      "panel": "industry-panel-8",
+      "label": "industry-tab-8",
+      "title": "Banking",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 1440,
+      "selected": "industry-tab-9",
+      "controls": "industry-panel-9",
+      "visiblePanels": 1,
+      "panel": "industry-panel-9",
+      "label": "industry-tab-9",
+      "title": "Hospitality",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 320,
+      "selected": "industry-tab-0",
+      "controls": "industry-panel-0",
+      "visiblePanels": 1,
+      "panel": "industry-panel-0",
+      "label": "industry-tab-0",
+      "title": "Retail",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 320,
+      "selected": "industry-tab-1",
+      "controls": "industry-panel-1",
+      "visiblePanels": 1,
+      "panel": "industry-panel-1",
+      "label": "industry-tab-1",
+      "title": "Manufacturing",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 320,
+      "selected": "industry-tab-2",
+      "controls": "industry-panel-2",
+      "visiblePanels": 1,
+      "panel": "industry-panel-2",
+      "label": "industry-tab-2",
+      "title": "Real Estate",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 320,
+      "selected": "industry-tab-3",
+      "controls": "industry-panel-3",
+      "visiblePanels": 1,
+      "panel": "industry-panel-3",
+      "label": "industry-tab-3",
+      "title": "Healthcare",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 320,
+      "selected": "industry-tab-4",
+      "controls": "industry-panel-4",
+      "visiblePanels": 1,
+      "panel": "industry-panel-4",
+      "label": "industry-tab-4",
+      "title": "Logistics",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 320,
+      "selected": "industry-tab-5",
+      "controls": "industry-panel-5",
+      "visiblePanels": 1,
+      "panel": "industry-panel-5",
+      "label": "industry-tab-5",
+      "title": "Telecommunications",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 320,
+      "selected": "industry-tab-6",
+      "controls": "industry-panel-6",
+      "visiblePanels": 1,
+      "panel": "industry-panel-6",
+      "label": "industry-tab-6",
+      "title": "Fintech",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 320,
+      "selected": "industry-tab-7",
+      "controls": "industry-panel-7",
+      "visiblePanels": 1,
+      "panel": "industry-panel-7",
+      "label": "industry-tab-7",
+      "title": "Food & Beverage",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 320,
+      "selected": "industry-tab-8",
+      "controls": "industry-panel-8",
+      "visiblePanels": 1,
+      "panel": "industry-panel-8",
+      "label": "industry-tab-8",
+      "title": "Banking",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    },
+    {
+      "width": 320,
+      "selected": "industry-tab-9",
+      "controls": "industry-panel-9",
+      "visiblePanels": 1,
+      "panel": "industry-panel-9",
+      "label": "industry-tab-9",
+      "title": "Hospitality",
+      "benefits": 5,
+      "opacity": 1,
+      "tabbableTabs": 1
+    }
+  ],
+  "checks": [
+    "Keyboard arrows, wrapping, Home/End, roving focus and ARIA associations",
+    "Rapid selection finishes with one complete panel",
+    "Ambient motion pauses offscreen; ScrollTrigger parallax follows scrolling",
+    "Contact action smoothly scrolls to and focuses the existing form",
+    "Reduced motion renders complete content with no ambient loops",
+    "320px and desktop layouts remain contained at 200% text"
+  ],
+  "errors": []
+}

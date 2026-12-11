@@ -1,0 +1,1147 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "pageWidth": 320,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 68.0625,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "scroll": 360,
+      "pageWidth": 360,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 68.0625,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "scroll": 375,
+      "pageWidth": 375,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 68.0625,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "pageWidth": 390,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 68.0625,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "scroll": 430,
+      "pageWidth": 430,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 68.0625,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "scroll": 568,
+      "pageWidth": 568,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 68.0625,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "pageWidth": 844,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 74.25,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "pageWidth": 768,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 74.25,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "pageWidth": 1024,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 74.25,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "scroll": 1280,
+      "pageWidth": 1280,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 74.25,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scroll": 1280,
+      "pageWidth": 1280,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 74.25,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "pageWidth": 1440,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 74.25,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scroll": 1920,
+      "pageWidth": 1920,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 74.25,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "scroll": 2560,
+      "pageWidth": 2560,
+      "clipped": [],
+      "interactive": [
+        {
+          "height": 48,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 74.25,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        },
+        {
+          "height": 112.5,
+          "visible": true
+        },
+        {
+          "height": 44,
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "Supplied contact details, valid destinations, correct email and telephone URI, and accessible map link",
+    "Back to top scrolls smoothly and restores focus to the header",
+    "Consultation action scrolls to and focuses the existing contact form",
+    "Shared footer and keyboard controls work on the product route; consultation navigates home to the form",
+    "Reduced motion keeps all content visible and makes scrolling immediate",
+    "No clipped footer content at 200% text on phones, tablets, or desktop"
+  ],
+  "errors": []
+}

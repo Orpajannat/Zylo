@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Microsoft",
+    "asset": "public/image/partners/microsoft.webp",
+    "width": 768,
+    "height": 256,
+    "tool": "built-in image_gen",
+    "prompt": "Use case: logo-brand. Asset type: transparent partner logo for a website. Faithfully recreate the supplied Microsoft logo as a clean high-resolution flat brand asset. The familiar four-square Microsoft symbol to the left: red-orange top left, green top right, cyan-blue bottom left, yellow bottom right, each separated by a small transparent cross gap. Gray clean sans-serif wordmark \"Microsoft\" to the right. Preserve exact official proportions and typography as faithfully as possible. Composition: horizontal lockup, tightly framed with a modest clear margin, logo fills most of a wide 3:1 canvas. Background: completely transparent alpha, including all space outside the mark and between letters. Solid flat original brand colors, precise crisp edges, no gradient, no shadows, no glow, no white haze, no dimensional rendering, no mockup, no plate or rectangle, no background texture, no extra text. Exact text accuracy is essential."
+  },
+  {
+    "name": "WHITEKLAY",
+    "asset": "public/image/partners/whiteklay.webp",
+    "width": 768,
+    "height": 256,
+    "tool": "built-in image_gen",
+    "prompt": "Use case: logo-brand. Asset type: transparent partner logo for a website. Faithfully recreate the supplied WHITEKLAY logo as a clean high-resolution flat brand asset. A medium/deep blue filled circle to the left containing a white stylized angular W/open-book mark, and the exact uppercase word \"WHITEKLAY\" in clean blue geometric lettering to the right. Match the supplied WHITEKLAY reference, a sleek wide technical wordmark. Composition: horizontal lockup, tightly framed with a modest clear margin, logo fills most of a wide 3:1 canvas. Background: completely transparent alpha, including all space outside the mark and between letters. Solid flat original brand colors, precise crisp edges, no gradient, no shadows, no glow, no white haze, no dimensional rendering, no mockup, no plate or rectangle, no background texture, no extra text. Exact text accuracy is essential."
+  },
+  {
+    "name": "Starburst",
+    "asset": "public/image/partners/starburst.webp",
+    "width": 768,
+    "height": 256,
+    "tool": "built-in image_gen",
+    "prompt": "Use case: logo-brand. Asset type: transparent partner logo for a website. Faithfully recreate the supplied Starburst logo as a clean high-resolution flat brand asset. Black Starburst wordmark: a black radial burst of many tapered spokes in a compact circular sunburst to the left, and the exact mixed-case text \"Starburst\" in a clean heavy modern sans-serif to the right. Match the supplied reference. Composition: horizontal lockup, tightly framed with a modest clear margin, logo fills most of a wide 3:1 canvas. Background: completely transparent alpha, including all space outside the mark and between letters. Solid flat original brand colors, precise crisp edges, no gradient, no shadows, no glow, no white haze, no dimensional rendering, no mockup, no plate or rectangle, no background texture, no extra text. Exact text accuracy is essential."
+  },
+  {
+    "name": "odoo",
+    "asset": "public/image/partners/odoo.webp",
+    "width": 768,
+    "height": 256,
+    "tool": "built-in image_gen",
+    "prompt": "Use case: logo-brand. Asset type: transparent partner logo for a website. Faithfully recreate the odoo logo as a clean high-resolution flat brand asset. The exact lowercase text \"odoo\" in the familiar very rounded geometric Odoo lettering: a tall ascender on the d and round o letters. Use a single solid rich muted purple #95438a for the letters; no rectangle behind the wordmark. The supplied reference has white letters on purple; this asset should use purple lettering so the wordmark stays recognizable on light partner cards. Composition: horizontal lockup, tightly framed with a modest clear margin, logo fills most of a wide 3:1 canvas. Background: completely transparent alpha, including all space outside the mark and between letters. Solid flat brand colors, precise crisp edges, no gradient, no shadows, no glow, no white haze, no dimensional rendering, no mockup, no plate or rectangle, no background texture, no extra text. Exact text accuracy is essential."
+  },
+  {
+    "name": "MINIO",
+    "asset": "public/image/partners/minio.webp",
+    "width": 768,
+    "height": 256,
+    "tool": "built-in image_gen",
+    "prompt": "Use case: logo-brand. Asset type: transparent partner logo for a website. Faithfully recreate the MINIO logo as a clean high-resolution flat brand asset. The exact uppercase wordmark \"MINIO\" in strong red/crimson #c80c39. Wide angular stylized M, thick straight I and N, thick I, and a thin rounded geometric O, matching the supplied MINIO reference. Wordmark only, no separate symbol. Composition: horizontal lockup, tightly framed with a modest clear margin, logo fills most of a wide 3:1 canvas. Background: completely transparent alpha, including all space outside the mark and between letters. Solid flat brand colors, precise crisp edges, no gradient, no shadows, no glow, no white haze, no dimensional rendering, no mockup, no plate or rectangle, no background texture, no extra text. Exact text accuracy is essential."
+  },
+  {
+    "name": "MOZARK",
+    "asset": "public/image/partners/mozark.webp",
+    "width": 768,
+    "height": 256,
+    "tool": "built-in image_gen",
+    "prompt": "Use case: logo-brand. Asset type: transparent partner logo for a website. Faithfully recreate the MOZARK logo as a clean high-resolution flat brand asset. A compact colorful geometric M mark on the left formed from magenta/pink and cyan/teal triangles, and the exact uppercase text \"MOZARK\" in thin clean black modern geometric sans-serif to the right. Match the supplied reference proportions and colors. Composition: horizontal lockup, tightly framed with a modest clear margin, logo fills most of a wide 3:1 canvas. Background: completely transparent alpha, including all space outside the mark and between letters. Solid flat brand colors, precise crisp edges, no gradient, no shadows, no glow, no white haze, no dimensional rendering, no mockup, no plate or rectangle, no background texture, no extra text. Exact text accuracy is essential."
+  },
+  {
+    "name": "databricks",
+    "asset": "public/image/partners/databricks.webp",
+    "width": 768,
+    "height": 256,
+    "tool": "built-in image_gen",
+    "prompt": "Use case: logo-brand. Asset type: transparent partner logo for a website. Faithfully recreate the databricks logo as a clean high-resolution flat brand asset. A red-orange outline icon of three layered geometric open diamond/stack shapes to the left, and the exact lowercase text \"databricks\" in bold rounded black sans-serif to the right. The layered red line icon is the familiar Databricks stacked platform mark. Composition: tightly framed horizontal brand lockup with a modest clear margin, logo fills most of a wide 3:1 canvas. Background: completely transparent alpha, including all space outside the mark and between letters. Solid flat brand colors, precise crisp edges, no shadows, no glow, no white haze, no dimensional rendering, no mockup, no plate or rectangle, no background texture, no extra text. Exact text accuracy is essential."
+  },
+  {
+    "name": "CONFLUENT",
+    "asset": "public/image/partners/confluent.webp",
+    "width": 768,
+    "height": 256,
+    "tool": "built-in image_gen",
+    "prompt": "Use case: logo-brand. Asset type: transparent partner logo for a website. Faithfully recreate the CONFLUENT logo as a clean high-resolution flat brand asset. A dark navy circular line icon on the left with abstract radiating horizontal and diagonal thin data lines inside, and the exact uppercase text \"CONFLUENT\" in a clean thin widely spaced navy sans-serif to the right. Preserve the horizontal mark and word arrangement shown in the supplied reference. Composition: tightly framed horizontal brand lockup with a modest clear margin, logo fills most of a wide 3:1 canvas. Background: completely transparent alpha, including all space outside the mark and between letters. Solid flat brand colors, precise crisp edges, no shadows, no glow, no white haze, no dimensional rendering, no mockup, no plate or rectangle, no background texture, no extra text. Exact text accuracy is essential."
+  },
+  {
+    "name": "BRAIN SYSTEM",
+    "asset": "public/image/partners/brain-system.webp",
+    "width": 768,
+    "height": 256,
+    "tool": "built-in image_gen",
+    "prompt": "Use case: logo-brand. Asset type: transparent partner logo for a website. Faithfully recreate the BRAIN SYSTEM logo as a clean high-resolution flat brand asset. A small stylized human brain silhouette built from thin multicolored connected polygon lines and nodes to the left. To its right the exact uppercase text \"BRAIN SYSTEM\" in bold sans-serif, BRAIN in green and SYSTEM in a harmonious mix of blue, orange, green and red letters. A small gray tagline directly underneath reads exactly \"Democratizing Artificial Intelligence\". The text must remain clear and spelled correctly. Match the colorful network-brain brand identity from the supplied reference. Composition: tightly framed horizontal brand lockup with a modest clear margin, logo fills most of a wide 3:1 canvas. Background: completely transparent alpha, including all space outside the mark and between letters. Solid flat brand colors, precise crisp edges, no shadows, no glow, no white haze, no dimensional rendering, no mockup, no plate or rectangle, no background texture, no extra text. Exact text accuracy is essential."
+  },
+  {
+    "name": "axentec",
+    "asset": "public/image/partners/axentec.webp",
+    "width": 768,
+    "height": 256,
+    "tool": "built-in image_gen",
+    "prompt": "Use case: logo-brand. Asset type: transparent partner logo for a website. Faithfully recreate the axentec logo as a clean high-resolution flat brand asset. The exact lowercase black wordmark \"axentec\" in a rounded friendly geometric sans-serif. Above the final portion of the word on the upper right is the distinctive compact geometric folded arrow/ribbon mark made from triangular facets of golden yellow, orange, coral, magenta, and deep purple. It resembles stacked right-pointing chevrons. Preserve the word below and icon above the right end as in the supplied Axentec reference. Composition: tightly framed horizontal brand lockup with a modest clear margin, logo fills most of a wide 3:1 canvas. Background: completely transparent alpha, including all space outside the mark and between letters. Solid flat brand colors, precise crisp edges, no shadows, no glow, no white haze, no dimensional rendering, no mockup, no plate or rectangle, no background texture, no extra text. Exact text accuracy is essential."
+  }
+]

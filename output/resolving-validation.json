@@ -1,0 +1,1805 @@
+{
+  "results": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "layout": "flow",
+      "width": 320,
+      "contentWidth": 320,
+      "documentWidth": 320,
+      "sceneHeight": 964,
+      "pinDistance": 0,
+      "buttons": [
+        {
+          "width": 44,
+          "height": 44,
+          "left": 138,
+          "right": 182
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 253.015625,
+          "right": 297.015625
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 209.09375,
+          "right": 253.09375
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 66.890625,
+          "right": 110.890625
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 22.96875,
+          "right": 66.96875
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 288
+    },
+    {
+      "dialog": "320x568",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 286,
+      "contentWidth": 286,
+      "bounds": {
+        "left": 16,
+        "right": 304,
+        "top": 16,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "layout": "flow",
+      "width": 360,
+      "contentWidth": 360,
+      "documentWidth": 360,
+      "sceneHeight": 936,
+      "pinDistance": 0,
+      "buttons": [
+        {
+          "width": 44,
+          "height": 44,
+          "left": 158,
+          "right": 202
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 289,
+          "right": 333
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 238.96875,
+          "right": 282.96875
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 77.015625,
+          "right": 121.015625
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 26.984375,
+          "right": 70.984375
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 328
+    },
+    {
+      "dialog": "360x640",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 326,
+      "contentWidth": 326,
+      "bounds": {
+        "left": 16,
+        "right": 344,
+        "top": 32.5,
+        "bottom": 607.5
+      },
+      "viewport": [
+        360,
+        640
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        375,
+        667
+      ],
+      "layout": "flow",
+      "width": 375,
+      "contentWidth": 375,
+      "documentWidth": 375,
+      "sceneHeight": 924,
+      "pinDistance": 0,
+      "buttons": [
+        {
+          "width": 44,
+          "height": 44,
+          "left": 165.5,
+          "right": 209.5
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 302.484375,
+          "right": 346.484375
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 250.171875,
+          "right": 294.171875
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 80.8125,
+          "right": 124.8125
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 28.5,
+          "right": 72.5
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 343
+    },
+    {
+      "dialog": "375x667",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 341,
+      "contentWidth": 341,
+      "bounds": {
+        "left": 16,
+        "right": 359,
+        "top": 57,
+        "bottom": 610
+      },
+      "viewport": [
+        375,
+        667
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "layout": "flow",
+      "width": 390,
+      "contentWidth": 390,
+      "documentWidth": 390,
+      "sceneHeight": 855,
+      "pinDistance": 0,
+      "buttons": [
+        {
+          "width": 44,
+          "height": 44,
+          "left": 173,
+          "right": 217
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 315.984375,
+          "right": 359.984375
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 261.375,
+          "right": 305.375
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 84.609375,
+          "right": 128.609375
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 30,
+          "right": 74
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 358
+    },
+    {
+      "dialog": "390x844",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 356,
+      "contentWidth": 356,
+      "bounds": {
+        "left": 16,
+        "right": 374,
+        "top": 145.5,
+        "bottom": 698.5
+      },
+      "viewport": [
+        390,
+        844
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "layout": "flow",
+      "width": 430,
+      "contentWidth": 430,
+      "documentWidth": 430,
+      "sceneHeight": 895,
+      "pinDistance": 0,
+      "buttons": [
+        {
+          "width": 44,
+          "height": 44,
+          "left": 193,
+          "right": 237
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 351.953125,
+          "right": 395.953125
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 291.265625,
+          "right": 335.265625
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 94.71875,
+          "right": 138.71875
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 34.03125,
+          "right": 78.03125
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 398
+    },
+    {
+      "dialog": "430x932",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 396,
+      "contentWidth": 396,
+      "bounds": {
+        "left": 16,
+        "right": 414,
+        "top": 200.5,
+        "bottom": 731.5
+      },
+      "viewport": [
+        430,
+        932
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        568,
+        320
+      ],
+      "layout": "flow",
+      "width": 568,
+      "contentWidth": 568,
+      "documentWidth": 568,
+      "sceneHeight": 897,
+      "pinDistance": 0,
+      "buttons": [
+        {
+          "width": 44,
+          "height": 44,
+          "left": 262,
+          "right": 306
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 440.921875,
+          "right": 484.921875
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 372.609375,
+          "right": 416.609375
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 151.375,
+          "right": 195.375
+        },
+        {
+          "width": 44,
+          "height": 44,
+          "left": 83.0625,
+          "right": 127.0625
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 448
+    },
+    {
+      "dialog": "568x320",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 28,
+        "right": 540,
+        "top": 16,
+        "bottom": 304
+      },
+      "viewport": [
+        568,
+        320
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "layout": "flow",
+      "width": 844,
+      "contentWidth": 844,
+      "documentWidth": 844,
+      "sceneHeight": 509,
+      "pinDistance": 0,
+      "buttons": [
+        {
+          "width": 48,
+          "height": 48,
+          "left": 212,
+          "right": 260
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 350.984375,
+          "right": 398.984375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 297.90625,
+          "right": 345.90625
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 126.078125,
+          "right": 174.078125
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 73,
+          "right": 121
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 348
+    },
+    {
+      "dialog": "844x390",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 166,
+        "right": 678,
+        "top": 16,
+        "bottom": 374
+      },
+      "viewport": [
+        844,
+        390
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "layout": "flow",
+      "width": 768,
+      "contentWidth": 768,
+      "documentWidth": 768,
+      "sceneHeight": 509,
+      "pinDistance": 0,
+      "buttons": [
+        {
+          "width": 48,
+          "height": 48,
+          "left": 174,
+          "right": 222
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 312.984375,
+          "right": 360.984375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 259.90625,
+          "right": 307.90625
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 88.078125,
+          "right": 136.078125
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 35,
+          "right": 83
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 348
+    },
+    {
+      "dialog": "768x1024",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 128,
+        "right": 640,
+        "top": 248.5,
+        "bottom": 775.5
+      },
+      "viewport": [
+        768,
+        1024
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "layout": "pinned",
+      "width": 1024,
+      "contentWidth": 1024,
+      "documentWidth": 1024,
+      "sceneHeight": 496,
+      "pinDistance": 670,
+      "buttons": [
+        {
+          "width": 48,
+          "height": 48,
+          "left": 232,
+          "right": 280
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 410.921875,
+          "right": 458.921875
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 342.609375,
+          "right": 390.609375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 121.375,
+          "right": 169.375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 53.0625,
+          "right": 101.0625
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 448
+    },
+    {
+      "dialog": "1024x768",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 256,
+        "right": 768,
+        "top": 120.5,
+        "bottom": 647.5
+      },
+      "viewport": [
+        1024,
+        768
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        1280,
+        600
+      ],
+      "layout": "flow",
+      "width": 1280,
+      "contentWidth": 1280,
+      "documentWidth": 1280,
+      "sceneHeight": 496,
+      "pinDistance": 0,
+      "buttons": [
+        {
+          "width": 48,
+          "height": 48,
+          "left": 296,
+          "right": 344
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 474.921875,
+          "right": 522.921875
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 406.609375,
+          "right": 454.609375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 185.375,
+          "right": 233.375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 117.0625,
+          "right": 165.0625
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 448
+    },
+    {
+      "dialog": "1280x600",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 384,
+        "right": 896,
+        "top": 36.5,
+        "bottom": 563.5
+      },
+      "viewport": [
+        1280,
+        600
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "layout": "pinned",
+      "width": 1280,
+      "contentWidth": 1280,
+      "documentWidth": 1280,
+      "sceneHeight": 496,
+      "pinDistance": 670,
+      "buttons": [
+        {
+          "width": 48,
+          "height": 48,
+          "left": 296,
+          "right": 344
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 474.921875,
+          "right": 522.921875
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 406.609375,
+          "right": 454.609375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 185.375,
+          "right": 233.375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 117.0625,
+          "right": 165.0625
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 448
+    },
+    {
+      "dialog": "1280x720",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 384,
+        "right": 896,
+        "top": 96.5,
+        "bottom": 623.5
+      },
+      "viewport": [
+        1280,
+        720
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "layout": "pinned",
+      "width": 1440,
+      "contentWidth": 1440,
+      "documentWidth": 1440,
+      "sceneHeight": 496,
+      "pinDistance": 670,
+      "buttons": [
+        {
+          "width": 48,
+          "height": 48,
+          "left": 376,
+          "right": 424
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 554.921875,
+          "right": 602.921875
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 486.609375,
+          "right": 534.609375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 265.375,
+          "right": 313.375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 197.0625,
+          "right": 245.0625
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 448
+    },
+    {
+      "dialog": "1440x900",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 464,
+        "right": 976,
+        "top": 186.5,
+        "bottom": 713.5
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "layout": "pinned",
+      "width": 1920,
+      "contentWidth": 1920,
+      "documentWidth": 1920,
+      "sceneHeight": 496,
+      "pinDistance": 670,
+      "buttons": [
+        {
+          "width": 48,
+          "height": 48,
+          "left": 552,
+          "right": 600
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 730.921875,
+          "right": 778.921875
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 662.609375,
+          "right": 710.609375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 441.375,
+          "right": 489.375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 373.0625,
+          "right": 421.0625
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 448
+    },
+    {
+      "dialog": "1920x1080",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 704,
+        "right": 1216,
+        "top": 276.5,
+        "bottom": 803.5
+      },
+      "viewport": [
+        1920,
+        1080
+      ],
+      "steps": 3
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "layout": "pinned",
+      "width": 2560,
+      "contentWidth": 2560,
+      "documentWidth": 2560,
+      "sceneHeight": 496,
+      "pinDistance": 670,
+      "buttons": [
+        {
+          "width": 48,
+          "height": 48,
+          "left": 872,
+          "right": 920
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 1050.921875,
+          "right": 1098.921875
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 982.609375,
+          "right": 1030.609375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 761.375,
+          "right": 809.375
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "left": 693.0625,
+          "right": 741.0625
+        }
+      ],
+      "panelClipped": false,
+      "orbitWidth": 448
+    },
+    {
+      "dialog": "2560x1440",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 1024,
+        "right": 1536,
+        "top": 456.5,
+        "bottom": 983.5
+      },
+      "viewport": [
+        2560,
+        1440
+      ],
+      "steps": 3
+    },
+    {
+      "choice": 0,
+      "viewport": [
+        1440,
+        900
+      ],
+      "active": 0,
+      "panels": [
+        {
+          "i": 0,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "dialog": "topic 0 at 1440",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 464,
+        "right": 976,
+        "top": 186.5,
+        "bottom": 713.5
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "steps": 3
+    },
+    {
+      "choice": 1,
+      "viewport": [
+        1440,
+        900
+      ],
+      "active": 1,
+      "panels": [
+        {
+          "i": 1,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "dialog": "topic 1 at 1440",
+      "open": true,
+      "title": "One connected business environment",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 464,
+        "right": 976,
+        "top": 186.5,
+        "bottom": 713.5
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "steps": 3
+    },
+    {
+      "choice": 2,
+      "viewport": [
+        1440,
+        900
+      ],
+      "active": 2,
+      "panels": [
+        {
+          "i": 2,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "dialog": "topic 2 at 1440",
+      "open": true,
+      "title": "Move from hindsight to foresight",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 464,
+        "right": 976,
+        "top": 186.5,
+        "bottom": 713.5
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "steps": 3
+    },
+    {
+      "choice": 3,
+      "viewport": [
+        1440,
+        900
+      ],
+      "active": 3,
+      "panels": [
+        {
+          "i": 3,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "dialog": "topic 3 at 1440",
+      "open": true,
+      "title": "Make useful information easy to reach",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 464,
+        "right": 976,
+        "top": 186.5,
+        "bottom": 713.5
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "steps": 3
+    },
+    {
+      "choice": 4,
+      "viewport": [
+        1440,
+        900
+      ],
+      "active": 4,
+      "panels": [
+        {
+          "i": 4,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 1,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "dialog": "topic 4 at 1440",
+      "open": true,
+      "title": "A clearer view of business performance",
+      "focus": true,
+      "width": 510,
+      "contentWidth": 510,
+      "bounds": {
+        "left": 464,
+        "right": 976,
+        "top": 186.5,
+        "bottom": 713.5
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "steps": 3
+    },
+    {
+      "choice": 0,
+      "viewport": [
+        320,
+        568
+      ],
+      "active": 0,
+      "panels": [
+        {
+          "i": 0,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "dialog": "topic 0 at 320",
+      "open": true,
+      "title": "From paper records to usable data",
+      "focus": true,
+      "width": 286,
+      "contentWidth": 286,
+      "bounds": {
+        "left": 16,
+        "right": 304,
+        "top": 16,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "steps": 3
+    },
+    {
+      "choice": 1,
+      "viewport": [
+        320,
+        568
+      ],
+      "active": 1,
+      "panels": [
+        {
+          "i": 1,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "dialog": "topic 1 at 320",
+      "open": true,
+      "title": "One connected business environment",
+      "focus": true,
+      "width": 286,
+      "contentWidth": 286,
+      "bounds": {
+        "left": 16,
+        "right": 304,
+        "top": 16,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "steps": 3
+    },
+    {
+      "choice": 2,
+      "viewport": [
+        320,
+        568
+      ],
+      "active": 2,
+      "panels": [
+        {
+          "i": 2,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "dialog": "topic 2 at 320",
+      "open": true,
+      "title": "Move from hindsight to foresight",
+      "focus": true,
+      "width": 286,
+      "contentWidth": 286,
+      "bounds": {
+        "left": 16,
+        "right": 304,
+        "top": 16,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "steps": 3
+    },
+    {
+      "choice": 3,
+      "viewport": [
+        320,
+        568
+      ],
+      "active": 3,
+      "panels": [
+        {
+          "i": 3,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "dialog": "topic 3 at 320",
+      "open": true,
+      "title": "Make useful information easy to reach",
+      "focus": true,
+      "width": 286,
+      "contentWidth": 286,
+      "bounds": {
+        "left": 16,
+        "right": 304,
+        "top": 16,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "steps": 3
+    },
+    {
+      "choice": 4,
+      "viewport": [
+        320,
+        568
+      ],
+      "active": 4,
+      "panels": [
+        {
+          "i": 4,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 1,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "dialog": "topic 4 at 320",
+      "open": true,
+      "title": "A clearer view of business performance",
+      "focus": true,
+      "width": 286,
+      "contentWidth": 286,
+      "bounds": {
+        "left": 16,
+        "right": 304,
+        "top": 16,
+        "bottom": 552
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "steps": 3
+    },
+    {
+      "scrollStep": 0,
+      "active": 0,
+      "panels": [
+        {
+          "i": 0,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "scrollStep": 1,
+      "active": 1,
+      "panels": [
+        {
+          "i": 1,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "scrollStep": 2,
+      "active": 2,
+      "panels": [
+        {
+          "i": 2,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "scrollStep": 3,
+      "active": 3,
+      "panels": [
+        {
+          "i": 3,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 1,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 0,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "scrollStep": 4,
+      "active": 4,
+      "panels": [
+        {
+          "i": 4,
+          "visible": true,
+          "hidden": "false"
+        }
+      ],
+      "images": [
+        {
+          "i": 0,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 1,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 2,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 3,
+          "opacity": 0,
+          "loaded": true
+        },
+        {
+          "i": 4,
+          "opacity": 1,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "motion": {
+        "live": true,
+        "pausedOffscreen": true
+      }
+    },
+    {
+      "reducedMotion": {
+        "pinned": false,
+        "followVisible": false
+      }
+    },
+    {
+      "enlargedText": {
+        "width": 1440,
+        "contentWidth": 1440,
+        "panelWidth": 494,
+        "panelContentWidth": 494
+      }
+    },
+    {
+      "dialog": "enlarged text at 1440",
+      "open": true,
+      "title": "A clearer view of business performance",
+      "focus": true,
+      "width": 1022,
+      "contentWidth": 1022,
+      "bounds": {
+        "left": 208,
+        "right": 1232,
+        "top": 32,
+        "bottom": 868
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "steps": 3
+    },
+    {
+      "enlargedText": {
+        "width": 320,
+        "contentWidth": 320,
+        "panelWidth": 174,
+        "panelContentWidth": 174
+      }
+    },
+    {
+      "dialog": "enlarged text at 320",
+      "open": true,
+      "title": "A clearer view of business performance",
+      "focus": true,
+      "width": 254,
+      "contentWidth": 254,
+      "bounds": {
+        "left": 32,
+        "right": 288,
+        "top": 32,
+        "bottom": 536
+      },
+      "viewport": [
+        320,
+        568
+      ],
+      "steps": 3
+    },
+    {
+      "keyboardFocusTrap": [
+        {
+          "viewport": [
+            1440,
+            900
+          ],
+          "tab": 8,
+          "shiftTab": 5,
+          "escape": true,
+          "focusRestored": true
+        },
+        {
+          "viewport": [
+            320,
+            568
+          ],
+          "tab": 8,
+          "shiftTab": 5,
+          "escape": true,
+          "focusRestored": true
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

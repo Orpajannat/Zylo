@@ -1,0 +1,291 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "height": 568,
+      "scroll": 320,
+      "pageWidth": 320,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 64,
+      "headerHeight": 64
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "scroll": 360,
+      "pageWidth": 360,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 64,
+      "headerHeight": 64
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "scroll": 375,
+      "pageWidth": 375,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 64,
+      "headerHeight": 64
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "pageWidth": 390,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 64,
+      "headerHeight": 64
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "scroll": 430,
+      "pageWidth": 430,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 64,
+      "headerHeight": 64
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "scroll": 568,
+      "pageWidth": 568,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 64,
+      "headerHeight": 64
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scroll": 844,
+      "pageWidth": 844,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 82.78125,
+      "headerHeight": 82.78125
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "pageWidth": 768,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 82.78125,
+      "headerHeight": 82.78125
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "pageWidth": 1024,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 82.78125,
+      "headerHeight": 82.78125
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "scroll": 1280,
+      "pageWidth": 1280,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 85.609375,
+      "headerHeight": 85.609375
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scroll": 1280,
+      "pageWidth": 1280,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 85.609375,
+      "headerHeight": 85.609375
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440,
+      "pageWidth": 1440,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 85.609375,
+      "headerHeight": 85.609375
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scroll": 1920,
+      "pageWidth": 1920,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 85.609375,
+      "headerHeight": 85.609375
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "scroll": 2560,
+      "pageWidth": 2560,
+      "clipped": [],
+      "controls": [
+        {
+          "height": 48,
+          "opacity": 1
+        },
+        {
+          "height": 48,
+          "opacity": 1
+        }
+      ],
+      "imageLoaded": true,
+      "heroTop": 85.609375,
+      "headerHeight": 85.609375
+    }
+  ],
+  "checks": [
+    "Both hero actions scroll to existing sections and move keyboard focus on desktop and phone",
+    "Artwork floats onscreen, pauses offscreen, and responds to ScrollTrigger parallax",
+    "Reduced motion shows all content, stops ambient animation and makes keyboard scrolling immediate",
+    "No clipped hero text or controls at 200% text on phone, tablet or desktop"
+  ],
+  "errors": []
+}

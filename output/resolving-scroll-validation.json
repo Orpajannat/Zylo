@@ -1,0 +1,152 @@
+{
+  "results": [
+    {
+      "smoothProgress": {
+        "initialArc": 803,
+        "samples": [
+          733,
+          587,
+          431,
+          285,
+          222,
+          177,
+          154,
+          138,
+          133,
+          130,
+          129,
+          128
+        ],
+        "finalArc": 127
+      },
+      "forward": {
+        "active": 4,
+        "visible": [
+          4
+        ],
+        "layout": "pinned",
+        "sceneHeight": 496,
+        "documentWidth": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "reverse": {
+        "active": 1,
+        "visible": [
+          1
+        ],
+        "layout": "pinned",
+        "sceneHeight": 496,
+        "documentWidth": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "pinStable": true
+    },
+    {
+      "manualArc": 844,
+      "resumed": {
+        "active": 1,
+        "visible": [
+          1
+        ],
+        "layout": "pinned",
+        "sceneHeight": 496,
+        "documentWidth": 1440,
+        "width": 1440
+      }
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "active": 3,
+      "visible": [
+        3
+      ],
+      "layout": "flow",
+      "sceneHeight": 964,
+      "documentWidth": 320,
+      "width": 320
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "active": 3,
+      "visible": [
+        3
+      ],
+      "layout": "flow",
+      "sceneHeight": 509,
+      "documentWidth": 768,
+      "width": 768
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "active": 3,
+      "visible": [
+        3
+      ],
+      "layout": "flow",
+      "sceneHeight": 509,
+      "documentWidth": 844,
+      "width": 844
+    },
+    {
+      "viewport": [
+        1280,
+        600
+      ],
+      "active": 3,
+      "visible": [
+        3
+      ],
+      "layout": "flow",
+      "sceneHeight": 496,
+      "documentWidth": 1280,
+      "width": 1280
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "active": 3,
+      "visible": [
+        3
+      ],
+      "layout": "pinned",
+      "sceneHeight": 496,
+      "documentWidth": 1440,
+      "width": 1440
+    },
+    {
+      "reduced": {
+        "active": 3,
+        "visible": [
+          3
+        ],
+        "sceneHeight": 496,
+        "documentWidth": 1440,
+        "width": 1440
+      },
+      "reducedArc": 211
+    },
+    {
+      "smoothFollowResume": {
+        "before": 844,
+        "during": 540,
+        "after": 465
+      }
+    }
+  ],
+  "failures": []
+}

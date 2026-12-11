@@ -1,0 +1,449 @@
+{
+  "layouts": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "width": 320,
+      "scrollWidth": 320,
+      "pageWidth": 320,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "asideHeight": 200,
+      "heading": {
+        "top": 188.671875,
+        "bottom": 388.265625
+      },
+      "list": {
+        "top": 420.265625,
+        "bottom": 1602.265625
+      },
+      "support": {
+        "top": 1660.265625,
+        "bottom": 2071.0625
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        360,
+        640
+      ],
+      "width": 360,
+      "scrollWidth": 360,
+      "pageWidth": 360,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "asideHeight": 176,
+      "heading": {
+        "top": 246.453125,
+        "bottom": 422.046875
+      },
+      "list": {
+        "top": 454.046875,
+        "bottom": 1460.046875
+      },
+      "support": {
+        "top": 1518.046875,
+        "bottom": 1943.234375
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        375,
+        667
+      ],
+      "width": 375,
+      "scrollWidth": 375,
+      "pageWidth": 375,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "asideHeight": 176,
+      "heading": {
+        "top": 260.546875,
+        "bottom": 436.140625
+      },
+      "list": {
+        "top": 468.140625,
+        "bottom": 1446.140625
+      },
+      "support": {
+        "top": 1504.140625,
+        "bottom": 1929.328125
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "pageWidth": 390,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "asideHeight": 176,
+      "heading": {
+        "top": 349.015625,
+        "bottom": 524.609375
+      },
+      "list": {
+        "top": 556.609375,
+        "bottom": 1534.609375
+      },
+      "support": {
+        "top": 1592.609375,
+        "bottom": 2017.796875
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "width": 430,
+      "scrollWidth": 430,
+      "pageWidth": 430,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "asideHeight": 176,
+      "heading": {
+        "top": 392.84375,
+        "bottom": 568.4375
+      },
+      "list": {
+        "top": 600.4375,
+        "bottom": 1522.4375
+      },
+      "support": {
+        "top": 1580.4375,
+        "bottom": 2005.625
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        568,
+        320
+      ],
+      "width": 568,
+      "scrollWidth": 568,
+      "pageWidth": 568,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "asideHeight": 176,
+      "heading": {
+        "top": 86.875,
+        "bottom": 262.46875
+      },
+      "list": {
+        "top": 294.46875,
+        "bottom": 1136.46875
+      },
+      "support": {
+        "top": 1168.46875,
+        "bottom": 1569.65625
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "width": 844,
+      "scrollWidth": 844,
+      "pageWidth": 844,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "asideHeight": 187,
+      "heading": {
+        "top": 120.09375,
+        "bottom": 307.5
+      },
+      "list": {
+        "top": 347.5,
+        "bottom": 1165.5
+      },
+      "support": {
+        "top": 1205.5,
+        "bottom": 1614.6875
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "width": 768,
+      "scrollWidth": 768,
+      "pageWidth": 768,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "asideHeight": 184,
+      "heading": {
+        "top": 438.765625,
+        "bottom": 622.359375
+      },
+      "list": {
+        "top": 662.359375,
+        "bottom": 1480.359375
+      },
+      "support": {
+        "top": 1520.359375,
+        "bottom": 1929.546875
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "width": 1024,
+      "scrollWidth": 1024,
+      "pageWidth": 1024,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "asideHeight": 668,
+      "heading": {
+        "top": 971.53125,
+        "bottom": 1174.46875
+      },
+      "list": {
+        "top": 971.53125,
+        "bottom": 1853.53125
+      },
+      "support": {
+        "top": 1206.46875,
+        "bottom": 1639.65625
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        1280,
+        600
+      ],
+      "width": 1280,
+      "scrollWidth": 1280,
+      "pageWidth": 1280,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "asideHeight": 690,
+      "heading": {
+        "top": -322.390625,
+        "bottom": -97.296875
+      },
+      "list": {
+        "top": -322.390625,
+        "bottom": 495.609375
+      },
+      "support": {
+        "top": -65.296875,
+        "bottom": 367.890625
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "width": 1280,
+      "scrollWidth": 1280,
+      "pageWidth": 1280,
+      "sticky": "false",
+      "position": "relative",
+      "top": "0px",
+      "asideHeight": 690,
+      "heading": {
+        "top": 265.796875,
+        "bottom": 490.890625
+      },
+      "list": {
+        "top": 265.796875,
+        "bottom": 1083.796875
+      },
+      "support": {
+        "top": 522.890625,
+        "bottom": 956.078125
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "pageWidth": 1440,
+      "sticky": "true",
+      "position": "sticky",
+      "top": "102px",
+      "asideHeight": 701,
+      "heading": {
+        "top": 351.515625,
+        "bottom": 586.953125
+      },
+      "list": {
+        "top": 351.515625,
+        "bottom": 1169.515625
+      },
+      "support": {
+        "top": 618.953125,
+        "bottom": 1052.140625
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "width": 1920,
+      "scrollWidth": 1920,
+      "pageWidth": 1920,
+      "sticky": "true",
+      "position": "sticky",
+      "top": "102px",
+      "asideHeight": 677,
+      "heading": {
+        "top": 441.078125,
+        "bottom": 676.515625
+      },
+      "list": {
+        "top": 441.078125,
+        "bottom": 1259.078125
+      },
+      "support": {
+        "top": 708.515625,
+        "bottom": 1117.703125
+      },
+      "visibleSupports": 1
+    },
+    {
+      "viewport": [
+        2560,
+        1440
+      ],
+      "width": 2560,
+      "scrollWidth": 2560,
+      "pageWidth": 2560,
+      "sticky": "true",
+      "position": "sticky",
+      "top": "102px",
+      "asideHeight": 677,
+      "heading": {
+        "top": 620.859375,
+        "bottom": 856.296875
+      },
+      "list": {
+        "top": 620.859375,
+        "bottom": 1438.859375
+      },
+      "support": {
+        "top": 888.296875,
+        "bottom": 1297.484375
+      },
+      "visibleSupports": 1
+    }
+  ],
+  "accordion": [
+    {
+      "width": 1440,
+      "question": 1,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "question": 2,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "question": 3,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "question": 4,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "question": 5,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "question": 6,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "question": 7,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "question": 1,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "question": 2,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "question": 3,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "question": 4,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "question": 5,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "question": 6,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "question": 7,
+      "passed": true
+    }
+  ],
+  "checks": [
+    "Accordion keyboard: arrows, wrapping, Home, End, Enter",
+    "Rapid switching settles to one answer",
+    "Ambient SVG motion runs onscreen and pauses offscreen",
+    "Contact link smoothly scrolls to and focuses existing form",
+    "Reduced motion displays answers immediately and stops ambient animation",
+    "FAQ stays within viewport and answers remain unclipped at 200% text"
+  ],
+  "errors": []
+}
