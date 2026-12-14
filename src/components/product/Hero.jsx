@@ -2,6 +2,7 @@
 
 import { useCallback, useLayoutEffect, useRef, useSyncExternalStore } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ScrollToPlugin } from "gsap/ScrollToPlugin";
@@ -122,7 +123,7 @@ export default function ProductHero() {
             <p className="ph-copy mt-6 max-w-[34rem] text-sm leading-7 text-[#54738A] sm:text-base sm:leading-8">Bring your operations, data, and decisions together. Explore ERP, analytics, cloud, and AI solutions tailored to how your business works.</p>
             <div className="ph-actions mt-7 flex min-w-0 flex-wrap gap-3 sm:mt-8">
               <a href="#product-solutions" onClick={(event) => goToSection(event, "product-solutions")} className="group inline-flex min-h-12 max-w-full items-center justify-between gap-4 rounded-xl bg-[#087EAE] px-5 py-3 text-sm font-semibold text-white shadow-[0_12px_28px_-18px_rgba(8,126,174,0.65)] transition-colors hover:bg-[#17508F] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#087EAE] motion-reduce:transition-none"><span className="min-w-0 break-words">Explore solutions</span><Icon type="arrow" className="size-4 shrink-0 transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" /></a>
-              <a href="#footer-contact-heading" onClick={(event) => goToSection(event, "footer-contact-heading")} className="group inline-flex min-h-12 max-w-full items-center justify-between gap-4 rounded-xl border border-[#C6DEEC] bg-white/80 px-5 py-3 text-sm font-semibold text-[#245678] transition-colors hover:border-[#1686B6] hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#087EAE] motion-reduce:transition-none"><span className="min-w-0 break-words">Talk to an expert</span><Icon type="diagonal" className="size-4 shrink-0 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transform-none motion-reduce:transition-none" /></a>
+              <Link href="/contact#contact-form" className="group inline-flex min-h-12 max-w-full items-center justify-between gap-4 rounded-xl border border-[#C6DEEC] bg-white/80 px-5 py-3 text-sm font-semibold text-[#245678] transition-colors hover:border-[#1686B6] hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#087EAE] motion-reduce:transition-none"><span className="min-w-0 break-words">Talk to an expert</span><Icon type="diagonal" className="size-4 shrink-0 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transform-none motion-reduce:transition-none" /></Link>
             </div>
             <p className="ph-copy mt-5 text-[11px] leading-6 text-[#5D7B91]">Start with your goals. Connect the right platforms.</p>
           </div>

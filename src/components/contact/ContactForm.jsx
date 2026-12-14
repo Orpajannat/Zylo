@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import ContactMotion, { useReducedMotion } from "./ContactMotion";
 import ContactIcon from "./ContactIcon";
@@ -14,6 +15,17 @@ const FIELDS = [
   { name: "phone", label: "Phone number", type: "tel", placeholder: "+880…", autoComplete: "tel", required: false, maxLength: 40 },
   { name: "company", label: "Company name", type: "text", placeholder: "Your company", autoComplete: "organization", required: false, maxLength: 200 },
 ];
+
+function ServiceSelect({ defaultValue = "" }) {
+  return <select id="contact-interest" name="interest" required defaultValue={defaultValue} className={fieldClass}><option value="" disabled>Select a service</option>{SERVICES.map(service => <option key={service} value={service}>{service}</option>)}</select>;
+}
+
+function InterestSelect() {
+  const params = useSearchParams();
+  const interest = params.get("interest");
+  const selected = SERVICES.includes(interest) ? interest : "";
+  return <ServiceSelect key={selected} defaultValue={selected} />;
+}
 
 export default function ContactForm() {
   const request = useRef(null);
@@ -77,7 +89,7 @@ export default function ContactForm() {
         <fieldset disabled={sending} className="grid min-w-0 gap-x-5 gap-y-5 border-0 p-0 sm:grid-cols-2">
           <legend className="sr-only">Project enquiry details</legend>
           {FIELDS.map((field) => <div key={field.name} className="min-w-0"><label htmlFor={"contact-" + field.name} className="mb-2 block text-xs font-semibold leading-5 text-[#365E7B] [overflow-wrap:anywhere]">{field.label}{field.required ? <span aria-hidden="true" className="ml-1 text-[#17508F]">*</span> : <span className="ml-1 inline-block font-normal text-[#658195]">(optional)</span>}</label><input {...field} id={"contact-" + field.name} className={fieldClass} /></div>)}
-          <div className="min-w-0 sm:col-span-2"><label htmlFor="contact-interest" className="mb-2 block text-xs font-semibold leading-5 text-[#365E7B] [overflow-wrap:anywhere]">What are you interested in?<span aria-hidden="true" className="ml-1 text-[#17508F]">*</span></label><select id="contact-interest" name="interest" required defaultValue="" className={fieldClass}><option value="" disabled>Select a service</option>{SERVICES.map((service) => <option key={service} value={service}>{service}</option>)}</select></div>
+          <div className="min-w-0 sm:col-span-2"><label htmlFor="contact-interest" className="mb-2 block text-xs font-semibold leading-5 text-[#365E7B] [overflow-wrap:anywhere]">What are you interested in?<span aria-hidden="true" className="ml-1 text-[#17508F]">*</span></label><Suspense fallback={<ServiceSelect />}><InterestSelect /></Suspense></div>
           <div className="min-w-0 sm:col-span-2"><label htmlFor="contact-message" className="mb-2 block text-xs font-semibold leading-5 text-[#365E7B] [overflow-wrap:anywhere]">Your message<span aria-hidden="true" className="ml-1 text-[#17508F]">*</span></label><textarea id="contact-message" name="message" required maxLength={5000} rows={5} placeholder="Tell us about your goals, current setup, or project requirements…" className={[fieldClass, "min-h-36 resize-y"].join(" ")} /></div>
           <div className="flex min-w-0 flex-wrap items-center justify-between gap-4 border-t border-[#E1ECF4] pt-5 sm:col-span-2">
             <p className="max-w-[25ch] text-[11px] leading-6 text-[#5C788E]">{endpoint ? "We’ll get back to the email you provide." : "Prepare your message, then send it through your email app."}</p>

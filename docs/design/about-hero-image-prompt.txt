@@ -1,0 +1,12 @@
+Generated with the built-in image_gen tool.
+
+Use case: stylized-concept
+Asset type: original background artwork for the About hero of a technology consulting company focused on ERP, data platforms, and AI automation.
+Primary request: create a sophisticated cinematic 3D visualization of fragmented enterprise systems becoming one connected intelligent network.
+Scene/backdrop: deep ink navy, almost black studio space with a subtle indigo atmospheric haze.
+Subject: an elegant sculptural network of translucent blue glass rectangular data towers and small floating glass blocks linked by delicate luminous cyan fiber optic paths. Connections converge into a brighter central glass structure. A few soft white highlights, subtle realistic reflections, precise architectural detailing, beautiful restrained lighting.
+Composition/framing: wide landscape 2:1 composition. The network is concentrated in the rightmost 55 percent and lower right, with dark, uncluttered negative space on the left 45 percent for website text. Viewed at a low isometric angle, depth and layered connections, entire main structure visible with generous margin. Some very fine paths travel leftward and fade into darkness.
+Lighting/mood: premium, calm, intelligent, architectural, believable glass materials, blue and cyan illumination, no purple.
+Constraints: artwork only, no interface, no text, no letters, no numbers, no logos, no watermark, no people, no robots, no brain shapes, no globe, no decorative frame. Keep left side dark navy for excellent text contrast.
+
+Project asset: public/image/about-connected-systems.webp

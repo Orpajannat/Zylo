@@ -9,7 +9,7 @@ export const CONTACT = {
   map: "https://maps.google.com/maps?q=Zylo%20Lab%2CHouse%3A%20379%2C%20Road%3A%206%2C%20DOHS%20Baridhara%2C%20Dhaka%2C%20Bangladesh&t=m&z=17&output=embed&iwloc=near",
 };
 
-export const SERVICES = ["Data analytics", "Business Intelligence", "Big Data Solutions", "Microsoft Cloud", "Odoo ERP", "Integration Services", "General Inquiry"];
+export const SERVICES = ["Data analytics", "Business Intelligence", "Big Data Solutions", "Microsoft Cloud", "Odoo ERP", "Integration Services", "Data Strategy", "AI Strategy", "Data Visualization", "Oracle ERP", "Data Platform Monetization", "Careers", "Client Referral", "Partnership", "Product Demo", "General Inquiry"];
 
 export function emailDraft(values) {
   const subject = `${values.interest}: ${values.company || values.name}`;

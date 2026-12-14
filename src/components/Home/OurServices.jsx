@@ -5,38 +5,40 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 import Image from "next/image";
+import Link from "next/link";
+import { serviceRoutes } from "../layout/navigation";
 
 const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--sv-display" });
 const body = Inter({ subsets: ["latin"], variable: "--sv-body" });
 
 const SERVICES = [
   {
-    title: "Data Consultancy",
+    title: "Data Consultancy", href: serviceRoutes.analytics + "#data-challenges",
     image: "/image/services/data-consultancy.webp",
     text: "Designing data governance models and solution architectures that protect and expand your organizational information value.",
   },
   {
-    title: "Data Analytics",
+    title: "Data Analytics", href: serviceRoutes.analytics,
     image: "/image/services/data-analytics.webp",
     text: "Structuring and analyzing multi-source datasets to deliver clear, visual insights that support evidence-based decisions.",
   },
   {
-    title: "BI & Visualization",
+    title: "BI & Visualization", href: serviceRoutes.intelligence,
     image: "/image/services/bi-visualization.webp",
     text: "Implementing interactive Power BI dashboards with incremental ETL pipelines for real-time executive monitoring and reporting.",
   },
   {
-    title: "Big Data Engineering",
+    title: "Big Data Engineering", href: serviceRoutes["big-data"],
     image: "/image/services/big-data-engineering.webp",
     text: "Building scalable enterprise data environments using Cloudera and Databricks to manage high-volume, high-velocity datasets.",
   },
   {
-    title: "ERP Implementation",
+    title: "ERP Implementation", href: serviceRoutes.erp,
     image: "/image/services/erp-implementation.webp",
     text: "Developing customized ERP systems aligned with your business logic, operational controls, and budget parameters.",
   },
   {
-    title: "Advanced Data Science",
+    title: "Advanced Data Science", href: serviceRoutes.analytics + "#capability-predictive",
     image: "/image/services/advanced-data-science.webp",
     text: "Applying Python-based machine learning models for predictive forecasting, workforce planning, and operational trend analysis.",
   },
@@ -347,7 +349,7 @@ export default function OurServices() {
             {SERVICES.map((s, i) => (
               <article key={s.title} className="sv-row flex flex-col justify-center py-8 lg:min-h-[58svh] lg:py-12">
                 <h3 className="font-[family-name:var(--sv-display)] text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
-                  {s.title}
+                  <Link href={s.href} className="rounded-sm transition-colors hover:text-sky-600 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-500">{s.title}<span className="sr-only"> - explore service</span></Link>
                 </h3>
                 <p className="mt-4 max-w-[46ch] text-base leading-7 md:text-lg md:leading-8">{s.text}</p>
 

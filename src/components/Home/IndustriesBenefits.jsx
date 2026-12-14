@@ -5,7 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 
 const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--ib-display" });
@@ -97,7 +96,6 @@ function Arrow({ className = "size-4" }) {
 export default function IndustriesBenefits() {
   const root = useRef(null);
   const tablist = useRef(null);
-  const contactScroll = useRef({ tween: null });
   const [activeIndex, setActiveIndex] = useState(2);
   const reduced = useMediaQuery("(prefers-reduced-motion: reduce)");
   const wide = useMediaQuery("(min-width: 1024px)");
@@ -115,22 +113,8 @@ export default function IndustriesBenefits() {
     tablist.current.querySelectorAll('[role="tab"]')[next].focus({ preventScroll: !wide });
   };
 
-  const goToContact = (event) => {
-    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const target = document.getElementById("contact-form");
-    if (!target) return;
-    event.preventDefault();
-    const headerHeight = Math.ceil(document.querySelector("body > header")?.getBoundingClientRect().height || 0);
-    contactScroll.current.tween?.kill();
-    contactScroll.current.tween = gsap.to(window, {
-      scrollTo: { y: target, offsetY: headerHeight + 16, autoKill: true },
-      duration: reduced ? 0 : 1.3, ease: "power2.inOut",
-      onComplete: () => target.querySelector("input")?.focus({ preventScroll: true }),
-    });
-  };
-
   useLayoutEffect(() => {
-    gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+    gsap.registerPlugin(ScrollTrigger);
     const el = root.current;
     const context = gsap.context(() => {
       gsap.fromTo(".ib-content", { opacity: reduced ? 1 : 0, y: reduced ? 0 : 12 }, {
@@ -159,8 +143,7 @@ export default function IndustriesBenefits() {
   }, [activeIndex, reduced, wide]);
 
   useEffect(() => {
-    const scrollState = contactScroll.current;
-    if (reduced) return () => scrollState.tween?.kill();
+    if (reduced) return;
     const el = root.current;
     let visible = false;
     let loops = [];
@@ -183,7 +166,6 @@ export default function IndustriesBenefits() {
     return () => {
       observer.disconnect();
       document.removeEventListener("visibilitychange", sync);
-      scrollState.tween?.kill();
       context.revert();
     };
   }, [reduced]);
@@ -255,7 +237,7 @@ export default function IndustriesBenefits() {
                   <h3 className="font-[family-name:var(--ib-display)] text-[clamp(1.8rem,2.5vw,2.7rem)] font-semibold leading-[1.08] tracking-tight [overflow-wrap:anywhere]">{item.name}</h3>
                   <p className="mt-3 text-sm font-medium leading-6 text-[#355E7C] [overflow-wrap:anywhere]">{item.focus}</p>
                   <p className="mt-4 text-sm leading-7 text-[#526E84] [overflow-wrap:anywhere]">{item.description}</p>
-                  <Link href="#contact-form" onClick={goToContact} className="group mt-6 inline-flex min-h-11 max-w-full items-center gap-3 rounded-lg border border-[#B8D7E9] px-4 py-2.5 text-xs font-semibold text-[#17508F] transition-colors hover:border-[#168CBD] hover:bg-[#E9F5FC] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#147FAE] motion-reduce:transition-none"><span className="min-w-0 break-words">Discuss your industry</span><Arrow className="size-4 shrink-0 transition-transform group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" /></Link>
+                  <Link href="/contact#contact-form" className="group mt-6 inline-flex min-h-11 max-w-full items-center gap-3 rounded-lg border border-[#B8D7E9] px-4 py-2.5 text-xs font-semibold text-[#17508F] transition-colors hover:border-[#168CBD] hover:bg-[#E9F5FC] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#147FAE] motion-reduce:transition-none"><span className="min-w-0 break-words">Discuss your industry</span><Arrow className="size-4 shrink-0 transition-transform group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" /></Link>
                 </div>
                 <div className="min-w-0 border-t border-[#DCE8F1] pt-5 xl:border-t-0 xl:border-l xl:pt-0 xl:pl-7">
                   <p className="mb-2 text-[9px] font-semibold uppercase tracking-[0.16em] text-[#63829A]">Where your data makes a difference</p>

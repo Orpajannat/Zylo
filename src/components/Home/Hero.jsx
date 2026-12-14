@@ -1,6 +1,7 @@
 ﻿'use client'
 
 import Image from 'next/image'
+import Link from 'next/link'
 import { useLayoutEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
@@ -129,19 +130,6 @@ export default function Hero() {
     }
   }, [])
 
-  function exploreServices() {
-    const trigger = document.getElementById('services-navigation-trigger')
-    if (!trigger) return
-    const mobileTrigger = document.getElementById('mobile-navigation-trigger')
-    if (mobileTrigger && getComputedStyle(mobileTrigger).display !== 'none' && mobileTrigger.getAttribute('aria-expanded') !== 'true') {
-      mobileTrigger.click()
-    }
-    requestAnimationFrame(() => {
-      if (trigger.getAttribute('aria-expanded') !== 'true') trigger.click()
-      trigger.focus()
-    })
-  }
-
   async function handleSubmit(event) {
     event.preventDefault()
     setFeedback(null)
@@ -210,7 +198,7 @@ export default function Hero() {
                 <p className="mt-3 text-sm leading-[1.85] text-[#a4b8cd] sm:text-base">Break down data barriers. Connect your systems. Build what comes next with an ISO 27001-certified data management company in Bangladesh.</p>
               </div>
               <div className="mt-6 grid grid-cols-1 gap-3 min-[400px]:grid-cols-2 sm:mt-8 sm:flex sm:flex-wrap sm:gap-4">
-                <button data-action type="button" onClick={exploreServices} className="group inline-flex min-h-12 cursor-pointer items-center justify-center gap-4 rounded-md border border-[#40cfff] bg-[#40cfff] px-5 py-3.5 text-sm font-semibold text-[#031221] shadow-[0_0_30px_#00adef20] transition-colors hover:border-[#87e4ff] hover:bg-[#87e4ff] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#7ce4ff] motion-reduce:transition-none [&>svg]:shrink-0 [&>svg]:transition-transform motion-safe:[&:hover>svg]:translate-x-0.5 motion-safe:[&:hover>svg]:-translate-y-0.5">Explore Services <Arrow diagonal /></button>
+                <Link data-action href="/services" className="group inline-flex min-h-12 cursor-pointer items-center justify-center gap-4 rounded-md border border-[#40cfff] bg-[#40cfff] px-5 py-3.5 text-sm font-semibold text-[#031221] shadow-[0_0_30px_#00adef20] transition-colors hover:border-[#87e4ff] hover:bg-[#87e4ff] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#7ce4ff] motion-reduce:transition-none [&>svg]:shrink-0 [&>svg]:transition-transform motion-safe:[&:hover>svg]:translate-x-0.5 motion-safe:[&:hover>svg]:-translate-y-0.5">Explore Services <Arrow diagonal /></Link>
                 <a data-action href="#contact-form" className="group inline-flex min-h-12 items-center justify-center gap-4 rounded-md border border-[#9abed542] bg-white/[0.02] px-5 py-3.5 text-sm font-semibold text-[#e2f1ff] transition-colors hover:border-[#9abed580] hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#7ce4ff] motion-reduce:transition-none [&>svg]:shrink-0">Request a Demo <Arrow /></a>
               </div>
               <div data-intro className="mt-5 flex flex-wrap items-center gap-x-2.5 gap-y-2 text-[10px] leading-relaxed text-[#9bb2c7] sm:mt-6 sm:text-xs">

@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
@@ -270,7 +271,7 @@ export default function LatestInsights() {
             <div className="min-w-0 max-w-[11rem]">
               <p className="text-[10px] font-semibold uppercase tracking-[0.15em] text-[#607F98]">Ideas into action</p>
               <p className="mt-2 text-xs leading-6 text-[#6C8599]">Perspectives on data, AI, and the way businesses work.</p>
-              <a href="https://zylo-lab.com/blog/" target="_blank" rel="noopener noreferrer" className="group mt-3 inline-flex min-h-10 items-center gap-2 rounded-sm text-xs font-semibold text-[#17508F] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1686B6]">Visit the journal<Arrow className="size-4 shrink-0 transition-transform group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" /><span className="sr-only"> (opens in a new tab)</span></a>
+              <Link href="/blog" className="group mt-3 inline-flex min-h-10 items-center gap-2 rounded-sm text-xs font-semibold text-[#17508F] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1686B6]">Visit the journal<Arrow className="size-4 shrink-0 transition-transform group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" /></Link>
             </div>
           </div>
         </header>

@@ -4,7 +4,6 @@ import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } fr
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 
 const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--faq-display" });
@@ -82,7 +81,7 @@ function ConversationGraphic() {
   );
 }
 
-function SupportCard({ openIndex, onContact, className = "" }) {
+function SupportCard({ openIndex, className = "" }) {
   return (
     <div className={["faq-support relative overflow-hidden rounded-[1.75rem] bg-[#0F2F57] p-5 text-white shadow-[0_20px_55px_-30px_rgba(14,42,77,0.35)] sm:p-6", className].join(" ")}>
       <div className="pointer-events-none absolute -right-16 -top-20 size-64 rounded-full border border-white/5" aria-hidden="true" />
@@ -94,7 +93,7 @@ function SupportCard({ openIndex, onContact, className = "" }) {
       <div className="relative">
         <h3 className="font-[family-name:var(--faq-display)] text-2xl font-semibold tracking-tight [overflow-wrap:anywhere]">Still have questions?</h3>
         <p className="mt-2 text-sm leading-6 text-[#C0D4E8]">Our team is here to help. Contact us for a personalized consultation.</p>
-        <Link href="#contact-form" onClick={onContact} className="mt-5 flex min-h-11 w-full min-w-0 items-center justify-between gap-3 rounded-xl bg-white px-4 py-3 text-sm font-semibold text-[#17508F] transition-colors hover:bg-[#DDF5FF] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#66D9FF] motion-reduce:transition-none">
+        <Link href="/contact#contact-form" className="mt-5 flex min-h-11 w-full min-w-0 items-center justify-between gap-3 rounded-xl bg-white px-4 py-3 text-sm font-semibold text-[#17508F] transition-colors hover:bg-[#DDF5FF] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#66D9FF] motion-reduce:transition-none">
           <span className="min-w-0 break-words">Contact us</span>
           <svg className="size-4 shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" /></svg>
         </Link>
@@ -108,7 +107,6 @@ function SupportCard({ openIndex, onContact, className = "" }) {
 export default function FAQ() {
   const root = useRef(null);
   const aside = useRef(null);
-  const contactScroll = useRef({ tween: null });
   const reduced = useSyncExternalStore(subscribeMotion, motionSnapshot, serverMotionSnapshot);
   const [openIndex, setOpenIndex] = useState(0);
 
@@ -123,23 +121,8 @@ export default function FAQ() {
     root.current.querySelectorAll("[data-faq-question]")[next].focus();
   };
 
-  const goToContact = (event) => {
-    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const target = document.getElementById("contact-form");
-    if (!target) return;
-    event.preventDefault();
-    const headerHeight = Math.ceil(document.querySelector("body > header")?.getBoundingClientRect().height || 0);
-    contactScroll.current.tween?.kill();
-    contactScroll.current.tween = gsap.to(window, {
-      scrollTo: { y: target, offsetY: headerHeight + 16, autoKill: true },
-      duration: reduced ? 0 : 1.3,
-      ease: "power2.inOut",
-      onComplete: () => target.querySelector("input")?.focus({ preventScroll: true }),
-    });
-  };
-
   useLayoutEffect(() => {
-    gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+    gsap.registerPlugin(ScrollTrigger);
     const el = root.current;
     const panels = [...el.querySelectorAll(".faq-answer")];
     const bodies = [...el.querySelectorAll(".faq-answer-inner")];
@@ -199,8 +182,7 @@ export default function FAQ() {
   }, []);
 
   useEffect(() => {
-    const scrollState = contactScroll.current;
-    if (reduced) return () => scrollState.tween?.kill();
+    if (reduced) return;
     const el = root.current;
     let visible = false;
     let loops = [];
@@ -237,7 +219,6 @@ export default function FAQ() {
     return () => {
       observer.disconnect();
       document.removeEventListener("visibilitychange", sync);
-      scrollState.tween?.kill();
       context.revert();
     };
   }, [reduced]);
@@ -267,7 +248,7 @@ export default function FAQ() {
             </p>
           </header>
 
-          <SupportCard openIndex={openIndex} onContact={goToContact} className="hidden lg:block lg:mt-8" />
+          <SupportCard openIndex={openIndex} className="hidden lg:block lg:mt-8" />
         </aside>
 
         <div className="faq-list min-w-0">
@@ -322,7 +303,7 @@ export default function FAQ() {
           </div>
           <p className="mt-5 px-1 text-xs leading-6 text-[#728AA1]">Every business is different. Let’s find the right approach for yours.</p>
         </div>
-        <SupportCard openIndex={openIndex} onContact={goToContact} className="lg:hidden" />
+        <SupportCard openIndex={openIndex} className="lg:hidden" />
       </div>
     </section>
   );

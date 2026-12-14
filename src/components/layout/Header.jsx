@@ -26,7 +26,7 @@ export default function Header() {
               sizes="(max-width: 639px) 32px, (max-width: 1279px) 48px, 56px"
               className="size-8 shrink-0 object-contain sm:size-12 xl:size-14"
             />
-            <Link href="/#contact-form" aria-label="Book Consultation" className="inline-flex min-h-10 items-center justify-center rounded-lg bg-[#00ADEF] px-2.5 py-2 text-xs font-semibold whitespace-nowrap text-white transition-colors hover:bg-[#007EA7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#007EA7] sm:px-4 sm:text-sm">
+            <Link href="/contact#contact-form" aria-label="Book Consultation" className="inline-flex min-h-10 items-center justify-center rounded-lg bg-[#00ADEF] px-2.5 py-2 text-xs font-semibold whitespace-nowrap text-white transition-colors hover:bg-[#007EA7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#007EA7] sm:px-4 sm:text-sm">
               <span className="sm:hidden">Consult</span><span className="hidden sm:inline">Book Consultation</span>
             </Link>
           </div>

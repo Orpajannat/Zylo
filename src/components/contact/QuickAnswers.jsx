@@ -4,8 +4,8 @@ import ContactIcon from "./ContactIcon";
 
 const LINKS = [
   { title: "Find a quick answer", copy: "Browse our frequently asked questions.", label: "View FAQs", href: "/#faq", icon: "question" },
-  { title: "Explore the possibilities", copy: "Get to know our services and solutions.", label: "Explore services", href: "https://zylo-lab.com/services/", icon: "grid" },
-  { title: "Meet Zylo", copy: "Learn more about the team behind the work.", label: "Learn about Zylo", href: "https://zylo-lab.com/about/", icon: "people" },
+  { title: "Explore the possibilities", copy: "Get to know our services and solutions.", label: "Explore services", href: "/services", icon: "grid" },
+  { title: "Meet Zylo", copy: "Learn more about the team behind the work.", label: "Learn about Zylo", href: "/about", icon: "people" },
 ];
 
 export default function QuickAnswers() {

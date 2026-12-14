@@ -1,0 +1,13 @@
+Generated using the built-in image_gen tool.
+Project asset: public/image/about-who-we-are.webp
+
+Use case: stylized-concept
+Asset type: panoramic background artwork for the Who We Are section of a technology consulting company specializing in ERP, analytics, automation, and integration.
+Primary request: an elegant sculptural representation of three independent streams becoming one connected business ecosystem.
+Scene/backdrop: a luminous pale ice-blue architectural studio with an almost white horizon and a continuous smooth floor.
+Subject: three sweeping wide ribbons of frosted glass, satin silver, and translucent cyan meet and interweave gracefully in a central sculptural junction, then extend as unified flowing paths into the distance. Finely illuminated blue data lines run within the glass surfaces. Small architectural glass components connect to the paths, restrained and sparse.
+Style/medium: premium photorealistic 3D product visualization, sophisticated architectural material study, soft ambient occlusion, pristine glass caustics, exceptionally refined details.
+Composition/framing: wide panoramic landscape around 2.5:1; main sculptural junction in upper center-right, flowing paths extend across the frame, generous pale negative space at the left and bottom quarter to accommodate HTML overlays; view from a slightly elevated oblique angle. Keep the sculpture legible when vertically cropped to a banner.
+Lighting/mood: calm daylight, soft shadows, subtle luminous cyan edges, clean and optimistic, professional enterprise brand.
+Color palette: ice blue, cyan, silver, soft white, subtle deep blue accents.
+Constraints: artwork only. No text, letters, numbers, logos, watermark, charts, UI, people, office signage, city towers, robots, globes, brains, or purple. This is an abstract conceptual image, not a factual company office.

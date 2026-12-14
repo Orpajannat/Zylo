@@ -14,19 +14,19 @@ const body = Inter({ subsets: ["latin"], variable: "--footer-body" });
 
 const QUICK_LINKS = [
   { label: "Home", href: "/" },
-  { label: "About", href: "https://zylo-lab.com/about/" },
-  { label: "Service", href: "https://zylo-lab.com/services/" },
-  { label: "Case Studies", href: "https://zylo-lab.com/case-studies/" },
-  { label: "Blog", href: "https://zylo-lab.com/blog/" },
+  { label: "About", href: "/about" },
+  { label: "Service", href: "/services" },
+  { label: "Case Studies", href: "/case-studies" },
+  { label: "Blog", href: "/blog" },
 ];
 
 const SERVICES = [
-  { label: "Data Analytics", href: "https://zylo-lab.com/data-analytics/" },
-  { label: "Business Intelligence", href: "https://zylo-lab.com/business-intelligence/" },
-  { label: "Big Data Solutions", href: "https://zylo-lab.com/big-data-solutions/" },
-  { label: "Microsoft Cloud", href: "https://zylo-lab.com/microsoft-cloud/" },
-  { label: "ERP Implementation", href: "https://zylo-lab.com/odoo-erp/" },
-  { label: "Integration Service", href: "https://zylo-lab.com/integration-services/" },
+  { label: "Data Strategy", href: "/services/data-ai-strategy/data-strategy" },
+  { label: "Data Visualization", href: "/services/data-modernization/data-visualization" },
+  { label: "AI Strategy", href: "/services/data-ai-strategy/ai-strategy" },
+  { label: "Microsoft Cloud", href: "/services/cloud-services/microsoft" },
+  { label: "Odoo ERP", href: "/services/erp-implementation/odoo" },
+  { label: "Integration Service", href: "/services#service-integration" },
 ];
 
 function useReducedMotion() {
@@ -66,7 +66,6 @@ function FooterLinks({ title, items, id }) {
 export default function Footer() {
   const root = useRef(null);
   const scrolling = useRef({ tween: null });
-  const pendingContact = useRef(false);
   const pathname = usePathname();
   const reduced = useReducedMotion();
 
@@ -82,35 +81,13 @@ export default function Footer() {
 
   const goToContact = (event) => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (pathname !== "/contact") return;
     const target = document.getElementById("contact-form");
-    if (!target) {
-      pendingContact.current = true;
-      return;
-    }
+    if (!target) return;
     event.preventDefault();
     scrollToContact(target);
   };
 
-  useEffect(() => {
-    if (pathname !== "/" || !pendingContact.current) return;
-    let frame;
-    const arrive = () => {
-      const target = document.getElementById("contact-form");
-      if (!target || !pendingContact.current) return;
-      observer.disconnect();
-      frame = requestAnimationFrame(() => {
-        frame = requestAnimationFrame(() => {
-          pendingContact.current = false;
-          ScrollTrigger.refresh();
-          scrollToContact(target);
-        });
-      });
-    };
-    const observer = new MutationObserver(arrive);
-    observer.observe(document.body, { childList: true, subtree: true });
-    arrive();
-    return () => { observer.disconnect(); cancelAnimationFrame(frame); };
-  }, [pathname, scrollToContact]);
 
   const backToTop = () => {
     scrolling.current.tween?.kill();
@@ -160,7 +137,7 @@ export default function Footer() {
             <h2 id="footer-invitation-heading" className="max-w-[26ch] font-[family-name:var(--footer-display)] text-[clamp(1.7rem,3.2vw,2.9rem)] font-semibold leading-[1.12] tracking-tight [overflow-wrap:anywhere]">Your next advantage starts with <span className="text-[#1686B6]">a conversation.</span></h2>
           </div>
           <div className="flex min-w-0 flex-wrap items-center gap-x-6 gap-y-3 lg:justify-end">
-            <Link href={pathname === "/contact" ? "/contact#contact-form" : "/#contact-form"} scroll={false} onClick={goToContact} className="group inline-flex min-h-12 max-w-full items-center justify-between gap-6 rounded-xl border border-[#BBDCEC] bg-white px-5 py-3 text-sm font-semibold text-[#17508F] shadow-[0_8px_25px_-18px_rgba(23,80,143,0.4)] transition-[border-color,background-color] hover:border-[#1686B6] hover:bg-[#EAF7FD] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1686B6] motion-reduce:transition-none"><span className="min-w-0 break-words">Let’s talk</span><Icon type="arrow" className="size-5 shrink-0 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transform-none motion-reduce:transition-none" /></Link>
+            <Link href="/contact#contact-form" onClick={goToContact} className="group inline-flex min-h-12 max-w-full items-center justify-between gap-6 rounded-xl border border-[#BBDCEC] bg-white px-5 py-3 text-sm font-semibold text-[#17508F] shadow-[0_8px_25px_-18px_rgba(23,80,143,0.4)] transition-[border-color,background-color] hover:border-[#1686B6] hover:bg-[#EAF7FD] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1686B6] motion-reduce:transition-none"><span className="min-w-0 break-words">Let’s talk</span><Icon type="arrow" className="size-5 shrink-0 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transform-none motion-reduce:transition-none" /></Link>
             <a href="mailto:info@zylo-lab.com" className="inline-flex min-h-11 min-w-0 items-center rounded-sm py-2 text-xs font-medium text-[#526F86] underline decoration-[#ACCEDE] underline-offset-4 transition-colors hover:text-[#096E99] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1686B6] motion-reduce:transition-none [overflow-wrap:anywhere]">info@zylo-lab.com</a>
           </div>
         </section>

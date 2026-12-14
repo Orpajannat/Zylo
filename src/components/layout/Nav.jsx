@@ -1,9 +1,11 @@
 ﻿'use client'
 
 import Link from 'next/link'
+import { contactHref, serviceMenuRoutes } from './navigation'
 import { useEffect, useId, useRef, useState } from 'react'
 
-const aboutItems = ['Case Studies', 'Our Partners', 'Careers', 'Client Referrel', 'Blog'] 
+const aboutItems = ['Case Studies', 'Our Partners', 'Careers', 'Client Referral', 'Blog']
+const aboutRoutes = { 'Case Studies': '/case-studies', 'Our Partners': '/our-partners', 'Blog': '/blog', 'Careers': contactHref('Careers'), 'Client Referral': contactHref('Client Referral') }
 const services = [
   {
     label: 'Data & AI Strategy',
@@ -59,7 +61,7 @@ const services = [
 const linkClassName = 'flex min-h-11 w-full items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-base font-semibold text-[#007EA7] transition-colors hover:bg-sky-50 hover:text-[#175088] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#007EA7] xl:w-auto xl:justify-center xl:px-2 2xl:px-3'
 const subitemClassName = 'block min-h-11 w-full rounded-md px-3 py-2.5 text-left text-sm leading-relaxed font-medium text-[#175088] wrap-break-word transition-colors hover:bg-sky-50 hover:text-[#007EA7] focus-visible:outline-2 focus-visible:outline-[#007EA7]'
 
-function Dropdown({ label, nested = false, triggerId, children }) {
+function Dropdown({ label, href, nested = false, triggerId, children }) {
   const [open, setOpen] = useState(false)
   const dropdownRef = useRef(null)
   const triggerRef = useRef(null)
@@ -75,7 +77,8 @@ function Dropdown({ label, nested = false, triggerId, children }) {
   useEffect(() => {
     if (!open) return
     function closeOutside(event) {
-      if (!dropdownRef.current?.contains(event.target)) setOpen(false)
+      const insideNavigation = event.target.closest('nav[aria-label="Main navigation"]')
+      if (!dropdownRef.current?.contains(event.target) && (window.matchMedia('(min-width: 1280px)').matches || !insideNavigation)) setOpen(false)
     }
     document.addEventListener('pointerdown', closeOutside)
     return () => document.removeEventListener('pointerdown', closeOutside)
@@ -85,8 +88,14 @@ function Dropdown({ label, nested = false, triggerId, children }) {
     <li
       ref={dropdownRef}
       className="relative min-w-0"
+      onPointerEnter={(event) => {
+        if (event.pointerType === 'mouse' && window.matchMedia('(min-width: 1280px)').matches) setOpen(true)
+      }}
+      onPointerLeave={(event) => {
+        if (event.pointerType === 'mouse' && window.matchMedia('(min-width: 1280px)').matches) setOpen(false)
+      }}
       onBlur={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false)
+        if (window.matchMedia('(min-width: 1280px)').matches && !event.currentTarget.contains(event.relatedTarget)) setOpen(false)
       }}
       onKeyDown={(event) => {
         if (event.key === 'Escape' && open) {
@@ -99,20 +108,24 @@ function Dropdown({ label, nested = false, triggerId, children }) {
         if (event.target.closest('a')) setOpen(false)
       }}
     >
+      <div className={href ? 'flex items-center rounded-lg text-[#007EA7] transition-colors hover:bg-sky-50 hover:text-[#175088] focus-within:bg-sky-50 focus-within:text-[#175088]' : undefined}>
+      {href && <Link href={href} className="flex min-h-11 min-w-0 flex-1 items-center rounded-l-lg px-3 py-2.5 text-base font-semibold text-inherit focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#007EA7] xl:flex-none xl:px-2 2xl:px-3">{label}</Link>}
       <button
         ref={triggerRef}
         id={triggerId}
         type="button"
         aria-expanded={open}
         aria-controls={panelId}
+        aria-label={href ? `Toggle ${label} submenu` : undefined}
         onClick={() => setOpen(previous => !previous)}
-        className={nested ? `${subitemClassName} flex items-center justify-between gap-3` : linkClassName}
+        className={href ? 'grid size-11 shrink-0 place-items-center rounded-r-lg text-inherit focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#007EA7] xl:w-6' : nested ? `${subitemClassName} flex items-center justify-between gap-3` : linkClassName}
       >
-        <span className="min-w-0">{label}</span>
+        {!href && <span className="min-w-0">{label}</span>}
         <svg aria-hidden="true" viewBox="0 0 12 8" width="10" height="7" className={`shrink-0 fill-current transition-transform ${open ? 'rotate-180' : ''} ${nested ? 'xl:-rotate-90' : ''}`}>
           <path d="M1 1h10L6 6z" />
         </svg>
       </button>
+      </div>
       <ul
         id={panelId}
         hidden={!open}
@@ -126,6 +139,7 @@ function Dropdown({ label, nested = false, triggerId, children }) {
 
 export default function Nav({ children }) {
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [navigationVersion, setNavigationVersion] = useState(0)
   const navRef = useRef(null)
   const toggleRef = useRef(null)
   const listId = useId()
@@ -152,7 +166,10 @@ export default function Nav({ children }) {
       aria-label="Main navigation"
       className="flex min-w-0 flex-1 items-center justify-end gap-2 sm:gap-4 xl:justify-between xl:gap-5"
       onClick={(event) => {
-        if (event.target.closest('a')) setMobileOpen(false)
+        if (event.target.closest('a')) {
+          setMobileOpen(false)
+          setNavigationVersion(version => version + 1)
+        }
       }}
       onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget)) setMobileOpen(false)
@@ -170,13 +187,13 @@ export default function Nav({ children }) {
         className={`${mobileOpen ? 'absolute' : 'hidden'} inset-x-0 top-full z-50 max-h-[calc(100dvh-6rem)] w-full space-y-1 overflow-y-auto overscroll-contain border-t border-slate-100 bg-white p-4 shadow-lg xl:static xl:mx-auto xl:flex xl:max-h-none xl:w-auto xl:items-center xl:gap-2 xl:space-y-0 xl:overflow-visible xl:border-0 xl:bg-transparent xl:p-0 xl:shadow-none 2xl:gap-4`}
       >
         <li><Link href="/" className={linkClassName}>Home</Link></li>
-        <Dropdown label="About">
-          {aboutItems.map(item => <li key={item}><Link href={`/about/${item}`} className={subitemClassName}>{item}</Link></li>)}
+        <Dropdown key={`about-${navigationVersion}`} label="About" href="/about">
+          {aboutItems.map(item => <li key={item}><Link href={aboutRoutes[item]} className={subitemClassName}>{item}</Link></li>)}
         </Dropdown>
-        <Dropdown label="Services" triggerId="services-navigation-trigger">
+        <Dropdown key={`services-${navigationVersion}`} label="Services" href="/services" triggerId="services-navigation-trigger">
           {services.map(service => (
             <Dropdown key={service.slug} label={service.label} nested>
-              {service.pages.map(page => <li key={page.slug}><Link href={`/services/${service.slug}/${page.slug}`} className={subitemClassName}>{page.label}</Link></li>)}
+              {service.pages.map(page => <li key={page.slug}><Link href={serviceMenuRoutes[page.slug]} className={subitemClassName}>{page.label}</Link></li>)}
             </Dropdown>
           ))}
         </Dropdown>

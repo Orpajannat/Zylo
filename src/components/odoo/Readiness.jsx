@@ -1,0 +1,9 @@
+import { useState } from "react";
+import { readiness } from "./odooData";
+import { container, focus, SectionHeading, sectionSpace } from "./OdooUI";
+
+export default function Readiness({ displayClass }) {
+  const [reviewed, setReviewed] = useState([]);
+  const toggle = key => setReviewed(current=>current.includes(key)?current.filter(item=>item!==key):[...current,key]);
+  return <section data-od-section aria-labelledby="readiness-heading" className={`${container} ${sectionSpace}`}><SectionHeading eyebrow="Before the first workshop" title="Bring the right questions to the table." text="Use this planning checklist to review the topics your team has discussed." displayClass={displayClass} id="readiness-heading" /><div data-od-reveal className="mb-7 flex flex-wrap items-center justify-between gap-4 border-y border-sky-200/80 py-5"><p className="text-xs leading-relaxed text-sky-800">Mark a topic after you have reviewed it with your team.</p><p data-od-reviewed-count aria-live="polite" className="text-xs font-semibold text-sky-700">{reviewed.length} of {readiness.length} topics reviewed</p></div><div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{readiness.map(item=><label data-od-card key={item.key} className={`flex min-w-0 cursor-pointer items-start gap-4 rounded-[24px] border p-5 backdrop-blur-md transition-colors sm:p-6 ${reviewed.includes(item.key)?"border-sky-400 bg-sky-50/90":"border-white/95 bg-white/85 hover:border-sky-200"}`}><input type="checkbox" checked={reviewed.includes(item.key)} onChange={()=>toggle(item.key)} className={`mt-1 size-5 shrink-0 cursor-pointer accent-sky-600 ${focus}`} /><span className="min-w-0"><span className={`${displayClass} block text-xl leading-snug font-medium tracking-[-.03em]`}>{item.title}</span><span className="mt-3 block text-sm leading-[1.85] text-sky-950/75">{item.text}</span></span></label>)}</div></section>;
+}
