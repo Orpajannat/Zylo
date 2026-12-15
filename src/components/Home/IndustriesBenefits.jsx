@@ -1,11 +1,11 @@
 "use client";
 
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
-import Image from "next/image";
+import { useLayoutEffect, useRef, useState } from "react";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
+import styles from "./IndustriesBenefits.module.css";
 
 const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--ib-display" });
 const body = Inter({ subsets: ["latin"], variable: "--ib-body" });
@@ -75,187 +75,194 @@ const INDUSTRIES = [
   },
 ];
 
-function useMediaQuery(query) {
-  const subscribe = useCallback((callback) => {
-    const media = window.matchMedia(query);
-    media.addEventListener("change", callback);
-    return () => media.removeEventListener("change", callback);
-  }, [query]);
-  const snapshot = useCallback(() => window.matchMedia(query).matches, [query]);
-  return useSyncExternalStore(subscribe, snapshot, () => false);
+const POSITIONS = INDUSTRIES.map((_, index) => {
+  const angle = (index * 36 - 90) * Math.PI / 180;
+  return { x: 300 + Math.cos(angle) * 220, y: 300 + Math.sin(angle) * 220 };
+});
+
+function Arrow({ diagonal = false }) {
+  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={diagonal ? "M6 18 18 6M6 6h12v12" : "M4 12h16m-6-6 6 6-6 6"} /></svg>;
 }
 
-function IndustryIcon({ item, className = "size-5" }) {
-  return <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{item.icon.map((d) => <path key={d} d={d} />)}</svg>;
-}
-
-function Arrow({ className = "size-4" }) {
-  return <svg className={className} viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>;
+function IndustryIcon({ item }) {
+  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{item.icon.map((d) => <path key={d} d={d} />)}</svg>;
 }
 
 export default function IndustriesBenefits() {
   const root = useRef(null);
-  const tablist = useRef(null);
+  const map = useRef(null);
+  const panel = useRef(null);
+  const nodes = useRef([]);
   const [activeIndex, setActiveIndex] = useState(2);
-  const reduced = useMediaQuery("(prefers-reduced-motion: reduce)");
-  const wide = useMediaQuery("(min-width: 1024px)");
   const selected = INDUSTRIES[activeIndex];
-
-  const onTabKeyDown = (event, index) => {
-    let next;
-    if (event.key === "ArrowRight" || event.key === "ArrowDown") next = (index + 1) % INDUSTRIES.length;
-    else if (event.key === "ArrowLeft" || event.key === "ArrowUp") next = (index + INDUSTRIES.length - 1) % INDUSTRIES.length;
-    else if (event.key === "Home") next = 0;
-    else if (event.key === "End") next = INDUSTRIES.length - 1;
-    else return;
-    event.preventDefault();
-    setActiveIndex(next);
-    tablist.current.querySelectorAll('[role="tab"]')[next].focus({ preventScroll: !wide });
-  };
 
   useLayoutEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
-    const el = root.current;
+    const media = gsap.matchMedia();
+    const element = root.current;
     const context = gsap.context(() => {
-      gsap.fromTo(".ib-content", { opacity: reduced ? 1 : 0, y: reduced ? 0 : 12 }, {
-        opacity: 1, y: 0, duration: reduced ? 0 : 0.55, ease: "power3.out",
-        onComplete: () => ScrollTrigger.refresh(true),
-      });
-      gsap.fromTo(".ib-benefit", { opacity: reduced ? 1 : 0, x: reduced ? 0 : 10 }, {
-        opacity: 1, x: 0, duration: reduced ? 0 : 0.45, stagger: reduced ? 0 : 0.055, ease: "power2.out",
-      });
-      gsap.fromTo(".ib-sector-icon", { scale: reduced ? 1 : 0.78, opacity: reduced ? 1 : 0 }, {
-        scale: 1, opacity: 1, duration: reduced ? 0 : 0.65, ease: "back.out(1.3)",
-      });
-    }, el);
-    return () => context.revert();
-  }, [activeIndex, reduced]);
+      media.add("(prefers-reduced-motion: no-preference)", () => {
+        gsap.from("[data-title-line] > span", {
+          yPercent: 110, rotation: 2, duration: 1.1, stagger: .12, ease: "power4.out",
+          scrollTrigger: { trigger: element, start: "top 80%", once: true },
+        });
+        gsap.from("[data-intro]", {
+          opacity: 0, y: 25, duration: .8, stagger: .1, ease: "power3.out",
+          scrollTrigger: { trigger: element, start: "top 78%", once: true },
+        });
+        gsap.from("[data-node-visual]", {
+          opacity: 0, scale: .3, y: 35, duration: .8, stagger: { amount: .7, from: "random" }, ease: "back.out(1.5)",
+          scrollTrigger: { trigger: map.current, start: "top 80%", once: true },
+        });
+        gsap.from("[data-hub]", {
+          scale: .6, opacity: 0, duration: 1, ease: "back.out(1.5)",
+          scrollTrigger: { trigger: map.current, start: "top 80%", once: true },
+        });
+        gsap.set("[data-orbit-ring], [data-orbit-decoration]", { svgOrigin: "300 300", smoothOrigin: false });
+        gsap.fromTo("[data-orbit-ring]", { rotation: -45, scale: .7, opacity: 0 }, {
+          rotation: 0, scale: 1, opacity: 1, ease: "power2.out",
+          scrollTrigger: { trigger: map.current, start: "top 85%", end: "center 55%", scrub: 1.2 },
+        });
+        element.querySelectorAll("[data-connection]").forEach((path) => {
+          const length = path.getTotalLength();
+          gsap.fromTo(path, { strokeDasharray: length, strokeDashoffset: length }, {
+            strokeDashoffset: 0, ease: "none",
+            scrollTrigger: { trigger: map.current, start: "top 78%", end: "center 52%", scrub: 1 },
+          });
+        });
+        gsap.to("[data-orbit-decoration]", {
+          rotation: 90, svgOrigin: "300 300", ease: "none",
+          scrollTrigger: { trigger: map.current, start: "top bottom", end: "bottom top", scrub: 1.5 },
+        });
+        gsap.from("[data-detail-shell]", {
+          opacity: 0, x: 40, duration: 1, ease: "power3.out",
+          scrollTrigger: { trigger: panel.current, start: "top 88%", once: true },
+        });
+        gsap.from("[data-bottom]", {
+          opacity: 0, y: 25, duration: .8, stagger: .1,
+          scrollTrigger: { trigger: `.${styles.bottom}`, start: "top 92%", once: true },
+        });
 
-  useEffect(() => {
-    const list = tablist.current;
-    const tab = list.querySelectorAll('[role="tab"]')[activeIndex];
-    if (wide) { list.scrollLeft = 0; return; }
-    const left = tab.offsetLeft - list.offsetLeft;
-    const right = left + tab.offsetWidth;
-    if (left < list.scrollLeft || right > list.scrollLeft + list.clientWidth) {
-      list.scrollTo({ left: left - (list.clientWidth - tab.offsetWidth) / 2, behavior: reduced ? "instant" : "smooth" });
-    }
-  }, [activeIndex, reduced, wide]);
+        // The hub breathes only while the map is visible.
+        const pulse = gsap.to("[data-hub-halo]", { scale: 1.13, opacity: .3, duration: 2.7, repeat: -1, yoyo: true, ease: "sine.inOut", paused: true });
+        let visible = false;
+        const sync = () => pulse.paused(!visible || document.hidden);
+        const observer = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); });
+        observer.observe(map.current);
+        document.addEventListener("visibilitychange", sync);
+        return () => { observer.disconnect(); document.removeEventListener("visibilitychange", sync); };
+      });
+    }, element);
+    return () => { media.revert(); context.revert(); };
+  }, []);
 
-  useEffect(() => {
-    if (reduced) return;
-    const el = root.current;
-    let visible = false;
-    let loops = [];
-    const sync = () => loops.forEach((loop) => loop.paused(!visible || document.hidden));
-    const context = gsap.context(() => {
-      gsap.from(".ib-intro", { opacity: 0, y: 24, duration: 0.85, stagger: 0.1, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 88%", once: true } });
-      gsap.from(".ib-workspace", { opacity: 0, y: 30, duration: 0.95, ease: "power3.out", scrollTrigger: { trigger: ".ib-workspace", start: "top 94%", once: true } });
-      gsap.fromTo(".ib-panorama", { yPercent: -5 }, { yPercent: 5, ease: "none", scrollTrigger: { trigger: ".ib-scene", start: "top bottom", end: "bottom top", scrub: 1.1 } });
-      gsap.fromTo(".ib-scroll-progress", { scaleX: 0 }, { scaleX: 1, ease: "none", scrollTrigger: { trigger: el, start: "top 75%", end: "bottom 35%", scrub: 0.8 } });
-      loops = [
-        gsap.to(".ib-orbit", { rotation: 360, svgOrigin: "60 60", duration: 32, ease: "none", repeat: -1, paused: true }),
-        gsap.to(".ib-pulse", { scale: 1.12, opacity: 0.4, svgOrigin: "60 60", duration: 2.4, ease: "sine.inOut", yoyo: true, repeat: -1, paused: true }),
-        gsap.to(".ib-flow", { strokeDashoffset: -24, duration: 1.8, ease: "none", repeat: -1, paused: true }),
-        gsap.to(".ib-glow", { x: 20, y: -16, duration: 8, ease: "sine.inOut", yoyo: true, repeat: -1, paused: true }),
-      ];
-    }, el);
-    const observer = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); });
-    observer.observe(el);
-    document.addEventListener("visibilitychange", sync);
-    return () => {
-      observer.disconnect();
-      document.removeEventListener("visibilitychange", sync);
-      context.revert();
-    };
-  }, [reduced]);
+  useLayoutEffect(() => {
+    const media = gsap.matchMedia();
+    media.add("(prefers-reduced-motion: no-preference)", () => {
+      const context = gsap.context(() => {
+        gsap.fromTo("[data-detail]", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: .55, stagger: .055, ease: "power3.out" });
+        gsap.fromTo("[data-active-path]", { strokeDashoffset: 24 }, { strokeDashoffset: 0, duration: 1.1, ease: "power2.out" });
+      }, root.current);
+      return () => context.revert();
+    });
+    return () => media.revert();
+  }, [activeIndex]);
+
+  const select = (index, focus = false) => {
+    const next = (index + INDUSTRIES.length) % INDUSTRIES.length;
+    setActiveIndex(next);
+    if (focus) nodes.current[next]?.focus({ preventScroll: true });
+  };
+
+  const onNodeKeyDown = (event, index) => {
+    if (event.key === "ArrowRight" || event.key === "ArrowDown") select(index + 1, true);
+    else if (event.key === "ArrowLeft" || event.key === "ArrowUp") select(index - 1, true);
+    else if (event.key === "Home") select(0, true);
+    else if (event.key === "End") select(INDUSTRIES.length - 1, true);
+    else return;
+    event.preventDefault();
+  };
 
   return (
-    <section ref={root} id="industries" aria-labelledby="industries-heading" className={[display.variable, body.variable, "relative isolate overflow-x-clip bg-[#F5FAFD] py-12 font-[family-name:var(--ib-body)] text-[#123553] sm:py-16 lg:py-20"].join(" ")}>
-      <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
-        <Image src="/image/industries/connected-city-daylight.webp" alt="" fill sizes="100vw" className="object-cover object-center opacity-20" />
-        <div className="absolute inset-0 bg-[linear-gradient(110deg,rgba(245,250,253,0.95),rgba(245,250,253,0.55)_70%,rgba(245,250,253,0.7))]" />
-        <div className="absolute inset-0 bg-[radial-gradient(#17508F15_1px,transparent_1px)] bg-size-[28px_28px] [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" />
-        <div className="ib-glow absolute -right-40 -top-48 size-[42rem] rounded-full bg-[#087DC4]/10 blur-[100px]" />
-      </div>
-
-      <div className="container mx-auto min-w-0 px-4 sm:px-6">
-        <header className="grid min-w-0 gap-6 lg:grid-cols-[1fr_17rem] lg:items-end lg:gap-12">
-          <div className="min-w-0">
-            <p className="ib-intro mb-4 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#147FAE]"><span className="size-1.5 shrink-0 rounded-full bg-[#00AEEF]" />Industry intelligence</p>
-            <h2 id="industries-heading" className="ib-intro max-w-[24ch] font-[family-name:var(--ib-display)] text-[clamp(2rem,3.6vw,3.5rem)] font-semibold leading-[1.08] tracking-tight [overflow-wrap:anywhere]">Industries benefiting from <span className="text-[#147FAE]">data management solutions.</span></h2>
+    <section ref={root} id="industries" aria-labelledby="industries-heading" className={`${styles.section} ${display.variable} ${body.variable}`}>
+      <div className={styles.container}>
+        <header className={styles.header}>
+          <div>
+            <p className={styles.eyebrow} data-intro><span /> One connected world</p>
+            <h2 id="industries-heading" className={styles.heading}>
+              <span data-title-line><span>Made for <em>your world.</em></span></span>
+              <span data-title-line><span>Built around your data.</span></span>
+            </h2>
           </div>
-          <div className="ib-intro border-l border-[#00AEEF]/25 pl-5">
-            <p className="text-sm leading-6 text-[#5C778D]">Different industries. One connected foundation for better decisions.</p>
-            <p className="mt-3 text-[10px] font-semibold uppercase tracking-[0.13em] text-[#147FAE]">10 industries. Tailored possibilities.</p>
+          <div className={styles.intro} data-intro>
+            <p>Every industry has its own moving parts.<br />We bring them together.</p>
+            <a href="#industry-map">Find your connection <Arrow /></a>
           </div>
         </header>
 
-        <div className="ib-workspace mt-8 grid min-w-0 overflow-hidden rounded-3xl border border-[#D6E5EF] bg-white/90 shadow-[0_25px_80px_-35px_rgba(23,80,143,0.2)] sm:mt-10 lg:grid-cols-[15.5rem_1fr] xl:mt-12">
-          <div className="min-w-0 border-b border-[#DCE8F1] bg-[#F1F8FC]/95 lg:flex lg:flex-col lg:border-r lg:border-b-0">
-            <div className="flex flex-wrap items-center justify-between gap-2 px-4 pt-5 pb-3 sm:px-5 lg:pt-6 lg:pb-4">
-              <p id="industry-selector-label" className="text-[10px] font-semibold uppercase tracking-[0.15em] text-[#52738D]">Explore your industry</p>
-              <span className="text-[10px] text-[#668398] lg:hidden">Swipe to explore →</span>
+        <div className={styles.workspace}>
+          <div className={styles.mapColumn}>
+            <div className={styles.mapLegend} data-intro><span className={styles.liveDot} /> Your industry, connected <span>10 sectors</span></div>
+            <div ref={map} id="industry-map" className={styles.map}>
+              <svg className={styles.connections} viewBox="0 0 600 600" fill="none" aria-hidden="true">
+                <circle cx="300" cy="300" r="270" stroke="#e8f0f6" strokeDasharray="2 8" />
+                <g data-orbit-ring><circle cx="300" cy="300" r="173" stroke="#d9eaf5" /><circle cx="300" cy="300" r="220" stroke="#e4eef6" /></g>
+                <g data-orbit-decoration><path d="M300 127a173 173 0 0 1 173 173" stroke="#a6d9f4" strokeWidth="2" /><circle cx="300" cy="127" r="4" fill="#79c5eb" /><circle cx="127" cy="300" r="3" fill="#b5cfe1" /></g>
+                {POSITIONS.map((point, i) => <path key={i} data-connection d={`M300 300 Q${300 + (point.x - 300) * .7} ${300 + (point.y - 300) * .25} ${point.x} ${point.y}`} stroke="#d9e6f0" strokeWidth="1.2" />)}
+                <path key={activeIndex} data-active-path d={`M300 300 Q${300 + (POSITIONS[activeIndex].x - 300) * .7} ${300 + (POSITIONS[activeIndex].y - 300) * .25} ${POSITIONS[activeIndex].x} ${POSITIONS[activeIndex].y}`} stroke="#059ee0" strokeWidth="2" strokeDasharray="5 7" />
+              </svg>
+
+              <div className={styles.hubPosition} aria-hidden="true">
+                <div className={styles.hub} data-hub>
+                  <span className={styles.hubHalo} data-hub-halo />
+                  <span className={styles.hubMark}>zylo<span>.</span></span>
+                  <span className={styles.hubCaption}>Your data. Connected.</span>
+                  <span className={styles.hubStatus}><span /> A clearer picture</span>
+                </div>
+              </div>
+
+              <div className={styles.nodes} role="group" aria-label="Choose an industry. Arrow keys move between industries.">
+                {INDUSTRIES.map((item, i) => <button
+                  key={item.name}
+                  ref={(node) => { nodes.current[i] = node; }}
+                  type="button"
+                  id={`industry-choice-${i}`}
+                  className={styles.node}
+                  style={{ "--node-x": `${POSITIONS[i].x / 6}%`, "--node-y": `${POSITIONS[i].y / 6}%` }}
+                  aria-label={item.name}
+                  aria-pressed={activeIndex === i}
+                  aria-controls="industry-details"
+                  onClick={() => select(i)}
+                  onKeyDown={(event) => onNodeKeyDown(event, i)}
+                ><span className={styles.nodeVisual} data-node-visual><span className={styles.nodeIcon}><IndustryIcon item={item} /><span className={styles.nodeIndex}>{String(i + 1).padStart(2, "0")}</span></span><span className={styles.nodeLabel}>{item.name === "Telecommunications" ? <><span className={styles.fullName}>{item.name}</span><span className={styles.shortName}>Telecom</span></> : item.name}</span></span></button>)}
+              </div>
             </div>
-            <div ref={tablist} role="tablist" aria-labelledby="industry-selector-label" aria-orientation={wide ? "vertical" : "horizontal"} className="relative flex min-w-0 gap-1 overflow-x-auto overscroll-x-contain px-3 pb-3 [scrollbar-color:#356182_transparent] [scrollbar-width:thin] lg:grid lg:gap-0.5 lg:overflow-x-visible lg:px-3 lg:pb-5">
-              {INDUSTRIES.map((item, i) => {
-                const active = i === activeIndex;
-                return <button key={item.name} type="button" role="tab" id={"industry-tab-" + i} aria-controls={"industry-panel-" + i} aria-selected={active} tabIndex={active ? 0 : -1} onClick={() => setActiveIndex(i)} onKeyDown={(event) => onTabKeyDown(event, i)} className={["relative flex min-h-12 shrink-0 items-center gap-3 rounded-lg px-3 py-3 text-left transition-colors duration-300 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#147FAE] motion-reduce:transition-none lg:w-full", active ? "bg-[#E3F2FC] text-[#123553]" : "text-[#52718B] hover:bg-[#E9F5FC] hover:text-[#123553]"].join(" ")}>
-                  <span className={["absolute top-3 bottom-3 left-0 w-0.5 rounded-full", active ? "bg-[#35CAFF]" : "bg-transparent"].join(" ")} aria-hidden="true" />
-                  <IndustryIcon item={item} className={["size-[18px] shrink-0", active ? "text-[#147FAE]" : "text-[#7D9FB9]"].join(" ")} />
-                  <span className="min-w-0 text-[13px] font-medium leading-5 [overflow-wrap:anywhere]">{item.name}</span>
-                  <span className={["ml-auto shrink-0 pl-2 text-[9px] tabular-nums", active ? "text-[#147FAE]" : "text-[#6D8AA0]"].join(" ")} aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
-                </button>;
-              })}
-            </div>
-            <div className="mt-auto hidden border-t border-[#DCE8F1] px-6 py-5 lg:block">
-              <svg viewBox="0 0 180 18" className="mb-3 h-5 w-36 max-w-full" fill="none" aria-hidden="true"><path d="M4 9h172" stroke="#C6DDEB" /><path className="ib-flow" d="M4 9h172" stroke="#1A96C4" strokeDasharray="3 9" /><circle cx="4" cy="9" r="3" fill="#269DC9" /><circle cx="176" cy="9" r="3" fill="#269DC9" /></svg>
-              <p className="text-[11px] leading-5 text-[#698397]">Connected data.<br />Industry-specific possibilities.</p>
-            </div>
+            <p className={styles.mapHint}><span /> Select a sector to see what’s possible.</p>
           </div>
 
-          <div className="relative isolate min-w-0 bg-white/85">
-            <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true"><Image src="/image/industries/connected-city-daylight.webp" alt="" fill sizes="(min-width: 1024px) 72vw, 100vw" className="object-cover opacity-[0.07]" /></div>
-            <div className="ib-scene relative isolate flex min-h-[220px] flex-col justify-between overflow-hidden p-5 sm:min-h-[260px] sm:p-7 lg:min-h-[270px] xl:min-h-[290px]">
-              <div className="ib-panorama pointer-events-none absolute -inset-y-[8%] inset-x-0 -z-20" aria-hidden="true"><Image src="/image/industries/connected-city-daylight.webp" alt="" fill sizes="(min-width: 1536px) 1080px, (min-width: 1024px) 72vw, 100vw" className="object-cover object-[65%_58%]" /></div>
-              <div className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(255,255,255,0.12),rgba(255,255,255,0)_35%,#FFFFFF_100%)]" aria-hidden="true" />
-              <div className="relative flex flex-wrap items-center justify-between gap-3">
-                <p className="rounded-full border border-white/80 bg-[#F5FAFD]/70 px-3 py-1.5 text-[9px] font-medium uppercase tracking-[0.13em] text-[#315D7C] backdrop-blur-sm">One connected ecosystem</p>
-                <span className="text-[10px] font-medium tabular-nums text-[#204F74]" aria-hidden="true">{String(activeIndex + 1).padStart(2, "0")} <span className="text-[#577990]">/ 10</span></span>
+          <div ref={panel} className={styles.detailShell} data-detail-shell>
+            <div className={styles.detailTop}><span>Industry in focus</span><div className={styles.stepper}><span>{String(activeIndex + 1).padStart(2, "0")} <i>/ 10</i></span><button type="button" onClick={() => select(activeIndex - 1)} aria-label="Previous industry"><Arrow /></button><button type="button" onClick={() => select(activeIndex + 1)} aria-label="Next industry"><Arrow /></button></div></div>
+            <div id="industry-details" role="region" aria-labelledby="industry-detail-title" className={styles.details}>
+              <div key={selected.name}>
+                <div className={styles.detailTitle} data-detail><span className={styles.detailIcon}><IndustryIcon item={selected} /></span><h3 id="industry-detail-title">{selected.name}</h3></div>
+                <p className={styles.focus} data-detail>{selected.focus}</p>
+                <p className={styles.description} data-detail>{selected.description}</p>
+                <div className={styles.benefitsHeader} data-detail><span>What this unlocks</span><span>05 capabilities</span></div>
+                <ul className={styles.benefits}>
+                  {selected.benefits.map((benefit, index) => <li key={benefit} data-detail><span className={styles.check}><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 8 2.5 2.5L12 5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></span>{benefit}<span className={styles.benefitIndex}>{String(index + 1).padStart(2, "0")}</span></li>)}
+                </ul>
+                <Link className={styles.contact} href="/contact#contact-form" data-detail><span>Let’s connect your business</span><span><Arrow diagonal /></span></Link>
               </div>
-              <div className="ib-sector-icon relative my-3 flex size-24 items-center justify-center self-end sm:mr-5 sm:size-28" aria-hidden="true">
-                <svg viewBox="0 0 120 120" className="absolute inset-0 size-full" fill="none"><circle className="ib-orbit" cx="60" cy="60" r="53" stroke="#178FC1" strokeOpacity="0.55" strokeDasharray="2 8" /><circle className="ib-pulse" cx="60" cy="60" r="41" stroke="#279BCC" strokeOpacity="0.5" /><circle cx="60" cy="60" r="31" fill="#FFFFFF" fillOpacity="0.85" stroke="#369AC7" strokeOpacity="0.4" /></svg>
-                <IndustryIcon item={selected} className="relative size-8 text-[#1774A5]" />
-              </div>
-              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[9px] font-medium uppercase tracking-[0.15em] text-[#426C89]" aria-hidden="true"><span>Capture</span><span className="h-px w-6 bg-[#168CBD]/35" /><span>Connect</span><span className="h-px w-6 bg-[#168CBD]/35" /><span>Decide</span></div>
             </div>
-
-            {INDUSTRIES.map((item, i) => <div key={item.name} id={"industry-panel-" + i} role="tabpanel" aria-labelledby={"industry-tab-" + i} tabIndex={0} hidden={activeIndex !== i} className="min-w-0 outline-offset-[-4px] focus-visible:outline-2 focus-visible:outline-[#147FAE]">
-              {activeIndex === i && <div className="ib-content grid min-w-0 gap-7 px-5 pb-7 sm:gap-8 sm:px-7 sm:pb-8 xl:grid-cols-[1fr_1fr] xl:gap-9">
-                <div className="min-w-0">
-                  <p className="mb-3 text-[9px] font-semibold uppercase tracking-[0.17em] text-[#147FAE]">Data management for</p>
-                  <h3 className="font-[family-name:var(--ib-display)] text-[clamp(1.8rem,2.5vw,2.7rem)] font-semibold leading-[1.08] tracking-tight [overflow-wrap:anywhere]">{item.name}</h3>
-                  <p className="mt-3 text-sm font-medium leading-6 text-[#355E7C] [overflow-wrap:anywhere]">{item.focus}</p>
-                  <p className="mt-4 text-sm leading-7 text-[#526E84] [overflow-wrap:anywhere]">{item.description}</p>
-                  <Link href="/contact#contact-form" className="group mt-6 inline-flex min-h-11 max-w-full items-center gap-3 rounded-lg border border-[#B8D7E9] px-4 py-2.5 text-xs font-semibold text-[#17508F] transition-colors hover:border-[#168CBD] hover:bg-[#E9F5FC] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#147FAE] motion-reduce:transition-none"><span className="min-w-0 break-words">Discuss your industry</span><Arrow className="size-4 shrink-0 transition-transform group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" /></Link>
-                </div>
-                <div className="min-w-0 border-t border-[#DCE8F1] pt-5 xl:border-t-0 xl:border-l xl:pt-0 xl:pl-7">
-                  <p className="mb-2 text-[9px] font-semibold uppercase tracking-[0.16em] text-[#63829A]">Where your data makes a difference</p>
-                  <ul className="divide-y divide-[#DFEAF2]">
-                    {item.benefits.map((benefit, index) => <li key={benefit} className="ib-benefit flex min-w-0 items-start gap-3 py-3.5"><span className="mt-0.5 shrink-0 text-[9px] font-medium tabular-nums leading-5 text-[#1883AF]" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span><span className="min-w-0 text-sm font-medium leading-6 text-[#2D526E] [overflow-wrap:anywhere]">{benefit}</span></li>)}
-                  </ul>
-                </div>
-              </div>}
-            </div>)}
+            <p className={styles.srOnly} role="status">Showing {selected.name} industry solutions.</p>
           </div>
         </div>
 
-        <footer className="mt-6 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 text-[10px] leading-5 text-[#617E94] sm:mt-7">
-          <p>Built around your workflows. Connected by your data.</p>
-          <p className="flex flex-wrap items-center gap-x-4 gap-y-1"><span>ERP integration</span><span className="text-[#ADC4D5]" aria-hidden="true">/</span><span>Business intelligence</span><span className="text-[#ADC4D5]" aria-hidden="true">/</span><span>Data engineering</span></p>
+        <footer className={styles.bottom}>
+          <p data-bottom><span className={styles.bottomIcon}><Arrow diagonal /></span>Different industries. <strong>Shared possibilities.</strong></p>
+          <div className={styles.services} data-bottom><span>ERP integration</span><span>Business intelligence</span><span>Data engineering</span></div>
         </footer>
       </div>
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-[#E3F2FC]" aria-hidden="true"><div className="ib-scroll-progress h-full origin-left bg-[#2AC2F8]" /></div>
     </section>
   );
 }

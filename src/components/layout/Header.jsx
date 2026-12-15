@@ -1,11 +1,12 @@
 import Image from 'next/image'
 import Nav from './Nav'
 import Link from 'next/link'
+import { siteContainerClass } from './layoutClasses'
 
 export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full bg-white shadow-md">
-      <div className="container relative mx-auto flex min-h-16 items-center justify-between gap-3 px-4 py-2 sm:gap-5 sm:py-3 xl:gap-8 xl:py-2">
+      <div className={`${siteContainerClass} relative flex min-h-16 items-center justify-between gap-3 py-2 sm:gap-5 sm:py-3 xl:gap-8 xl:py-2`}>
         <Link href="/" aria-label="ZYLO home" className="shrink-0 rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#007EA7]">
           <Image
             src="/image/zylo-logo.png"

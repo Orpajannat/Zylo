@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { articles as journalArticles, categoryLabel, formatDate } from "@/components/blog/blogData";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
@@ -10,64 +11,12 @@ import { Bricolage_Grotesque, Inter } from "next/font/google";
 const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--li-display" });
 const body = Inter({ subsets: ["latin"], variable: "--li-body" });
 
-// Titles, publication details, categories, and excerpts are from the supplied reference.
-// Article URLs and original cover images were verified against Zylo's public blog.
-const ARTICLES = [
-  {
-    id: "ai-and-automation",
-    title: "What is the Difference Between AI And Automation?",
-    date: "December 10, 2026", dateTime: "2026-12-10T06:25:13", time: "6:25 am",
-    categories: ["Business Intelligence"], topic: "automation",
-    excerpt: "Although artificial intelligence (AI) and automation are often used interchangeably, they are not the same. They approach tasks differently. Automation follows predefined rules, workflows, or instructions to complete tasks consistently. AI, on the other hand, can analyze data, recognize patterns, make predictions, and generate outputs based on learned patterns.",
-    href: "https://zylo-lab.com/difference-between-ai-and-automation/",
-    image: "/image/insights/ai-and-automation.webp", width: 1600, height: 893,
-  },
-  {
-    id: "workflow-automation",
-    title: "What Are The Top Benefits Of Workflow Automation",
-    date: "August 13, 2026", dateTime: "2026-08-13T08:03:27", time: "8:03 am",
-    categories: ["Business Intelligence"], topic: "automation",
-    excerpt: "The benefits of workflow automation become clear when you look at how much business time disappears into small repetitive tasks. Employees copy information between systems, wait for approvals, send reminders, update spreadsheets, create reports, and move requests from one person to another. None of these tasks may seem large alone.",
-    href: "https://zylo-lab.com/benefits-of-workflow-automation/",
-    image: "/image/insights/workflow-automation.webp", width: 1600, height: 893,
-  },
-  {
-    id: "ai-business-operations",
-    title: "How to Use AI in Business Operations: A Practical Guide",
-    date: "July 30, 2026", dateTime: "2026-07-30T09:03:01", time: "9:03 am",
-    categories: ["Business Intelligence"], topic: "automation",
-    excerpt: "Running a business today means competing against companies that process data faster, respond to customers quicker, and forecast demand with more precision than ever before. Therefore, learning how to use AI in business operations effectively is now vital for ensuring success.",
-    href: "https://zylo-lab.com/how-to-use-ai-in-business-operations/",
-    image: "/image/insights/ai-business-operations.webp", width: 1600, height: 900,
-  },
-  {
-    id: "data-driven-decisions",
-    title: "The Importance of Data-Driven Decision-Making in Business",
-    date: "July 20, 2026", dateTime: "2026-07-20T09:00:04", time: "9:00 am",
-    categories: ["Business Intelligence"], topic: "analytics",
-    excerpt: "Every business owner makes important decisions every week. Hiring. Pricing. Inventory. Sales targets. Marketing spend. New locations. Technology investments. Many of those decisions are still based on experience, assumptions, or what worked last year. That approach can work in a stable market.",
-    href: "https://zylo-lab.com/importance-of-data-driven-decision-making-in-business/",
-    image: "/image/insights/data-driven-decisions.webp", width: 1600, height: 900,
-  },
-  {
-    id: "data-analytics-decisions",
-    title: "How Does Data Analytics Help in Making Business Decisions",
-    date: "June 26, 2026", dateTime: "2026-06-26T05:53:41", time: "5:53 am",
-    categories: ["Business Intelligence"], topic: "analytics",
-    excerpt: "Every day you make dozens of decisions. Pricing. Hiring. Inventory. Marketing spend. Most business owners make these calls on experience and instinct, and most of the time, they get it partially right. But partially right has a cost. Data analytics closes that gap.",
-    href: "https://zylo-lab.com/how-does-data-analytics-help-in-making-business-decisions/",
-    image: "/image/insights/data-analytics-decisions.webp", width: 1600, height: 893,
-  },
-  {
-    id: "ai-marketing-cost",
-    title: "AI Marketing Automation Cost for Small Businesses in 2026",
-    date: "May 25, 2026", dateTime: "2026-05-25T04:06:52", time: "4:06 am",
-    categories: ["Business Intelligence", "Cloud Solutions"], topic: "automation",
-    excerpt: "Most small business owners Google “AI marketing automation” and immediately feel two things: excited, then confused about the cost. That confusion is valid. Vendors hide the real numbers behind vague tiers, “contact us for pricing” walls, and slick landing pages that never mention onboarding fees, integration costs, or data prep.",
-    href: "https://zylo-lab.com/ai-marketing-automation-cost-for-small-businesses/",
-    image: "/image/insights/ai-marketing-cost.webp", width: 1376, height: 768,
-  },
-];
+const ARTICLES = journalArticles.slice(0, 6).map((article) => ({
+  ...article,
+  id: article.key,
+  date: formatDate(article.date),
+  categories: article.categories.map(categoryLabel),
+}));
 
 const FILTERS = [
   { id: "all", label: "All insights" },
@@ -312,7 +261,7 @@ export default function LatestInsights() {
           </nav>
 
           <article ref={preview} id="insights-preview" aria-labelledby={"insight-title-" + article.id} className="relative min-w-0 self-start lg:order-1 lg:data-[sticky=true]:sticky lg:data-[sticky=true]:top-[var(--li-sticky-top,6rem)]">
-            <div className="mb-4 flex flex-wrap items-center justify-between gap-3 px-1">
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
               <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.15em] text-[#1686B6]"><span className="size-1.5 rounded-full bg-[#00AEEF]" />{activeIndex === 0 ? "Featured story" : "Selected story"}</p>
               <span className="text-[10px] tabular-nums text-[#7A94A8]" aria-hidden="true">{String(activeIndex + 1).padStart(2, "0")} <span className="px-1 text-[#B2C9D9]">/</span> 06</span>
             </div>
@@ -327,12 +276,12 @@ export default function LatestInsights() {
               </div>
             </div>
             <div className="li-copy-scroll">
-            <div className="li-preview-copy px-1">
+            <div className="li-preview-copy">
               <div className="mt-5 flex min-w-0 flex-wrap items-center gap-x-3 gap-y-1 text-[10px] leading-5 text-[#7C94A7]"><time dateTime={article.dateTime}>{article.date}</time><span className="size-0.5 rounded-full bg-[#9FBBCE]" aria-hidden="true" /><span>{article.time}</span></div>
               <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1">{article.categories.map((category) => <span key={category} className="text-[10px] font-medium uppercase tracking-[0.08em] text-[#1686B6]">{category}</span>)}</div>
               <h3 id={"insight-title-" + article.id} className="mt-3 font-[family-name:var(--li-display)] text-[clamp(1.6rem,2.5vw,2.3rem)] font-semibold leading-[1.15] tracking-tight text-[#153D5D] [overflow-wrap:anywhere]">{article.title}</h3>
               <p className="mt-4 text-sm leading-7 text-[#617D93] [overflow-wrap:anywhere]">{article.excerpt}</p>
-              <a href={article.href} target="_blank" rel="noopener noreferrer" className="group mt-5 inline-flex min-h-11 max-w-full items-center gap-4 rounded-lg border border-[#BBD9EB] bg-white px-4 py-3 text-xs font-semibold text-[#17508F] transition-colors hover:border-[#1686B6] hover:bg-[#EAF6FC] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1686B6] motion-reduce:transition-none"><span className="min-w-0 break-words">Read the full article</span><Arrow className="size-4 shrink-0 transition-transform group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" /><span className="sr-only"> (opens in a new tab)</span></a>
+              <Link href={article.href} className="group mt-5 inline-flex min-h-11 max-w-full items-center gap-4 rounded-lg border border-[#BBD9EB] bg-white px-4 py-3 text-xs font-semibold text-[#17508F] transition-colors hover:border-[#1686B6] hover:bg-[#EAF6FC] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1686B6] motion-reduce:transition-none"><span className="min-w-0 break-words">Read the full article</span><Arrow className="size-4 shrink-0 transition-transform group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" /></Link>
             </div>
             </div>
           </article>

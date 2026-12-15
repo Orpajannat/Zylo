@@ -244,11 +244,11 @@ export default function Hero() {
         <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-0.5 bg-white/[0.03]"><div data-scroll-progress className="h-full origin-left scale-x-0 bg-linear-to-r from-[#007cae] to-[#6be5ff] shadow-[0_0_12px_#00adef]" /></div>
       </div>
 
-      <div id="contact-form" className="relative scroll-mt-[calc(var(--hero-header-height)+1rem)] bg-[#f3f7fb] py-12 text-[#102e4b] sm:py-16 lg:py-24">
+      {/* <div id="contact-form" className="relative scroll-mt-[calc(var(--hero-header-height)+1rem)] bg-[#f3f7fb] py-12 text-[#102e4b] sm:py-16 lg:py-24">
         <div className="container mx-auto grid grid-cols-1 items-center gap-8 px-4 sm:gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-12 xl:gap-20">
           <div data-contact-reveal className="min-w-0">
             <span className="text-[10px] leading-relaxed font-semibold tracking-[0.18em] text-[#08799f]">YOUR NEXT CHAPTER</span>
-            <h2 className="mt-5 text-[clamp(2rem,7vw,3.25rem)] leading-[1.15] font-semibold tracking-[-0.05em] lg:text-[clamp(2.25rem,3.5vw,3.25rem)]">Big ideas.<br /><span className="text-[#3285b2]">Real conversations.</span></h2>
+            <h2 className="mt-5 text-[clamp(2rem,7vw,3.25rem)] leading-[1.15] font-semibold tracking-[-0.05em] lg:text-[clamp(2.25rem,3.5vw,3.25rem)]">as.<br /><span className="text-[#3285b2]">Real conversations.</span></h2>
             <p className="mt-5 max-w-md text-base leading-[1.85] text-[#627b91]">Tell us where you want to go. Let’s connect the data, platforms, and strategy to get you there.</p>
             <div className="mt-8 hidden items-center gap-4 lg:flex"><span className="text-4xl leading-none text-[#00a0cf]">↗</span><p className="text-sm leading-relaxed text-[#59768c]">From your first question<br />to your next breakthrough.</p></div>
           </div>
@@ -267,7 +267,7 @@ export default function Hero() {
             </form>
           </div>
         </div>
-      </div>
+      </div> */}
     </section>
   )
 }
