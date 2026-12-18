@@ -4,7 +4,7 @@ import OurCoreValues from "@/components/about/OurCoreValues";
 import OurExpertise from "@/components/about/OurExpertise";
 import OurJourney from "@/components/about/OurJourney";
 import WhoWeAre from "@/components/about/WhoWeAre";
-import WhyZylo from "@/components/Home/WhyZylo";
+import { WhyZylo } from "@/components/Home/OurServices";
 import FAQ from "@/components/about/FAQ";
 
 export const metadata = {

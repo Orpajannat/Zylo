@@ -1,7 +1,8 @@
 "use client";
 
-import { useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
@@ -75,6 +76,59 @@ const INDUSTRIES = [
   },
 ];
 
+const CHALLENGES = [
+  {
+    title: "Unstructured or Analog Data",
+    short: "Digitize records",
+    text: "Many organizations still rely on paper files or inconsistent spreadsheets. Zylo applies OCR technology to digitize and structure historical records. This creates a dependable foundation for modern analytics while allowing legacy data to contribute to current planning and growth.",
+    image: "/image/resolving/digitize-records.webp",
+    alt: "Paper records scanned into structured, illuminated digital documents",
+    signal: "OCR digitization",
+    solution: "From paper records to usable data",
+    steps: ["Digitize historical documents with OCR.", "Structure records into consistent datasets.", "Create a reliable foundation for analytics and planning."],
+  },
+  {
+    title: "Fragmented Business Systems",
+    short: "Connect systems",
+    text: "Disconnected tools leave teams working from different versions of the truth. Zylo connects finance, sales, and operations on a single ERP foundation so every department shares one reliable data environment.",
+    image: "/image/resolving/connect-systems.webp",
+    alt: "Separate enterprise modules connected to a shared central data core",
+    signal: "Connected ERP",
+    solution: "One connected business environment",
+    steps: ["Connect finance, sales, and operations.", "Align workflows on a shared ERP foundation.", "Give departments a consistent view of their data."],
+  },
+  {
+    title: "Lack of Predictive Insight",
+    short: "Predict outcomes",
+    text: "Static reports only explain what already happened. Zylo applies AI-driven analytics to turn historical data into forward-looking signals for planning and forecasting.",
+    image: "/image/resolving/predict-outcomes.webp",
+    alt: "Data particles becoming a clear, rising forecast trajectory",
+    signal: "Predictive signals",
+    solution: "Move from hindsight to foresight",
+    steps: ["Bring relevant historical data together.", "Apply AI-driven analysis to identify patterns.", "Turn those patterns into planning and forecasting signals."],
+  },
+  {
+    title: "Poor Digital User Experience",
+    short: "Improve experience",
+    text: "Clumsy internal tools slow teams down and hide valuable information. Zylo designs clear, intuitive interfaces so people can find and act on the data they need.",
+    image: "/image/resolving/improve-experience.webp",
+    alt: "A clear, organized glass interface with a cyan interaction ripple",
+    signal: "Intuitive interfaces",
+    solution: "Make useful information easy to reach",
+    steps: ["Understand how teams find and use information.", "Design clear navigation and intuitive interfaces.", "Help people act on the data that matters to their work."],
+  },
+  {
+    title: "Complex Organizational Reporting",
+    short: "Simplify reporting",
+    text: "Manual, multi-source reporting delays decisions. Zylo builds interactive dashboards on automated ETL pipelines, giving leaders consistent, real-time reporting.",
+    image: "/image/resolving/simplify-reporting.webp",
+    alt: "Multiple data streams consolidated into one organized analytical display",
+    signal: "Unified reporting",
+    solution: "A clearer view of business performance",
+    steps: ["Bring reporting sources into automated ETL pipelines.", "Organize key information in interactive dashboards.", "Give leaders consistent reporting for timely decisions."],
+  },
+];
+
 const POSITIONS = INDUSTRIES.map((_, index) => {
   const angle = (index * 36 - 90) * Math.PI / 180;
   return { x: 300 + Math.cos(angle) * 220, y: 300 + Math.sin(angle) * 220 };
@@ -88,12 +142,95 @@ function IndustryIcon({ item }) {
   return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{item.icon.map((d) => <path key={d} d={d} />)}</svg>;
 }
 
+function ChallengesDialog({ open, onClose }) {
+  const dialog = useRef(null);
+  const content = useRef(null);
+  const [activeChallenge, setActiveChallenge] = useState(0);
+  const selected = CHALLENGES[activeChallenge];
+
+  useEffect(() => {
+    if (!open) return;
+    const node = dialog.current;
+    const opener = document.activeElement;
+    const previousOverflow = document.body.style.overflow;
+    node.showModal();
+    document.body.style.overflow = "hidden";
+    const animation = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? null : node.querySelector("[data-challenges-popup]").animate(
+      [{ opacity: 0, transform: "translateY(14px) scale(.97)" }, { opacity: 1, transform: "translateY(0) scale(1)" }],
+      { duration: 280, easing: "cubic-bezier(.16,1,.3,1)" },
+    );
+    return () => {
+      animation?.cancel();
+      node.close();
+      document.body.style.overflow = previousOverflow;
+      if (opener?.isConnected) opener.focus({ preventScroll: true });
+    };
+  }, [open]);
+
+  useEffect(() => {
+    if (!open || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const animation = content.current.animate(
+      [{ opacity: 0, transform: "translateY(8px)" }, { opacity: 1, transform: "translateY(0)" }],
+      { duration: 260, easing: "ease-out" },
+    );
+    return () => animation.cancel();
+  }, [activeChallenge, open]);
+
+  function onDialogKeyDown(event) {
+    if (event.key !== "Tab") return;
+    const controls = [...event.currentTarget.querySelectorAll('button:not([disabled]):not([tabindex="-1"]), a[href]')];
+    const first = controls[0];
+    const last = controls[controls.length - 1];
+    if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+  }
+
+  function onChallengeKeyDown(event, index) {
+    let next;
+    if (event.key === "ArrowRight" || event.key === "ArrowDown") next = (index + 1) % CHALLENGES.length;
+    else if (event.key === "ArrowLeft" || event.key === "ArrowUp") next = (index + CHALLENGES.length - 1) % CHALLENGES.length;
+    else if (event.key === "Home") next = 0;
+    else if (event.key === "End") next = CHALLENGES.length - 1;
+    else return;
+    event.preventDefault();
+    setActiveChallenge(next);
+    event.currentTarget.closest('[role="tablist"]').querySelectorAll('[role="tab"]')[next].focus({ preventScroll: true });
+  }
+
+  return (
+    <dialog ref={dialog} id="industry-challenges-dialog" aria-labelledby="industry-challenges-heading" aria-describedby="industry-challenges-intro" onKeyDown={onDialogKeyDown} onCancel={event => { event.preventDefault(); onClose(); }} onClick={event => { if (event.target === event.currentTarget) onClose(); }} className="fixed inset-0 m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-4xl overflow-visible border-0 bg-transparent p-0 font-[family-name:var(--ib-body)] text-[#173b57] backdrop:bg-[#0a263d]/60 backdrop:backdrop-blur-sm">
+      {open && <div data-challenges-popup className="max-h-[calc(100dvh-2rem)] overflow-y-auto overscroll-contain rounded-3xl border border-[#dcebf4] bg-white shadow-2xl">
+        <header className="relative border-b border-[#e5eef4] p-5 pr-16 sm:p-7 sm:pr-20">
+          <p className="mb-2 text-[10px] font-semibold tracking-[0.14em] text-[#2981a6]">FROM CHALLENGE TO CLARITY</p>
+          <h2 id="industry-challenges-heading" className="max-w-[34ch] font-[family-name:var(--ib-display)] text-2xl leading-tight font-medium tracking-[-0.035em] sm:text-3xl">Resolving Critical Hurdles as a Data Solution Company</h2>
+          <p id="industry-challenges-intro" className="mt-3 max-w-[80ch] text-xs leading-6 text-[#6a8093]">Modern enterprises often struggle with fragmented systems and manual processes. Zylo resolves these challenges by converting technical bottlenecks into high-performing digital assets, enabling AI-ready growth.</p>
+          <button type="button" onClick={onClose} aria-label="Close challenges" className="absolute top-3 right-3 grid size-11 place-items-center rounded-full border border-[#d9e9f2] bg-[#f7fbfe] text-[#3f7c9c] transition-colors hover:bg-[#e9f7fd] sm:top-5 sm:right-5"><svg aria-hidden="true" className="size-5" viewBox="0 0 24 24" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg></button>
+        </header>
+        <div className="grid min-w-0 lg:grid-cols-[13rem_minmax(0,1fr)]">
+          <div role="tablist" aria-label="Data challenges" className="grid grid-cols-2 content-start gap-2 border-b border-[#e5eef4] bg-[#f7fbfe] p-4 sm:grid-cols-3 lg:grid-cols-1 lg:border-r lg:border-b-0 lg:p-5">
+            {CHALLENGES.map((challenge, index) => <button key={challenge.title} type="button" role="tab" id={`industry-challenge-tab-${index}`} aria-selected={activeChallenge === index} aria-controls="industry-challenge-panel" tabIndex={activeChallenge === index ? 0 : -1} onClick={() => setActiveChallenge(index)} onKeyDown={event => onChallengeKeyDown(event, index)} className={`flex min-h-12 min-w-0 items-start gap-2 rounded-xl border px-3 py-3 text-left transition-colors ${activeChallenge === index ? "border-[#b9ddec] bg-white text-[#087eb1] shadow-sm" : "border-transparent text-[#7893a5] hover:bg-white"}`}><span className="mt-0.5 shrink-0 font-mono text-[9px] opacity-65">0{index + 1}</span><span className="text-[11px] leading-5 font-medium">{challenge.short}</span></button>)}
+          </div>
+          <div ref={content} id="industry-challenge-panel" role="tabpanel" aria-labelledby={`industry-challenge-tab-${activeChallenge}`} tabIndex={0} className="min-w-0 p-5 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-[#008fce] sm:p-7">
+            <div className="relative mb-5 h-36 overflow-hidden rounded-2xl bg-[#e9f5fc] sm:h-44"><Image src={selected.image} alt={selected.alt} fill sizes="(min-width: 1024px) 630px, 100vw" className="object-cover" /><span className="absolute bottom-3 left-3 rounded-full border border-white/70 bg-white/95 px-3 py-1 text-[10px] font-medium text-[#1d789e]">{selected.signal}</span></div>
+            <p className="text-[10px] font-semibold tracking-[0.08em] text-[#488ba8]">THE CHALLENGE / 0{activeChallenge + 1}</p>
+            <h3 className="mt-2 font-[family-name:var(--ib-display)] text-2xl leading-tight font-medium tracking-[-0.035em] [overflow-wrap:anywhere]">{selected.title}</h3>
+            <p className="mt-3 text-[13px] leading-7 text-[#6a8093]">{selected.text}</p>
+            <div className="mt-5 border-t border-[#e4eef4] pt-4"><p className="text-[10px] font-semibold tracking-[0.1em] text-[#4985a1]">HOW WE RESOLVE IT</p><h4 className="mt-2 text-sm leading-6 font-semibold text-[#287a9e]">{selected.solution}</h4><ol className="mt-3 space-y-3">{selected.steps.map((step, index) => <li key={step} className="flex items-start gap-3 text-xs leading-6 text-[#55768d]"><span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-[#eaf7fd] text-[9px] text-[#1787b3]">{index + 1}</span><span>{step}</span></li>)}</ol></div>
+            <Link href="/contact#contact-form" onClick={onClose} className="mt-5 inline-flex min-h-11 items-center gap-3 rounded-lg text-xs font-semibold text-[#087fac]">Let&apos;s connect your business <span className="[&_svg]:size-4"><Arrow diagonal /></span></Link>
+          </div>
+        </div>
+      </div>}
+    </dialog>
+  );
+}
+
 export default function IndustriesBenefits() {
   const root = useRef(null);
   const map = useRef(null);
   const panel = useRef(null);
   const nodes = useRef([]);
   const [activeIndex, setActiveIndex] = useState(2);
+  const [challengesOpen, setChallengesOpen] = useState(false);
   const selected = INDUSTRIES[activeIndex];
 
   useLayoutEffect(() => {
@@ -260,9 +397,10 @@ export default function IndustriesBenefits() {
 
         <footer className={styles.bottom}>
           <p data-bottom><span className={styles.bottomIcon}><Arrow diagonal /></span>Different industries. <strong>Shared possibilities.</strong></p>
-          <div className={styles.services} data-bottom><span>ERP integration</span><span>Business intelligence</span><span>Data engineering</span></div>
+          <div className={styles.services} data-bottom><span>ERP integration</span><span>Business intelligence</span><span>Data engineering</span><button type="button" id="resolving" aria-haspopup="dialog" aria-controls="industry-challenges-dialog" onClick={() => setChallengesOpen(true)} className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-[#cfe5f1] bg-[#f4faff] px-3 py-1.5 text-[9px]! font-medium! text-[#137cac] transition-colors hover:border-[#87c8e5] hover:bg-[#eaf7fd] [&_svg]:size-3.5">Challenges we resolve <Arrow diagonal /></button></div>
         </footer>
       </div>
+      <ChallengesDialog open={challengesOpen} onClose={() => setChallengesOpen(false)} />
     </section>
   );
 }

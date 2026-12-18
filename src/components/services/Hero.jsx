@@ -1,14 +1,68 @@
 import Link from "next/link";
-import Background from "./Background";
-import { sectionBackgrounds } from "./servicesData";
-import { Arrow, containerClass, Eyebrow, Words } from "./ServicesUI";
+import Image from "next/image";
+import { Arrow, containerClass } from "./ServicesUI";
+import { outcomes } from "./servicesData";
 
-const nodes = [
-  { label: "Analytics", x: 135, y: 70 }, { label: "Intelligence", x: 365, y: 70 },
-  { label: "Big data", x: 430, y: 205 }, { label: "Cloud", x: 365, y: 335 },
-  { label: "ERP", x: 135, y: 335 }, { label: "Integration", x: 70, y: 205 },
-];
+const goalLabels = {
+  insight: "Data & business intelligence",
+  platforms: "Data platforms & Microsoft Cloud",
+  connected: "Odoo ERP & systems integration",
+};
 
-export default function Hero({ displayClass, paused, onToggleMotion, onJump }) {
-  return <section data-sv-hero aria-labelledby="services-heading" className="relative isolate overflow-clip pt-10 pb-12 sm:pt-14 sm:pb-16 lg:pt-16 lg:pb-20"><Background src={sectionBackgrounds.hero} eager /><div className={containerClass}><div data-sv-reveal className="mb-12 flex flex-wrap items-center justify-between gap-4 sm:mb-16"><nav aria-label="Breadcrumb" className="flex items-center gap-2 text-[11px] text-sky-800/65"><Link href="/" className="rounded-sm py-2 hover:text-sky-600 focus-visible:outline-2 focus-visible:outline-sky-500">Zylo</Link><span aria-hidden="true">/</span><span aria-current="page">Services</span></nav><button type="button" aria-pressed={paused} onClick={onToggleMotion} className="inline-flex min-h-11 items-center gap-2.5 rounded-full border border-sky-200 bg-white/75 px-4 text-[11px] font-medium text-sky-800 backdrop-blur-sm transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-500 motion-reduce:hidden"><svg viewBox="0 0 16 16" fill="currentColor" className="size-3" aria-hidden="true">{paused ? <path d="m5 3 8 5-8 5V3Z" /> : <path d="M4 3h3v10H4V3Zm5 0h3v10H9V3Z" />}</svg>{paused ? "Resume motion" : "Pause motion"}</button></div><div className="grid items-center gap-10 lg:grid-cols-[1.1fr_.9fr] lg:gap-14"><div className="relative z-10 min-w-0"><div data-sv-reveal><Eyebrow>Our Services</Eyebrow></div><h1 id="services-heading" aria-label="Connected by design." className={`${displayClass} mt-6 text-[clamp(42px,6.8vw,104px)] leading-[.95] font-medium tracking-[-.065em]`}><span className="block"><Words text="Connected" /></span><span className="block text-sky-500"><Words text="by design." /></span></h1><p data-sv-reveal className="mt-7 max-w-[470px] text-sm leading-[1.9] text-sky-950/75 sm:text-base">ERP, data platforms, and intelligent automation—brought together around your business. Turn disconnected systems into a clearer foundation for your next decision.</p><a data-sv-reveal href="#service-directory" onClick={(event) => onJump(event, "service-directory")} className="group mt-8 inline-flex min-h-12 items-center gap-7 rounded-full bg-sky-600 px-6 py-3 text-sm font-semibold text-white shadow-[0_10px_30px_-16px_#0284c7] transition-colors hover:bg-sky-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-600 motion-reduce:transition-none">Explore our services<Arrow className="size-4 transition-transform group-hover:translate-x-1 motion-reduce:transform-none" /></a></div><div data-sv-hero-art className="relative mx-auto w-full max-w-[500px]" aria-hidden="true"><svg viewBox="0 0 500 410" fill="none" className="h-auto w-full overflow-visible"><g data-sv-orbit><circle cx="250" cy="205" r="165" stroke="#7dd3fc" strokeDasharray="2 12" /><circle cx="250" cy="40" r="4" fill="#38bdf8" /></g>{nodes.map((node) => <path key={node.label} data-sv-hero-draw pathLength="1" d={`M250 205Q${node.x} 205 ${node.x} ${node.y}`} stroke="#7dd3fc" strokeWidth="1.2" />)}<g data-sv-hero-float><circle cx="250" cy="205" r="66" fill="white" fillOpacity=".85" stroke="#7dd3fc" /><circle cx="250" cy="205" r="50" fill="#e0f2fe" /><text x="250" y="207" textAnchor="middle" fill="#075985" fontSize="26" fontWeight="600" letterSpacing="-1">ZYLO</text><text x="250" y="226" textAnchor="middle" fill="#0284c7" fontSize="7" letterSpacing="2">CONNECTED ENTERPRISE</text></g>{nodes.map((node) => <g key={node.label} data-sv-hero-float><rect x={node.x - 56} y={node.y - 20} width="112" height="40" rx="14" fill="white" fillOpacity=".9" stroke="#bae6fd" /><circle cx={node.x - 40} cy={node.y} r="2.5" fill="#0ea5e9" /><text x={node.x + 6} y={node.y + 4} fill="#075985" textAnchor="middle" fontSize="11" fontWeight="500">{node.label}</text></g>)}</svg><p className="mt-3 text-center text-[9px] font-medium tracking-[.16em] text-sky-700 uppercase">Separate strengths. One connected business.</p></div></div><div data-sv-reveal className="mt-12 flex flex-wrap items-center justify-between gap-4 border-y border-sky-200/75 py-5 sm:mt-16 lg:mt-20"><p className="text-[11px] leading-relaxed text-sky-800/70">Six capabilities. Connected around what matters to you.</p><Link href="/contact#contact-form" className="group inline-flex min-h-11 items-center gap-3 rounded-sm text-xs font-semibold text-sky-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-500">Talk through your next step<Arrow className="size-4 transition-transform group-hover:translate-x-1 motion-reduce:transform-none" /></Link></div></div></section>;
+export default function Hero({ displayClass, paused, onToggleMotion, onSelectOutcome }) {
+  return <section data-services-hero aria-labelledby="services-heading" className="relative isolate overflow-hidden bg-[#e7eff3] text-[#173c50]">
+    <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+      <div data-services-backdrop className="absolute inset-0">
+        <Image src="/image/services-page/cloud-infrastructure.webp" alt="" fill preload sizes="100vw" className="object-cover object-[65%_center] lg:object-center" />
+      </div>
+      <div className="absolute inset-0 bg-linear-to-r from-[#edf4f8]/95 via-[#edf4f8]/80 to-[#edf4f8]/30 lg:from-[#edf4f8]/90 lg:via-[#edf4f8]/60 lg:to-transparent" />
+    </div>
+
+    <div className={containerClass}>
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#28556c]/15 py-4 sm:py-5">
+        <nav aria-label="Breadcrumb" className="flex items-center gap-3 text-xs text-[#527182]">
+          <Link href="/" className="rounded-sm py-2 transition-colors hover:text-[#007fa3] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#0084a8]">Zylo</Link>
+          <span aria-hidden="true" className="text-[#7d99a7]">/</span>
+          <span aria-current="page" className="font-medium text-[#244f65]">Services</span>
+        </nav>
+        <button type="button" data-services-motion aria-label={paused ? "Resume ambient animation" : "Pause ambient animation"} aria-pressed={paused} onClick={onToggleMotion} className="inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-full border border-white/70 bg-white/70 px-3.5 text-[11px] text-[#355f72] backdrop-blur-sm transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0084a8] motion-reduce:hidden">
+          <svg aria-hidden="true" className="size-2.5" viewBox="0 0 24 24" fill="currentColor">{paused ? <path d="m8 5 12 7-12 7z" /> : <path d="M6 5h4v14H6zm8 0h4v14h-4z" />}</svg>
+          {paused ? "Resume motion" : "Pause motion"}
+        </button>
+        <span className="hidden rounded-full bg-white/70 px-3 py-2 text-[11px] text-[#355f72] motion-reduce:inline">Motion off</span>
+      </div>
+
+      <div className="grid min-w-0 gap-8 py-12 sm:py-16 lg:min-h-[35rem] lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-end lg:gap-12 lg:py-20 xl:min-h-[37rem]">
+        <div className="min-w-0 max-w-[45rem] lg:pb-2">
+          <p data-services-intro className="flex items-center gap-2.5 text-[10px] font-semibold tracking-[0.16em] text-[#37728a] uppercase sm:text-[11px]">
+            <span aria-hidden="true" className="h-px w-7 shrink-0 bg-[#008caf]" />Technology with a business purpose
+          </p>
+          <h1 id="services-heading" className={`${displayClass} mt-6 text-[clamp(2.75rem,6.5vw,5.75rem)] leading-[1.02] font-medium tracking-[-0.065em]`}>
+            <span className="block"><span data-services-title className="inline-block">Your next</span>{" "}<span data-services-title className="inline-block">move.</span></span>
+            <span data-services-title className="inline-block text-[#007fa5]">Engineered.</span>
+          </h1>
+          <p data-services-intro className="mt-6 max-w-[44ch] text-sm leading-7 text-[#486879] sm:text-base sm:leading-8">We bring data, cloud, and business systems together, helping your team make better decisions and work with greater clarity.</p>
+          <div data-services-intro className="mt-7 flex flex-wrap items-center gap-3 sm:mt-9">
+            <a href="#service-outcomes" className="group inline-flex min-h-12 items-center gap-4 rounded-full bg-[#007fa5] px-5 py-3 text-xs font-semibold text-white shadow-[0_6px_16px_#007fa518] transition-[background-color,box-shadow,translate] duration-300 hover:-translate-y-0.5 hover:bg-[#086a89] hover:shadow-[0_10px_22px_#007fa526] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0084a8] motion-reduce:translate-y-0 motion-reduce:transition-none sm:gap-6 sm:text-sm">Find your solution <Arrow className="size-4 transition-transform group-hover:translate-x-1 motion-reduce:translate-x-0 motion-reduce:transition-none" /></a>
+            <Link href="/contact#contact-form" className="inline-flex min-h-12 items-center gap-3 rounded-full border border-[#668696]/35 bg-white/60 px-5 py-3 text-xs font-semibold text-[#244f65] backdrop-blur-sm transition-[background-color,border-color,translate] duration-300 hover:-translate-y-0.5 hover:border-[#588fa3] hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0084a8] motion-reduce:translate-y-0 motion-reduce:transition-none sm:text-sm">Talk to an expert <Arrow diagonal className="size-4" /></Link>
+          </div>
+          <p data-services-intro className="mt-7 flex items-center gap-2.5 text-[11px] leading-5 text-[#527182]"><svg aria-hidden="true" className="size-4 shrink-0 text-[#128599]" viewBox="0 0 20 20" fill="none"><path d="m4 10 4 4 8-8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>From the first conversation to a confident handover.</p>
+        </div>
+
+        <aside data-services-intro aria-labelledby="services-approach-heading" className="hidden rounded-2xl border border-white/90 bg-white/90 p-6 shadow-[0_16px_48px_#173c5012] backdrop-blur-md lg:block">
+          <p className="text-[10px] font-semibold tracking-[0.14em] text-[#618492] uppercase">A connected approach</p>
+          <h2 id="services-approach-heading" className={`${displayClass} mt-3 text-2xl leading-tight font-medium tracking-[-0.035em] text-[#244c60]`}>Built around the way you work.</h2>
+          <p className="mt-3 text-xs leading-6 text-[#5d7b89]">Strategy, engineering, and implementation, connected to your everyday business.</p>
+          <div className="mt-5 flex flex-wrap gap-2 border-t border-[#dbe7ec] pt-5 text-[10px] font-medium text-[#3b7084]">{["Data & AI", "Cloud", "ERP & integration"].map(label => <span key={label} className="rounded-md bg-[#eff5f7] px-2.5 py-1.5">{label}</span>)}</div>
+        </aside>
+      </div>
+
+      <div className="grid grid-cols-1 border-t border-[#28556c]/15 bg-white/65 backdrop-blur-md sm:grid-cols-3">
+        {outcomes.map((outcome, index) => <a data-services-intro key={outcome.key} href="#service-outcomes" onClick={() => onSelectOutcome(outcome.key)} className={`group flex min-h-20 items-center justify-between gap-3 px-4 py-5 transition-colors hover:bg-white/80 focus-visible:outline-2 focus-visible:-outline-offset-3 focus-visible:outline-[#0084a8] motion-reduce:transition-none sm:px-5 lg:px-7 lg:py-6 ${index ? "border-t border-[#28556c]/10 sm:border-t-0 sm:border-l" : ""}`}>
+          <span className="min-w-0 transition-transform duration-300 group-hover:translate-x-1 motion-reduce:translate-x-0 motion-reduce:transition-none"><span className={`${displayClass} block text-lg leading-tight font-medium tracking-[-0.025em] text-[#244f65] lg:text-xl`}>{outcome.short}</span><span className="mt-1 hidden text-[11px] leading-5 text-[#5e7d8c] lg:block">{goalLabels[outcome.key]}</span></span>
+          <Arrow diagonal className="size-4 shrink-0 text-[#31839e] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:translate-0 motion-reduce:transition-none" />
+        </a>)}
+      </div>
+    </div>
+  </section>;
 }

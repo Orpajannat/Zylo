@@ -7,9 +7,7 @@ import IndustriesBenefits from "@/components/Home/IndustriesBenefits";
 import LatestInsights from "@/components/Home/LatestInsights";
 import OurPortfolio from "@/components/Home/OurPortfolio";
 import OurServices from "@/components/Home/OurServices";
-import Resolving from "@/components/Home/Resolving";
 import TechnicalPartner from "@/components/Home/TechnicalPartner";
-import WhyZylo from "@/components/Home/WhyZylo";
 
 export default function Home() {
   return (
@@ -20,10 +18,8 @@ export default function Home() {
         <BuildingFuture/>
         <OurServices/>
         <HowItWorks/>
-        <WhyZylo/>
         <OurPortfolio/>
         <IndustriesBenefits/>
-        <Resolving/>
         <Feedback/>
         <FAQ/>
         <LatestInsights/>

@@ -1,8 +1,8 @@
 import ServicesPage from "@/components/services/ServicesPage";
 
 export const metadata = {
-  title: "Services | Zylo",
-  description: "Explore Zylo services in data analytics, business intelligence, big data, Microsoft Cloud, Odoo ERP, and systems integration. Connect technology around your business goals.",
+  title: "Data, Cloud & ERP Services | Zylo",
+  description: "Find the right path for your business with Zylo's data analytics, business intelligence, big data, Microsoft Cloud, Odoo ERP, and integration services. Start with your goals and build a connected way forward.",
 };
 
 export default function Page() {

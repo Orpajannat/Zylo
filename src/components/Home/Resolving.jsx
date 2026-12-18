@@ -192,13 +192,13 @@ export default function Resolving() {
     const mm = gsap.matchMedia(el);
 
     mm.add("(prefers-reduced-motion: no-preference)", (context, contextSafe) => {
-      const loops = [
-        gsap.to(".rs-spin-slow", { rotation: 360, svgOrigin: "200 200", duration: 42, repeat: -1, ease: "none", paused: true }),
-        gsap.to(".rs-spin-reverse", { rotation: -360, svgOrigin: "200 200", duration: 65, repeat: -1, ease: "none", paused: true }),
-        gsap.fromTo(".rs-pulse", { scale: 0.95, opacity: 0.6 }, { scale: 1.14, opacity: 0, duration: 2.8, repeat: -1, ease: "power1.out", paused: true }),
-        gsap.to(".rs-core-motion", { y: -4, scale: 1.035, duration: 5, repeat: -1, yoyo: true, ease: "sine.inOut", paused: true }),
-        gsap.to(".rs-ambient", { x: 24, y: -20, scale: 1.1, duration: 8, repeat: -1, yoyo: true, ease: "sine.inOut", paused: true }),
-      ];
+      // const loops = [
+      //   gsap.to(".rs-spin-slow", { rotation: 360, svgOrigin: "200 200", duration: 42, repeat: -1, ease: "none", paused: true }),
+      //   gsap.to(".rs-spin-reverse", { rotation: -360, svgOrigin: "200 200", duration: 65, repeat: -1, ease: "none", paused: true }),
+      //   gsap.fromTo(".rs-pulse", { scale: 0.95, opacity: 0.6 }, { scale: 1.14, opacity: 0, duration: 2.8, repeat: -1, ease: "power1.out", paused: true }),
+      //   gsap.to(".rs-core-motion", { y: -4, scale: 1.035, duration: 5, repeat: -1, yoyo: true, ease: "sine.inOut", paused: true }),
+      //   gsap.to(".rs-ambient", { x: 24, y: -20, scale: 1.1, duration: 8, repeat: -1, yoyo: true, ease: "sine.inOut", paused: true }),
+      // ];
       let visible = false;
       const syncMotion = () => loops.forEach((loop) => loop.paused(!visible || document.hidden));
       const visibility = new IntersectionObserver((entries) => {
