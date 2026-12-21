@@ -1,0 +1,42 @@
+.page { overflow-wrap: anywhere; }
+.page :is(a, button) { -webkit-tap-highlight-color: rgb(56 189 248 / 20%); transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease, box-shadow 220ms ease; }
+.page button { cursor: pointer; }
+.page :is(a, button):focus-visible { outline: 2px solid #0284c7; outline-offset: 4px; }
+.page [data-bl-cta] a:focus-visible { outline-color: #7dd3fc; }
+.page [data-bl-card] {
+  border-radius: 16px;
+  border-color: #e2e8f0;
+  background: #fff;
+  backdrop-filter: none;
+  box-shadow: 0 8px 28px -24px #07598540;
+  transition: border-color 220ms ease, box-shadow 220ms ease;
+}
+.page [data-bl-card] :is(h3, h3 a) { color: #0f172a; }
+.page [data-bl-card] time { color: #64748b; }
+.page [data-bl-card] p.line-clamp-2 { color: #475569; }
+.page [data-bl-card] [data-article-footer] { border-color: #e2e8f0; }
+.page [data-bl-feature] a { transition: border-color 220ms ease, box-shadow 220ms ease; }
+
+@media (hover: hover) and (pointer: fine) {
+  .page [data-bl-card]:hover, .page [data-bl-feature] a:hover { border-color: #38bdf8; box-shadow: 0 20px 45px -28px #07598570; }
+  .page [data-bl-card]:hover h3 a { color: #0369a1; }
+  .page [data-bl-filter][aria-pressed="false"]:hover { border-color: #38bdf8; background-color: #e0f2fe; }
+  .page [data-bl-button]:hover { box-shadow: 0 10px 28px -18px #0284c7; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .page :is([data-bl-card], [data-bl-button]) { transition: translate 220ms ease, border-color 220ms ease, box-shadow 220ms ease, background-color 220ms ease; }
+  .page [data-bl-card]:hover { translate: 0 -5px !important; }
+  .page [data-bl-button]:hover { translate: 0 -3px !important; }
+  .page [data-bl-feature] img { transition: transform 600ms ease; }
+  .page [data-bl-feature] a:hover img { transform: scale(1.025); }
+  .page a > svg { transition: translate 220ms ease; }
+  .page a:is(:hover, :focus-visible) > svg { translate: 3px 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page *, .page *::before, .page *::after { transition: none; }
+  .page [data-bl-card]:hover { translate: none !important; }
+  .page [data-bl-card] img { transform: none; }
+}
+@media (max-height: 600px) and (orientation: landscape) {
+  .page [data-bl-hero-content] { min-height: auto; padding-block: 2.5rem; }
+}

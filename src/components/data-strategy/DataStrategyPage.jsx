@@ -6,7 +6,6 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 import { MotionPathPlugin } from "gsap/MotionPathPlugin";
-import Background from "./Background";
 import Hero from "./Hero";
 import Capabilities from "./Capabilities";
 import Delivery from "./Delivery";
@@ -14,6 +13,8 @@ import { Platforms, WhyZylo } from "./PlatformSections";
 import Industries from "./Industries";
 import { Challenges, FAQ } from "./Questions";
 import Closing from "./Closing";
+import styles from "./DataStrategyPage.module.css";
+import { animateStrategySections } from "./sectionMotion";
 
 const display = Bricolage_Grotesque({ subsets: ["latin"], display: "swap" });
 const body = Hanken_Grotesk({ subsets: ["latin"], display: "swap" });
@@ -45,50 +46,47 @@ export default function DataStrategyPage() {
       if (conditions.reduced) return;
 
       const groups = [];
-      const loops = (owner, tweens) => groups.push({ owner, tweens, visible: false });
+      const entrances = [];
+      const track = animation => {
+        entrances.push(animation);
+        animation.eventCallback("onStart", () => { if (pausedRef.current) animation.progress(1).pause(); });
+        return animation;
+      };
+      const loops = (owner, tweens, options = {}) => groups.push({ owner, tweens, visible: false, hovered: false, ...options });
       const hero = q("[data-ds-hero]")[0];
-      gsap.from(hero.querySelectorAll("[data-ds-word]"), { yPercent: 115, rotationX: -20, opacity: 0, duration: 1.05, stagger: .08, ease: "power4.out" });
-      gsap.from(hero.querySelectorAll("[data-ds-reveal]"), { y: 24, opacity: 0, duration: .9, stagger: .08, delay: .1, ease: "power3.out" });
-      gsap.from(q("[data-ds-hero-art]"), { scale: .88, y: 30, opacity: 0, duration: 1.2, delay: .15, ease: "power3.out" });
-      gsap.from(hero.querySelectorAll("[data-ds-draw]"), { strokeDasharray: 1, strokeDashoffset: 1, duration: 1.4, stagger: .05, delay: .35, ease: "power2.inOut" });
+      track(gsap.from(hero.querySelectorAll("[data-ds-word]"), { yPercent: 115, rotationX: -20, opacity: 0, duration: 1.05, stagger: .08, ease: "power4.out" }));
+      track(gsap.from(hero.querySelectorAll("[data-ds-reveal]"), { y: 24, opacity: 0, duration: .9, stagger: .08, delay: .1, ease: "power3.out" }));
+      track(gsap.from(q("[data-ds-hero-art]"), { scale: .88, y: 30, opacity: 0, duration: 1.2, delay: .15, ease: "power3.out" }));
+      track(gsap.from(hero.querySelectorAll("[data-ds-draw]"), { strokeDasharray: 1, strokeDashoffset: 1, duration: 1.4, stagger: .05, delay: .35, ease: "power2.inOut" }));
 
       const map = hero.querySelector("[data-ds-map]");
       const mapRoutes = map.querySelectorAll("[data-ds-map-route]");
-      const heroLoops = [gsap.to(map.querySelectorAll("[data-ds-float]"), { y: index => (index % 2 ? 1 : -1) * (conditions.desktop ? 6 : 3), duration: 3.8, stagger: .15, repeat: -1, yoyo: true, ease: "sine.inOut", paused: true }), gsap.to(map.querySelector("[data-ds-map-orbit]"), { rotation: 360, svgOrigin: "250 200", duration: 100, repeat: -1, ease: "none", paused: true })];
-      map.querySelectorAll("[data-ds-map-particle]").forEach((particle, index) => heroLoops.push(gsap.to(particle, { motionPath: { path: mapRoutes[index], align: mapRoutes[index], alignOrigin: [.5, .5] }, duration: 3.8 + index * .4, repeat: -1, ease: "none", paused: true })));
-      loops(hero, heroLoops);
+      if (conditions.desktop) {
+        const heroLoops = [gsap.to(map.querySelectorAll("[data-ds-float]"), { y: index => (index % 2 ? 1 : -1) * 4, duration: 3.8, stagger: .15, repeat: -1, yoyo: true, ease: "sine.inOut", paused: true }), gsap.to(map.querySelector("[data-ds-map-orbit]"), { rotation: 360, svgOrigin: "250 100", duration: 100, repeat: -1, ease: "none", paused: true })];
+        map.querySelectorAll("[data-ds-map-particle]").forEach((particle, index) => heroLoops.push(gsap.to(particle, { motionPath: { path: mapRoutes[index], align: mapRoutes[index], alignOrigin: [.5, .5] }, duration: 3.8 + index * .4, repeat: -1, ease: "none", paused: true })));
+        loops(hero, heroLoops);
+      }
 
-      const routes = q("[data-ds-background-route]");
-      const ambient = [gsap.to(q("[data-ds-background-stream]"), { strokeDashoffset: -240, duration: 30, repeat: -1, ease: "none", paused: true })];
-      q("[data-ds-background-particle]").forEach((particle, index) => ambient.push(gsap.to(particle, { motionPath: { path: routes[index], align: routes[index], alignOrigin: [.5, .5] }, duration: 22 + index * 7, repeat: -1, ease: "none", paused: true })));
-      loops(page, ambient);
-      if (conditions.desktop) gsap.fromTo(q("[data-ds-photo]"), { yPercent: -1, scale: 1 }, { yPercent: 1, scale: 1.04, ease: "none", scrollTrigger: { trigger: page, start: "top top", end: "bottom bottom", scrub: 1.5 } });
-      gsap.fromTo(q("[data-ds-progress]"), { scaleX: 0 }, { scaleX: 1, ease: "none", scrollTrigger: { trigger: page, start: "top top", end: "bottom bottom", scrub: .4 } });
+      animateStrategySections(page, { desktop: conditions.desktop, track, loops });
 
-      // Keep triggers until media cleanup; removing them during refresh can
-      // interfere with measurements when a breakpoint changes mid-page.
-      q("[data-ds-section]").forEach(section => {
-        const words = section.querySelectorAll("[data-ds-word]");
-        if (words.length) gsap.from(words, { yPercent: 115, opacity: 0, duration: .95, stagger: .045, ease: "power4.out", scrollTrigger: { trigger: section, start: "top 88%", toggleActions: "play none none none" } });
-      });
-      q("[data-ds-section] [data-ds-reveal]").forEach(element => gsap.from(element, { y: 22, opacity: 0, duration: .8, ease: "power3.out", scrollTrigger: { trigger: element, start: "top 94%", toggleActions: "play none none none" } }));
-      q("[data-ds-card]").forEach(card => {
-        const timeline = gsap.timeline({ scrollTrigger: { trigger: card, start: "top 94%", toggleActions: "play none none none" } });
-        timeline.from(card, { y: 40, opacity: 0, duration: .9, ease: "power3.out" });
-        const paths = card.querySelectorAll("[data-ds-draw]");
-        const bars = card.querySelectorAll("[data-ds-bar]");
-        if (paths.length) timeline.from(paths, { strokeDasharray: 1, strokeDashoffset: 1, duration: 1.1, stagger: .06, ease: "power2.inOut" }, .15);
-        if (bars.length) timeline.from(bars, { scaleY: 0, transformOrigin: "50% 100%", duration: .9, stagger: .07, ease: "power3.out" }, .15);
-      });
-      const delivery = q("[data-ds-delivery]")[0];
-      gsap.fromTo(q("[data-ds-delivery-line]"), { scaleY: 0 }, { scaleY: 1, ease: "none", scrollTrigger: { trigger: delivery, start: "top 40%", end: "bottom 65%", scrub: .8 } });
-
-      const sync = () => groups.forEach(group => group.tweens.forEach(tween => tween.paused(document.hidden || pausedRef.current || !group.visible)));
+      const sync = () => {
+        if (pausedRef.current) entrances.filter(animation => animation.isActive()).forEach(animation => animation.progress(1).pause());
+        groups.forEach(group => group.tweens.forEach(tween => tween.paused(document.hidden || pausedRef.current || !group.visible || group.hovered)));
+      };
       syncMotion.current = sync;
       const observer = new IntersectionObserver(entries => { entries.forEach(entry => groups.filter(group => group.owner === entry.target).forEach(group => { group.visible = entry.isIntersecting; })); sync(); }, { rootMargin: "80px 0px" });
-      groups.forEach(group => observer.observe(group.owner));
+      const hoverCleanup = [];
+      groups.forEach(group => {
+        observer.observe(group.owner);
+        if (!group.pauseOnHover) return;
+        const enter = event => { if (event.pointerType === "mouse") { group.hovered = true; sync(); } };
+        const leave = () => { group.hovered = false; sync(); };
+        group.owner.addEventListener("pointerenter", enter);
+        group.owner.addEventListener("pointerleave", leave);
+        hoverCleanup.push(() => { group.owner.removeEventListener("pointerenter", enter); group.owner.removeEventListener("pointerleave", leave); });
+      });
       document.addEventListener("visibilitychange", sync);
-      return () => { observer.disconnect(); document.removeEventListener("visibilitychange", sync); syncMotion.current = null; };
+      return () => { observer.disconnect(); hoverCleanup.forEach(remove => remove()); document.removeEventListener("visibilitychange", sync); syncMotion.current = null; };
     }, page);
 
     // Native accordions and industry tabs change the document's measurements.
@@ -106,16 +104,15 @@ export default function DataStrategyPage() {
     scrollTween.current = gsap.to(window, { scrollTo: { y: target, offsetY: (document.querySelector("body > header")?.getBoundingClientRect().height || 80) + 24, autoKill: true }, duration: 1.15, ease: "power3.inOut", onComplete: () => target.focus({ preventScroll: true }) });
   };
 
-  return <main ref={root} data-ds-page data-motion-paused={paused} className={`${body.className} relative isolate min-w-0 overflow-clip bg-sky-50 text-sky-950`}>
-    <Background />
+  return <main ref={root} data-ds-page data-motion-paused={paused} className={`${body.className} ${styles.page} relative isolate min-w-0 overflow-clip bg-white text-sky-950`}>
     <Hero displayClass={display.className} paused={paused} onToggleMotion={() => setPaused(value => !value)} onJump={jump} />
     <Capabilities displayClass={display.className} />
-    <Delivery displayClass={display.className} activeStep={activeStep} />
+    <Delivery displayClass={display.className} activeStep={activeStep} paused={paused} />
     <WhyZylo displayClass={display.className} />
-    <Platforms displayClass={display.className} />
-    <Industries displayClass={display.className} />
-    <Challenges displayClass={display.className} />
-    <FAQ displayClass={display.className} />
+    <Platforms displayClass={display.className} paused={paused} onToggleMotion={() => setPaused(value => !value)} />
+    <Industries displayClass={display.className} paused={paused} />
+    <Challenges displayClass={display.className} paused={paused} />
+    <FAQ displayClass={display.className} paused={paused} />
     <Closing displayClass={display.className} />
   </main>;
 }

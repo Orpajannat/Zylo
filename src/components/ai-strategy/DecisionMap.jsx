@@ -1,20 +1,22 @@
-const routes = [
-  "M75 90C150 90 130 155 210 155",
-  "M75 200H210",
-  "M75 310C150 310 130 245 210 245",
-  "M290 155C350 155 330 200 420 200",
-  "M290 245C350 245 330 200 420 200",
+﻿const routes = [
+  "M83 73C83 112 260 94 260 132",
+  "M260 73V132",
+  "M437 73C437 112 260 94 260 132",
+  "M224 214C224 244 140 236 140 270",
+  "M296 214C296 244 380 236 380 270",
 ];
 
 export default function DecisionMap() {
-  return <div data-ai-map className="relative mx-auto w-full max-w-[540px]" aria-hidden="true">
-    <svg viewBox="0 0 500 400" fill="none" className="h-auto w-full overflow-visible">
-      <circle data-ai-map-orbit cx="250" cy="200" r="172" stroke="#7dd3fc" strokeDasharray="1 13" />
-      {routes.map((d, index) => <g key={d}><path data-ai-map-route data-ai-draw pathLength="1" d={d} stroke="#7dd3fc" strokeWidth="1.5" /><circle data-ai-map-particle data-route={index} r="3" fill="#0ea5e9" /></g>)}
-      {[90,200,310].map((y,index) => <g key={y} data-ai-float><rect x="16" y={y-25} width="118" height="50" rx="16" fill="white" fillOpacity=".94" stroke="#bae6fd" /><circle cx="34" cy={y} r="3" fill="#38bdf8" /><text x="86" y={y+4} textAnchor="middle" fill="#075985" fontSize="10">{["Event streams","Data lakes","Cloud platforms"][index]}</text></g>)}
-      <g data-ai-float><rect x="193" y="126" width="114" height="148" rx="26" fill="white" fillOpacity=".94" stroke="#7dd3fc" /><rect x="207" y="140" width="86" height="120" rx="18" fill="#f0f9ff" /><path d="M229 168h42m-42 13h42m-42 13h42" stroke="#38bdf8" strokeWidth="2" strokeLinecap="round" /><circle cx="230" cy="214" r="3" fill="#0ea5e9" /><circle cx="250" cy="214" r="3" fill="#0ea5e9" /><circle cx="270" cy="214" r="3" fill="#0ea5e9" /><text x="250" y="244" textAnchor="middle" fill="#075985" fontSize="9" fontWeight="600">CONNECTED DATA</text></g>
-      <g data-ai-float><rect x="375" y="142" width="111" height="116" rx="26" fill="white" fillOpacity=".94" stroke="#38bdf8" /><rect x="395" y="158" width="71" height="57" rx="16" fill="#e0f2fe" /><text x="430" y="195" textAnchor="middle" fill="#0284c7" fontSize="27" fontWeight="600">AI</text><text x="430" y="239" textAnchor="middle" fill="#075985" fontSize="9">READY TO BUILD</text></g>
+  return <div data-ai-map aria-hidden="true" className="px-3 pt-5 pb-3 sm:px-5">
+    <svg viewBox="0 0 520 340" fill="none" className="h-auto w-full">
+      {routes.map((d, index) => <g key={d}><path data-ai-map-route data-ai-draw pathLength="1" d={d} stroke="#88c5dc" strokeWidth="1.5" /><circle data-ai-map-particle cx={index < 3 ? [83,260,437][index] : [224,296][index-3]} cy={index < 3 ? 73 : 214} r="3" fill="#0284c7" className="motion-reduce:hidden" /></g>)}
+      {[[83,"Event streams","Connect signals"],[260,"Data lakes","Bring data together"],[437,"Cloud platforms","Scale the foundation"]].map(([x,title,detail]) => <g data-ai-map-source key={title}><rect x={x-73} y="16" width="146" height="57" rx="12" fill="#f5f9fc" stroke="#dfebf2" /><text x={x} y="41" textAnchor="middle" fill="#0f2e43" fontSize="12" fontWeight="600">{title}</text><text x={x} y="58" textAnchor="middle" fill="#64748b" fontSize="9">{detail}</text></g>)}
+      <rect data-ai-map-pulse x="140" y="124" width="240" height="98" rx="24" stroke="#38bdf8" strokeOpacity=".5" />
+      <rect x="148" y="132" width="224" height="82" rx="17" fill="#0b293e" />
+      <g stroke="#7dd3fc" strokeWidth="1.5"><rect x="177" y="153" width="36" height="36" rx="7" /><path d="M188 148v5m14-5v5m-14 36v5m14-5v5m-30-30h5m-5 14h5m36-14h5m-5 14h5" /><rect x="187" y="163" width="16" height="16" rx="3" /></g>
+      <text x="230" y="170" fill="white" fontSize="14" fontWeight="600">AI foundation</text><text x="230" y="188" fill="#a7d6e9" fontSize="9">GOVERNED · CONNECTED</text>
+      {[[140,"Analytics","A clearer business view","#edf8f6","#bce3d7"],[380,"AI workloads","Ready for your use case","#edf6fc","#bfdff0"]].map(([x,title,detail,bg,border]) => <g key={title}><rect x={x-87} y="270" width="174" height="59" rx="12" fill={bg} stroke={border} /><text x={x} y="295" textAnchor="middle" fill="#0f2e43" fontSize="13" fontWeight="600">{title}</text><text x={x} y="313" textAnchor="middle" fill="#64748b" fontSize="9">{detail}</text></g>)}
     </svg>
-    <p className="text-center text-[9px] font-medium tracking-[.15em] text-sky-700 uppercase">The intelligence starts with the foundation.</p>
+    <p className="mt-2 text-center text-[8px] font-medium tracking-[.12em] text-slate-500 uppercase">Illustrative architecture · Shaped around your business</p>
   </div>;
 }

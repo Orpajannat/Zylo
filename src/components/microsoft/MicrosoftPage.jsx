@@ -6,7 +6,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 import { MotionPathPlugin } from "gsap/MotionPathPlugin";
-import Background from "./Background";
+import styles from "./MicrosoftPage.module.css";
 import Hero from "./Hero";
 import Capabilities from "./Capabilities";
 import Delivery from "./Delivery";
@@ -36,7 +36,7 @@ export default function MicrosoftPage() {
     let refreshFrame;
     const refresh = () => { cancelAnimationFrame(refreshFrame); refreshFrame = requestAnimationFrame(() => { if (!disposed) ScrollTrigger.refresh(); }); };
 
-    media.add({ all: "all", desktop: "(min-width: 1024px)", reduced: "(prefers-reduced-motion: reduce)" }, ({ conditions }) => {
+    media.add({ all: "all", reduced: "(prefers-reduced-motion: reduce)" }, ({ conditions }) => {
       const q = gsap.utils.selector(page);
       page.dataset.motion = conditions.reduced ? "reduced" : "animated";
       q("[data-ms-step]").forEach((step, index) => {
@@ -49,21 +49,14 @@ export default function MicrosoftPage() {
       const hero = q("[data-ms-hero]")[0];
       gsap.from(hero.querySelectorAll("[data-ms-word]"), { yPercent: 115, rotationX: -20, opacity: 0, duration: 1.05, stagger: .08, ease: "power4.out" });
       gsap.from(hero.querySelectorAll("[data-ms-reveal]"), { y: 24, opacity: 0, duration: .9, stagger: .08, delay: .1, ease: "power3.out" });
-      gsap.from(q("[data-ms-hero-art]"), { scale: .88, y: 30, opacity: 0, duration: 1.2, delay: .15, ease: "power3.out" });
+      gsap.from(q("[data-ms-hero-art]"), { y: 24, opacity: 0, duration: .9, delay: .2, ease: "power3.out" });
       gsap.from(hero.querySelectorAll("[data-ms-draw]"), { strokeDasharray: 1, strokeDashoffset: 1, duration: 1.4, stagger: .05, delay: .35, ease: "power2.inOut" });
 
       const map = hero.querySelector("[data-ms-map]");
       const mapRoutes = map.querySelectorAll("[data-ms-map-route]");
-      const heroLoops = [gsap.to(map.querySelectorAll("[data-ms-float]"), { y: index => (index % 2 ? 1 : -1) * (conditions.desktop ? 6 : 3), duration: 3.8, stagger: .15, repeat: -1, yoyo: true, ease: "sine.inOut", paused: true }), gsap.to(map.querySelector("[data-ms-map-orbit]"), { rotation: 360, svgOrigin: "250 200", duration: 100, repeat: -1, ease: "none", paused: true })];
-      map.querySelectorAll("[data-ms-map-particle]").forEach((particle, index) => heroLoops.push(gsap.to(particle, { motionPath: { path: mapRoutes[index], align: mapRoutes[index], alignOrigin: [.5, .5] }, duration: 3.8 + index * .4, repeat: -1, ease: "none", paused: true })));
+      const heroLoops = [];
+      map.querySelectorAll("[data-ms-map-particle]").forEach((particle, index) => heroLoops.push(gsap.to(particle, { motionPath: { path: mapRoutes[index], align: mapRoutes[index], alignOrigin: [.5, .5] }, duration: 2.8 + index * .3, delay: index * .35, repeat: -1, repeatDelay: 1.2, ease: "power1.inOut", paused: true })));
       loops(hero, heroLoops);
-
-      const routes = q("[data-ms-background-route]");
-      const ambient = [gsap.to(q("[data-ms-background-stream]"), { strokeDashoffset: -240, duration: 30, repeat: -1, ease: "none", paused: true })];
-      q("[data-ms-background-particle]").forEach((particle, index) => ambient.push(gsap.to(particle, { motionPath: { path: routes[index], align: routes[index], alignOrigin: [.5, .5] }, duration: 22 + index * 7, repeat: -1, ease: "none", paused: true })));
-      loops(page, ambient);
-      if (conditions.desktop) gsap.fromTo(q("[data-ms-photo]"), { yPercent: -1, scale: 1 }, { yPercent: 1, scale: 1.04, ease: "none", scrollTrigger: { trigger: page, start: "top top", end: "bottom bottom", scrub: 1.5 } });
-      gsap.fromTo(q("[data-ms-progress]"), { scaleX: 0 }, { scaleX: 1, ease: "none", scrollTrigger: { trigger: page, start: "top top", end: "bottom bottom", scrub: .4 } });
 
       // Keep triggers until media cleanup; removing them during refresh can
       // interfere with measurements when a breakpoint changes mid-page.
@@ -106,8 +99,7 @@ export default function MicrosoftPage() {
     scrollTween.current = gsap.to(window, { scrollTo: { y: target, offsetY: (document.querySelector("body > header")?.getBoundingClientRect().height || 80) + 24, autoKill: true }, duration: 1.15, ease: "power3.inOut", onComplete: () => target.focus({ preventScroll: true }) });
   };
 
-  return <main ref={root} data-ms-page data-motion-paused={paused} className={`${body.className} relative isolate min-w-0 overflow-clip bg-sky-50 text-sky-950`}>
-    <Background />
+  return <main ref={root} data-ms-page data-motion-paused={paused} className={`${styles.page} ${body.className} relative isolate min-w-0 overflow-clip bg-white text-slate-900`}>
     <Hero displayClass={display.className} paused={paused} onToggleMotion={() => setPaused(value => !value)} onJump={jump} />
     <Capabilities displayClass={display.className} />
     <Delivery displayClass={display.className} activeStep={activeStep} />

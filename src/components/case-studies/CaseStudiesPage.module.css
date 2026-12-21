@@ -1,0 +1,34 @@
+﻿.page { --case-header: 86px; overflow-wrap: anywhere; }
+.page a, .page button { -webkit-tap-highlight-color: rgb(56 189 248 / 20%); transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease, box-shadow 220ms ease; }
+.page button { cursor: pointer; }
+.page :is(a, button):focus-visible { outline: 2px solid #0284c7; outline-offset: 4px; }
+.page [data-cs-dark] a:focus-visible, .page [data-cs-hero-art] button:focus-visible { outline-color: #7dd3fc; }
+.page [data-cs-sticky-nav] { top: var(--case-header); }
+.page [data-cs-study] { scroll-margin-top: calc(var(--case-header) + 94px); }
+.page [data-cs-preview] { transition: box-shadow 220ms ease, border-color 220ms ease; }
+
+@media (hover: hover) and (pointer: fine) {
+  .page [data-cs-index]:hover { border-color: #38bdf8; background-color: #f0f9ff; box-shadow: 0 14px 30px -24px #07598580; }
+  .page [data-cs-preview]:hover { border-color: #38bdf8; box-shadow: 0 22px 55px -30px #07598570; }
+  .page [data-cs-button]:hover { box-shadow: 0 10px 28px -18px #0284c7; }
+  .page [data-cs-feature-link]:hover h2 { color: #0369a1; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .page :is([data-cs-preview], [data-cs-index], [data-cs-button]) { transition: translate 220ms ease, box-shadow 220ms ease, border-color 220ms ease, background-color 220ms ease; }
+  .page [data-cs-index]:hover { translate: 0 -4px !important; }
+  .page [data-cs-button]:hover { translate: 0 -3px !important; }
+  .page :is([data-cs-preview], [data-cs-index], [data-cs-feature-link]) img { transition: transform 600ms ease; }
+  .page :is([data-cs-preview], [data-cs-index], [data-cs-feature-link]):hover img { transform: scale(1.025); }
+  .page a > svg { transition: translate 220ms ease; }
+  .page a:is(:hover, :focus-visible) > svg { translate: 3px 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page *, .page *::before, .page *::after { transition: none; }
+}
+.page[data-motion-paused="true"] * { transition-duration: 0s !important; }
+.page[data-motion-paused="true"] :is([data-cs-index], [data-cs-button]):hover,
+.page[data-motion-paused="true"] a > svg { translate: none !important; }
+.page[data-motion-paused="true"] :is([data-cs-preview], [data-cs-index], [data-cs-feature-link]):hover img { transform: none; }
+@media (max-height: 600px) and (orientation: landscape) {
+  .page [data-cs-hero-content] { min-height: auto; padding-block: 2.5rem; }
+}

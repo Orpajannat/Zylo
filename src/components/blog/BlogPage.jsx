@@ -4,9 +4,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ScrollToPlugin } from "gsap/ScrollToPlugin";
-import { MotionPathPlugin } from "gsap/MotionPathPlugin";
 import { Bricolage_Grotesque, Hanken_Grotesk } from "next/font/google";
-import Background from "./Background";
+import styles from "./BlogPage.module.css";
 import Hero from "./Hero";
 import ArticleLibrary from "./ArticleLibrary";
 import ContactCTA from "./ContactCTA";
@@ -24,36 +23,26 @@ export default function BlogPage() {
   useEffect(() => { pausedRef.current = paused; syncMotion.current?.(); }, [paused]);
 
   useLayoutEffect(() => {
-    gsap.registerPlugin(ScrollTrigger, ScrollToPlugin, MotionPathPlugin);
+    gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
     const page = root.current;
     const media = gsap.matchMedia();
     let disposed = false;
     let frame;
-    media.add({ all: "all", desktop: "(min-width: 1024px)", reduced: "(prefers-reduced-motion: reduce)" }, ({ conditions }) => {
+    media.add({ all: "all", reduced: "(prefers-reduced-motion: reduce)" }, ({ conditions }) => {
       page.dataset.motion = conditions.reduced ? "reduced" : "animated";
       if (conditions.reduced) return;
-      const q = gsap.utils.selector(page);
       const hero = page.querySelector("[data-bl-hero]");
       const groups = [];
       const addLoops = (owner, tweens) => groups.push({ owner, tweens, visible: false });
-      gsap.from(hero.querySelectorAll("[data-bl-word]"), { yPercent: 115, rotationX: -30, opacity: 0, stagger: .09, duration: 1.15, ease: "power4.out" });
+      gsap.from(hero.querySelectorAll("[data-bl-word]"), { yPercent: 110, opacity: 0, stagger: .08, duration: 1, ease: "power4.out" });
       gsap.from(hero.querySelectorAll("[data-bl-reveal]"), { y: 25, opacity: 0, stagger: .09, delay: .1, duration: .9, ease: "power3.out" });
-      gsap.from("[data-bl-feature]", { y: 55, rotationY: -15, scale: .88, opacity: 0, transformPerspective: 1200, duration: 1.3, delay: .2, ease: "power3.out" });
-      addLoops(hero, [
-        gsap.to("[data-bl-feature-float]", { y: conditions.desktop ? -8 : -3, rotationZ: conditions.desktop ? -.35 : 0, duration: 4, ease: "sine.inOut", yoyo: true, repeat: -1, paused: true }),
-        gsap.to("[data-bl-pulse]", { opacity: .45, duration: 1.8, ease: "sine.inOut", yoyo: true, repeat: -1, paused: true }),
-      ]);
-      const routes = q("[data-bl-route]");
-      const ambient = [gsap.to("[data-bl-stream]", { strokeDashoffset: -240, duration: 26, repeat: -1, ease: "none", paused: true })];
-      q("[data-bl-particle]").forEach((particle, index) => ambient.push(gsap.to(particle, { motionPath: { path: routes[index], align: routes[index], alignOrigin: [.5, .5] }, duration: 22 + index * 6, repeat: -1, ease: "none", paused: true })));
-      addLoops(page, ambient);
-      if (conditions.desktop) gsap.fromTo("[data-bl-photo]", { scale: 1, yPercent: -2 }, { scale: 1.04, yPercent: 2, ease: "none", scrollTrigger: { trigger: page, start: "top top", end: "bottom bottom", scrub: 1.5 } });
+      gsap.from("[data-bl-feature]", { y: 26, opacity: 0, duration: 1, delay: .2, ease: "power3.out" });
+      addLoops(hero, [gsap.to(hero.querySelector("[data-bl-pulse]"), { opacity: .4, duration: 1.8, ease: "sine.inOut", yoyo: true, repeat: -1, paused: true })]);
       const library = page.querySelector("[data-bl-library]");
-      gsap.from(library.querySelectorAll("[data-bl-reveal]"), { y: 30, opacity: 0, duration: .9, ease: "power3.out", scrollTrigger: { trigger: library, start: "top 90%", once: true } });
+      gsap.from(library.querySelectorAll("[data-bl-reveal]"), { y: 30, opacity: 0, duration: .9, ease: "power3.out", scrollTrigger: { trigger: library, start: "top 90%", toggleActions: "play none none none" } });
       const cta = page.querySelector("[data-bl-cta]");
-      gsap.from(cta.querySelectorAll("[data-bl-word]"), { yPercent: 115, opacity: 0, stagger: .06, duration: 1, ease: "power4.out", scrollTrigger: { trigger: cta, start: "top 90%", once: true } });
-      gsap.from(cta.querySelectorAll("[data-bl-reveal]"), { y: 25, opacity: 0, stagger: .1, duration: .9, ease: "power3.out", scrollTrigger: { trigger: cta, start: "top 90%", once: true } });
-      gsap.fromTo("[data-bl-rule]", { scaleX: 0 }, { scaleX: 1, ease: "none", scrollTrigger: { trigger: cta, start: "top 90%", end: "top 40%", scrub: 1 } });
+      gsap.from(cta.querySelectorAll("[data-bl-word]"), { yPercent: 115, opacity: 0, stagger: .06, duration: 1, ease: "power4.out", scrollTrigger: { trigger: cta, start: "top 90%", toggleActions: "play none none none" } });
+      gsap.from(cta.querySelectorAll("[data-bl-reveal]"), { y: 25, opacity: 0, stagger: .1, duration: .9, ease: "power3.out", scrollTrigger: { trigger: cta, start: "top 90%", toggleActions: "play none none none" } });
       const sync = () => groups.forEach((group) => group.tweens.forEach((tween) => tween.paused(document.hidden || pausedRef.current || !group.visible)));
       syncMotion.current = sync;
       const observer = new IntersectionObserver((entries) => { entries.forEach((entry) => groups.filter((group) => group.owner === entry.target).forEach((group) => { group.visible = entry.isIntersecting; })); sync(); }, { rootMargin: "80px 0px" });
@@ -61,11 +50,19 @@ export default function BlogPage() {
       document.addEventListener("visibilitychange", sync);
       return () => { observer.disconnect(); document.removeEventListener("visibilitychange", sync); syncMotion.current = null; };
     }, page);
-    document.fonts.ready.then(() => { if (!disposed) frame = requestAnimationFrame(() => ScrollTrigger.refresh()); });
-    return () => { disposed = true; cancelAnimationFrame(frame); scrollTween.current?.kill(); media.revert(); syncMotion.current = null; };
+    const refresh = () => {
+      if (disposed) return;
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => { if (!disposed) ScrollTrigger.refresh(); });
+    };
+    const resizeObserver = new ResizeObserver(refresh);
+    resizeObserver.observe(page);
+    document.fonts.ready.then(refresh);
+    return () => { disposed = true; resizeObserver.disconnect(); cancelAnimationFrame(frame); scrollTween.current?.kill(); media.revert(); syncMotion.current = null; };
   }, []);
 
   const jump = (event, id) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
     const target = document.getElementById(id);
     if (!target || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     event.preventDefault();
@@ -73,5 +70,5 @@ export default function BlogPage() {
     scrollTween.current = gsap.to(window, { scrollTo: { y: target, offsetY: (document.querySelector("body > header")?.getBoundingClientRect().height || 80) + 24, autoKill: true }, duration: 1.2, ease: "power3.inOut", onComplete: () => target.focus({ preventScroll: true }) });
   };
 
-  return <main ref={root} data-bl-page data-motion-paused={paused} className={`${body.className} relative isolate min-w-0 overflow-clip bg-sky-50 text-sky-950`}><Background /><Hero displayClass={display.className} paused={paused} onToggleMotion={() => setPaused((previous) => !previous)} onJump={jump} /><ArticleLibrary displayClass={display.className} /><ContactCTA displayClass={display.className} /></main>;
+  return <main ref={root} data-bl-page data-motion-paused={paused} className={`${styles.page} ${body.className} relative isolate min-w-0 overflow-clip bg-white text-slate-900`}><Hero displayClass={display.className} paused={paused} onToggleMotion={() => setPaused((previous) => !previous)} onJump={jump} /><ArticleLibrary displayClass={display.className} /><ContactCTA displayClass={display.className} /></main>;
 }

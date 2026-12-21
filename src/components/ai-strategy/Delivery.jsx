@@ -1,31 +1,29 @@
-import { useLayoutEffect, useRef } from "react";
+﻿import { useLayoutEffect, useRef } from "react";
 import gsap from "gsap";
 import { delivery } from "./strategyData";
-import { container, Eyebrow, Icon, SectionHeading, sectionSpace } from "./StrategyUI";
+import { Eyebrow, Icon, Section, SectionHeading, focus } from "./StrategyUI";
 
-export default function Delivery({ displayClass, activeStep }) {
+export default function Delivery({ displayClass, activeStep, paused, onJump }) {
   const visual = useRef(null);
   const current = delivery[activeStep];
   useLayoutEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const context = gsap.context(() => { gsap.fromTo(visual.current, { opacity: .25, y: 12 }, { opacity: 1, y: 0, duration: .55, ease: "power2.out" }); });
-    return () => context.revert();
-  }, [activeStep]);
+    if (paused) return;
+    const media = gsap.matchMedia();
+    media.add("(prefers-reduced-motion: no-preference)", () => { gsap.fromTo(visual.current, { opacity: .25, y: 12 }, { opacity: 1, y: 0, duration: .5, ease: "power2.out" }); });
+    return () => media.revert();
+  }, [activeStep, paused]);
 
-  return <section data-ai-section data-ai-delivery aria-labelledby="delivery-heading" className={`${container} ${sectionSpace}`}>
+  return <Section data-ai-section data-ai-delivery aria-labelledby="delivery-heading" className="border-y border-sky-100 bg-[#eef5fa]">
     <SectionHeading eyebrow="A practical path forward" title="From platform ambition to everyday operation." text="A staged approach to designing, deploying, and operating the data foundation." displayClass={displayClass} id="delivery-heading" />
-    <div className="relative grid items-start gap-8 lg:grid-cols-[.9fr_1.1fr] lg:gap-20">
-      <div className="relative border-l border-sky-200/80 pl-6 sm:pl-8">
-        <div data-ai-delivery-line className="absolute top-0 bottom-0 -left-px w-px origin-top bg-sky-500" aria-hidden="true" />
-        {delivery.map((step, index) => <article key={step.key} data-ai-step data-step={index} id={`delivery-${step.key}`} className="relative py-7 first:pt-1 last:pb-1 lg:flex lg:min-h-[250px] lg:flex-col lg:justify-center lg:first:pt-7 lg:last:pb-7"><span className={`absolute top-9 -left-[29px] size-[9px] rounded-full ring-4 ring-white sm:-left-[37px] lg:top-1/2 ${activeStep === index ? "bg-sky-500" : "bg-sky-200"}`} aria-hidden="true" /><div data-ai-reveal><h3 className={`${displayClass} text-[clamp(26px,3vw,38px)] leading-tight font-medium tracking-[-.04em]`}>{step.title}</h3><p className="mt-4 max-w-[400px] text-sm leading-[1.9] text-sky-950/75">{step.text}</p><p className="mt-5 flex items-start gap-2.5 text-[11px] leading-relaxed font-medium text-sky-700"><Icon name="check" className="mt-px size-3.5 shrink-0" />{step.output}</p></div></article>)}
+    <div className="grid items-start gap-9 lg:grid-cols-[1.1fr_.9fr] lg:gap-16 xl:gap-20">
+      <div className="relative pl-6 sm:pl-8"><div className="absolute inset-y-8 left-0 w-px bg-sky-200" aria-hidden="true"><div data-ai-delivery-line className="h-full origin-top bg-sky-500" /></div>
+        {delivery.map((step,index) => <article data-ai-step key={step.key} id={`delivery-${step.key}`} tabIndex={-1} className="relative min-w-0 scroll-mt-28 pb-5 outline-none last:pb-0"><span data-ai-step-dot aria-hidden="true" className={`absolute top-8 -left-[28px] size-[9px] rounded-full ring-4 ring-[#eef5fa] sm:-left-[36px] ${index === activeStep ? "bg-sky-500" : "bg-sky-200"}`} /><div className={`rounded-2xl border bg-white p-6 sm:p-7 ${index === activeStep ? "border-sky-300 shadow-[0_12px_35px_-26px_#07598570]" : "border-slate-200"}`}><div className="mb-4 flex items-center justify-between gap-3"><span className="text-[10px] font-semibold tracking-[.13em] text-sky-700">PHASE 0{index+1}</span><Icon name="route" className="size-4 text-slate-300" /></div><h3 className={`${displayClass} text-[clamp(27px,2.7vw,37px)] leading-tight font-medium tracking-[-.04em]`}>{step.title}</h3><p className="mt-3 max-w-[470px] text-sm leading-[1.85] text-slate-600">{step.text}</p><p className="mt-4 flex items-start gap-2.5 border-t border-slate-100 pt-4 text-[11px] leading-relaxed font-medium text-sky-700"><Icon name="check" className="mt-px size-3.5 shrink-0" />{step.output}</p></div></article>)}
       </div>
-      <div data-ai-delivery-visual className="sticky top-[max(130px,18svh)] hidden rounded-[34px] border border-white/95 bg-white/85 p-8 shadow-[0_25px_80px_-45px_#07598555] backdrop-blur-md lg:block xl:p-12" aria-hidden="true">
-        <Eyebrow>From design to operation</Eyebrow>
-        <div ref={visual} className="mt-8"><p className={`${displayClass} text-[clamp(30px,3vw,46px)] leading-tight font-medium tracking-[-.04em]`}>{current.title}</p><p className="mt-3 text-xs leading-relaxed text-sky-700">{current.output}</p>
-          <svg viewBox="0 0 420 230" fill="none" className="mt-6 h-auto w-full"><path d="M40 120C95 120 90 55 150 55S225 175 285 175 340 120 380 120" stroke="#bae6fd" strokeWidth="2" />{[[40,120],[125,60],[210,120],[295,173],[380,120]].map(([x,y], index) => <g key={x}><circle cx={x} cy={y} r={index === activeStep ? 24 : 15} fill={index <= activeStep ? "#e0f2fe" : "white"} stroke={index <= activeStep ? "#0ea5e9" : "#bae6fd"} /><circle cx={x} cy={y} r="4" fill={index <= activeStep ? "#0ea5e9" : "#bae6fd"} />{index === activeStep && <circle cx={x} cy={y} r="34" stroke="#7dd3fc" strokeDasharray="2 5" />}</g>)}</svg>
-        </div>
-        <div className="mt-2 flex gap-2">{delivery.map((step, index) => <span key={step.key} className={`h-1 min-w-0 flex-1 rounded-full ${index <= activeStep ? "bg-sky-400" : "bg-sky-100"}`} />)}</div>
+      <div data-ai-delivery-visual className="sticky top-[max(125px,16svh)] hidden overflow-hidden rounded-[22px] bg-[#0b293e] p-7 text-white lg:block xl:p-9">
+        <div className="flex items-center justify-between gap-4 border-b border-white/15 pb-5"><p className="text-[9px] font-semibold tracking-[.13em] text-slate-400 uppercase">Your delivery blueprint</p><span className="shrink-0 rounded-md bg-white/10 px-2.5 py-1 text-[10px] text-sky-200">0{activeStep+1} / 05</span></div>
+        <div ref={visual} className="py-7"><Eyebrow light>From design to operation</Eyebrow><p className={`${displayClass} mt-5 text-[clamp(30px,3vw,44px)] leading-tight font-medium tracking-[-.04em]`}>{current.title}</p><p className="mt-3 max-w-[300px] text-xs leading-relaxed text-slate-300">{current.output}</p></div>
+        <nav aria-label="Jump to a delivery phase" className="space-y-2">{delivery.map((step,index) => <a data-ai-roadmap-stage key={step.key} href={`#delivery-${step.key}`} onClick={event=>onJump(event,`delivery-${step.key}`)} aria-current={index === activeStep ? "step" : undefined} className={`flex min-h-12 items-center gap-4 rounded-lg border px-4 py-3 text-xs ${index === activeStep ? "border-sky-300/40 bg-sky-300/10 text-white" : "border-white/10 text-slate-400 hover:border-white/30 hover:text-white"} ${focus}`}><span className={`grid size-6 shrink-0 place-items-center rounded-full text-[9px] ${index<=activeStep ? "bg-sky-300 text-sky-950" : "bg-white/10 text-slate-400"}`}>{index+1}</span><span>{step.title}</span><Icon className="ml-auto size-3.5 shrink-0" /></a>)}</nav>
       </div>
     </div>
-  </section>;
+  </Section>;
 }

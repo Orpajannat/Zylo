@@ -1,44 +1,29 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import { Arrow, containerClass, Eyebrow, Words } from "./CaseStudiesUI";
+const backgrounds=["bg-[#eef6fc]","bg-white","bg-[#0b293e] text-white","bg-[#edf8f4]","bg-[#f7f5ef]"];
 
 export default function StudySection({ study, index, displayClass }) {
-  return (
-    <section data-cs-study data-cs-motion-owner id={`case-${study.key}`} tabIndex={-1} aria-labelledby={`case-${study.key}-heading`} className="relative scroll-mt-28 py-12 outline-none sm:py-16 lg:py-24">
-      <div className={containerClass}>
-        <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14 xl:gap-24">
-          <div className={`min-w-0 ${index % 2 ? "lg:order-2" : ""}`}>
-            <div data-cs-copy><Eyebrow>{study.category}</Eyebrow></div>
-            <h2 id={`case-${study.key}-heading`} aria-label={study.title} className={`${displayClass} mt-5 max-w-[570px] text-[clamp(32px,3.6vw,56px)] leading-[1.04] font-medium tracking-[-.05em]`}><Words text={study.title} /></h2>
-            <p data-cs-copy className="mt-4 text-[11px] leading-relaxed font-semibold text-sky-700">{study.name}</p>
-            <p data-cs-copy className="mt-5 max-w-[540px] text-sm leading-[1.85] text-sky-950/75">{study.challenge}</p>
-            <p data-cs-copy className="mt-3 max-w-[540px] text-sm leading-[1.85] text-sky-950/75">{study.solution}</p>
-            <div data-cs-copy className="mt-6 border-l-2 border-sky-400 pl-4 sm:mt-7 sm:pl-5">
-              <p className="mb-3 text-[9px] font-semibold tracking-[.16em] text-sky-700 uppercase">What changed</p>
-              <ul className="space-y-2.5">{study.outcomes.map((outcome) => <li key={outcome} className="flex items-start gap-2.5 text-xs leading-[1.7] text-sky-950/85 sm:text-[13px]"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" className="mt-0.5 size-4 shrink-0 text-sky-600" aria-hidden="true"><path d="m3 8 3 3 7-7" /></svg>{outcome}</li>)}</ul>
-            </div>
-            <a data-cs-copy href={study.href} target="_blank" rel="noopener noreferrer" aria-label={`Read the full ${study.name} case study (opens in a new tab)`} className="group mt-6 inline-flex min-h-12 max-w-full items-center gap-5 rounded-full border border-sky-300 bg-white/60 px-5 py-3 text-xs font-semibold text-sky-800 backdrop-blur-sm transition-colors hover:border-sky-500 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-500 motion-reduce:transition-none">Read the full case study<Arrow className="size-4 shrink-0 -rotate-45 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transform-none" /></a>
-          </div>
-
-          <div data-cs-visual className={`relative min-w-0 ${index % 2 ? "lg:order-1" : ""}`}>
-            <div data-cs-tilt className="relative">
-              <div data-cs-dashboard-float>
-                <a href={study.href} target="_blank" rel="noopener noreferrer" aria-label={`View the published ${study.name} case study (opens in a new tab)`} className="group relative block overflow-hidden rounded-[22px] border border-white/90 bg-white/65 p-2 shadow-[0_25px_75px_-35px_rgba(3,105,161,0.35)] backdrop-blur-md outline-offset-4 focus-visible:outline-2 focus-visible:outline-sky-500 sm:rounded-[28px] sm:p-3">
-                  <div className="flex items-center justify-between gap-3 px-3 pt-2 pb-4"><span className="flex items-center gap-1.5" aria-hidden="true"><span className="size-1.5 rounded-full bg-sky-400" /><span className="size-1.5 rounded-full bg-sky-200" /><span className="size-1.5 rounded-full bg-sky-100" /></span><span className="text-[8px] font-semibold tracking-[.15em] text-sky-700 uppercase">{study.label} intelligence</span><span className="text-sky-500" aria-hidden="true">↗</span></div>
-                  <div className="overflow-hidden rounded-xl bg-white sm:rounded-2xl"><Image src={study.image} alt={`Published Zylo ${study.label.toLowerCase()} dashboard preview`} width={study.width} height={study.height} sizes="(min-width: 1600px) 650px, (min-width: 1024px) 46vw, 92vw" className="h-auto w-full transition-transform duration-700 group-hover:scale-[1.025] motion-reduce:transition-none" /></div>
-                  <div className="flex items-center justify-between gap-3 px-3 pt-4 pb-2"><span className="text-[10px] font-medium text-sky-800/65">Published project preview</span><Arrow className="size-3.5 text-sky-600" /></div>
-                </a>
-              </div>
-              <div data-cs-signal className="relative z-10 -mt-3 ml-auto w-[min(88%,310px)] rounded-2xl border border-white/90 bg-white/90 px-5 py-4 shadow-[0_14px_45px_-28px_rgba(3,105,161,0.3)] backdrop-blur-md sm:-mt-5 sm:mr-5 sm:px-6 sm:py-5">
-                <p className="flex items-center gap-2 text-[8px] font-semibold tracking-[.13em] text-sky-700 uppercase"><span data-cs-pulse className="size-1.5 rounded-full bg-sky-500" />{study.signalNote}</p>
-                <p className={`${displayClass} mt-2 text-[clamp(28px,3vw,43px)] leading-none font-medium tracking-[-.05em] text-sky-600`}>{study.signal}</p>
-                <p className="mt-1.5 text-xs leading-relaxed text-sky-950/75">{study.signalLabel}</p>
-              </div>
-            </div>
-            <ul className="mt-5 flex flex-wrap gap-x-4 gap-y-2 pl-2 text-[9px] font-medium text-sky-800/75">{study.tools.map((tool) => <li key={tool} className="flex items-center gap-2"><span className="size-1 rounded-full bg-sky-400" aria-hidden="true" />{tool}</li>)}</ul>
-          </div>
-        </div>
-        <div className="mt-12 h-px overflow-hidden bg-sky-200/60 sm:mt-16 lg:mt-24" aria-hidden="true"><div data-cs-rule className="h-full origin-left bg-sky-500" /></div>
+  const dark=index===2;
+  return <section data-cs-study data-cs-dark={dark||undefined} id={`case-${study.key}`} tabIndex={-1} aria-labelledby={`case-${study.key}-heading`} className={`relative scroll-mt-40 py-14 outline-none sm:py-20 lg:py-24 ${backgrounds[index]}`}>
+    <div className={containerClass}>
+      <div data-cs-study-header className={`mb-8 flex flex-wrap items-center justify-between gap-4 border-b pb-5 ${dark?"border-white/15":"border-slate-300/60"}`}><Eyebrow light={dark}>{study.category}</Eyebrow><p className={`text-[9px] font-semibold tracking-[.14em] uppercase ${dark?"text-slate-400":"text-slate-400"}`}>Selected work <span className={`ml-2 ${dark?"text-sky-300":"text-sky-700"}`}>0{index+1} / 05</span></p></div>
+      <div className="mb-9 grid gap-7 lg:grid-cols-[1.3fr_.7fr] lg:items-end lg:gap-14 sm:mb-12">
+        <div><h2 id={`case-${study.key}-heading`} aria-label={study.title} className={`${displayClass} max-w-[800px] text-[clamp(34px,4.2vw,62px)] leading-[1.07] font-medium tracking-[-.05em]`}><Words text={study.title} /></h2><p data-cs-copy className={`mt-5 max-w-[620px] text-[11px] leading-relaxed font-semibold ${dark?"text-sky-300":"text-sky-700"}`}>{study.name}</p></div>
+        <div data-cs-signal className={`border-l-2 pl-5 ${dark?"border-sky-400/60":"border-sky-300"}`}><p className={`text-[8px] leading-relaxed font-semibold tracking-[.11em] uppercase ${dark?"text-sky-300":"text-sky-700"}`}>{study.signalNote}</p><p data-cs-signal-value className={`${displayClass} mt-3 text-[clamp(34px,4vw,58px)] leading-[1.05] font-medium tracking-[-.05em] ${dark?"text-white":"text-sky-800"}`}>{study.signal}</p><p className={`mt-2 text-xs leading-relaxed ${dark?"text-slate-300":"text-slate-600"}`}>{study.signalLabel}</p></div>
       </div>
-    </section>
-  );
+      <div className={`grid items-start gap-9 lg:gap-12 xl:gap-16 ${index%2?"lg:grid-cols-[.8fr_1.2fr]":"lg:grid-cols-[1.2fr_.8fr]"}`}>
+        <div data-cs-visual className={`min-w-0 ${index%2?"lg:order-2":""}`}>
+          <a data-cs-preview href={study.href} target="_blank" rel="noopener noreferrer" aria-label={`View the published ${study.name} case study (opens in a new tab)`} className="group block overflow-hidden rounded-[20px] border border-slate-200 bg-white shadow-[0_22px_60px_-38px_#07598565]"><div className="flex items-center justify-between gap-3 bg-[#123247] px-5 py-4"><span aria-hidden="true" className="flex items-center gap-1.5"><span className="size-1.5 rounded-full bg-sky-400" /><span className="size-1.5 rounded-full bg-white/30" /><span className="size-1.5 rounded-full bg-white/15" /></span><span className="text-[8px] font-semibold tracking-[.12em] text-sky-200 uppercase">{study.label} intelligence</span><Arrow className="size-3.5 -rotate-45 text-sky-200" /></div><div className="overflow-hidden bg-[#f5f9fc] p-3 sm:p-4"><div data-cs-screen className="overflow-hidden rounded-lg bg-white"><Image src={study.image} alt={`Published Zylo ${study.label.toLowerCase()} dashboard preview`} width={study.width} height={study.height} sizes="(min-width: 1536px) 850px, (min-width: 1024px) 55vw, 92vw" className="h-auto w-full" /></div></div><div className="flex items-center justify-between gap-3 px-5 py-4 text-[10px] text-slate-500"><span>Published project preview</span><span aria-hidden="true">View project ↗</span></div></a>
+          <ul className="mt-4 flex flex-wrap gap-2">{study.tools.map(tool=><li data-cs-tool key={tool} className={`rounded-md border px-3 py-1.5 text-[9px] font-medium ${dark?"border-white/15 text-slate-300":"border-slate-300/70 text-slate-500"}`}>{tool}</li>)}</ul>
+        </div>
+        <div className={`min-w-0 ${index%2?"lg:order-1":""}`}>
+          <div data-cs-narrative className={`border-t pt-5 ${dark?"border-white/15":"border-slate-300/60"}`}><p className={`mb-3 text-[9px] font-semibold tracking-[.14em] uppercase ${dark?"text-sky-300":"text-sky-700"}`}><span className="mr-3 opacity-50">01</span>The challenge</p><p className={`text-sm leading-[1.9] ${dark?"text-slate-300":"text-slate-600"}`}>{study.challenge}</p></div>
+          <div data-cs-narrative className={`mt-6 border-t pt-5 ${dark?"border-white/15":"border-slate-300/60"}`}><p className={`mb-3 text-[9px] font-semibold tracking-[.14em] uppercase ${dark?"text-sky-300":"text-sky-700"}`}><span className="mr-3 opacity-50">02</span>The approach</p><p className={`text-sm leading-[1.9] ${dark?"text-slate-300":"text-slate-600"}`}>{study.solution}</p></div>
+          <a data-cs-copy data-cs-button href={study.href} target="_blank" rel="noopener noreferrer" aria-label={`Read the full ${study.name} case study (opens in a new tab)`} className={`mt-7 inline-flex min-h-12 max-w-full items-center gap-5 rounded-lg border px-5 py-3 text-xs font-semibold ${dark?"border-sky-300/50 text-sky-200 hover:bg-sky-300/10":"border-sky-300 bg-white text-sky-800 hover:bg-sky-50"}`}>Read the full case study<Arrow className="size-4 shrink-0 -rotate-45" /></a>
+        </div>
+      </div>
+      <div className="mt-9 sm:mt-12"><p data-cs-copy className={`mb-4 text-[9px] font-semibold tracking-[.14em] uppercase ${dark?"text-sky-300":"text-sky-700"}`}>What changed</p><ul data-cs-outcomes className={`grid gap-3 ${study.outcomes.length===3?"sm:grid-cols-3":"sm:grid-cols-2"}`}>{study.outcomes.map(outcome=><li key={outcome} className={`flex min-w-0 items-start gap-3 rounded-xl border p-5 text-xs leading-[1.8] sm:text-[13px] ${dark?"border-white/15 bg-white/5 text-slate-200":"border-white bg-white/90 text-slate-600"}`}><span className={`mt-0.5 grid size-6 shrink-0 place-items-center rounded-full ${dark?"bg-sky-300/10 text-sky-300":"bg-sky-50 text-sky-700"}`}><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true" className="size-3"><path d="m3 8 3 3 7-7" /></svg></span>{outcome}</li>)}</ul></div>
+      <div aria-hidden="true" className={`mt-9 h-px overflow-hidden sm:mt-12 ${dark?"bg-white/10":"bg-slate-200/70"}`}><div data-cs-rule className="h-full origin-left bg-sky-400" /></div>
+    </div>
+  </section>;
 }

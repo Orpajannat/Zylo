@@ -1,8 +1,13 @@
 import { Fragment } from "react";
+import { siteContainerClass } from "../layout/layoutClasses";
 
-export const container = "mx-auto w-[calc(100%_-_40px)] max-w-[1360px] sm:w-[calc(100%_-_64px)] xl:w-[calc(100%_-_112px)]";
+export const container = siteContainerClass;
 export const focus = "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-600";
 export const sectionSpace = "py-14 sm:py-20 lg:py-28";
+
+export function Section({ children, className = "bg-white", ...props }) {
+  return <section {...props} className={`${sectionSpace} ${className}`}><div className={container}>{children}</div></section>;
+}
 
 export function Icon({ name = "arrow", className = "size-5" }) {
   const paths = {
@@ -21,14 +26,14 @@ export function Icon({ name = "arrow", className = "size-5" }) {
   return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">{(paths[name] || paths.arrow).map(d => <path key={d} d={d} />)}</svg>;
 }
 
-export function Eyebrow({ children }) {
-  return <p className="flex items-center gap-3 text-[10px] font-semibold tracking-[.17em] text-sky-700 uppercase"><span aria-hidden="true" className="h-px w-7 shrink-0 bg-sky-500" />{children}</p>;
+export function Eyebrow({ children, light = false }) {
+  return <p className={`flex items-center gap-3 text-[10px] font-semibold tracking-[.17em] uppercase ${light ? "text-sky-300" : "text-sky-700"}`}><span data-ai-eyebrow-line aria-hidden="true" className="h-px w-7 shrink-0 origin-left bg-sky-500" />{children}</p>;
 }
 
 export function Words({ text }) {
   return text.split(" ").map((word, index, words) => <Fragment key={word + index}><span className="inline-block overflow-hidden pb-[.12em] align-bottom"><span data-ai-word className="inline-block">{word}</span></span>{index < words.length - 1 ? " " : null}</Fragment>);
 }
 
-export function SectionHeading({ eyebrow, title, text, displayClass, id }) {
-  return <div data-ai-heading className={`mb-9 grid gap-5 sm:mb-12 lg:items-end lg:gap-16 ${text ? "lg:grid-cols-[1.2fr_.8fr]" : ""}`}><div><div data-ai-reveal><Eyebrow>{eyebrow}</Eyebrow></div><h2 id={id} aria-label={title} className={`${displayClass} mt-5 max-w-[820px] text-[clamp(32px,4.2vw,60px)] leading-[1.04] font-medium tracking-[-.05em]`}><Words text={title} /></h2></div>{text && <p data-ai-reveal className="max-w-[380px] text-sm leading-[1.9] text-sky-950/75 lg:justify-self-end">{text}</p>}</div>;
+export function SectionHeading({ eyebrow, title, text, displayClass, id, light = false }) {
+  return <div data-ai-heading className={`mb-9 grid gap-5 sm:mb-12 lg:items-end lg:gap-16 ${text ? "lg:grid-cols-[1.2fr_.8fr]" : ""}`}><div><div data-ai-reveal><Eyebrow light={light}>{eyebrow}</Eyebrow></div><h2 id={id} aria-label={title} className={`${displayClass} mt-5 max-w-[820px] text-[clamp(32px,4.2vw,60px)] leading-[1.04] font-medium tracking-[-.05em]`}><Words text={title} /></h2></div>{text && <p data-ai-reveal className={`max-w-[380px] text-sm leading-[1.9] lg:justify-self-end ${light ? "text-slate-300" : "text-sky-950/75"}`}>{text}</p>}</div>;
 }

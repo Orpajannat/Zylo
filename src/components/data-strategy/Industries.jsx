@@ -1,18 +1,21 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { industries } from "./strategyData";
-import { container, focus, Icon, SectionHeading, sectionSpace } from "./StrategyUI";
+import { focus, Icon, Section, SectionHeading } from "./StrategyUI";
 
-export default function Industries({ displayClass }) {
+export default function Industries({ displayClass, paused }) {
   const [active, setActive] = useState(0);
   const tabs = useRef(null);
   const panel = useRef(null);
   const industry = industries[active];
   useLayoutEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const context = gsap.context(() => gsap.fromTo(panel.current.querySelectorAll("[data-ds-industry-content]"), { opacity: .3, y: 12 }, { opacity: 1, y: 0, duration: .5, stagger: .04, ease: "power2.out" }));
-    return () => context.revert();
-  }, [active]);
+    if (paused) return;
+    const media = gsap.matchMedia();
+    media.add("(prefers-reduced-motion: no-preference)", () => {
+      gsap.fromTo(panel.current.querySelectorAll("[data-ds-industry-content]"), { opacity: .3, y: 12 }, { opacity: 1, y: 0, duration: .5, stagger: .06, ease: "power2.out" });
+    });
+    return () => media.revert();
+  }, [active, paused]);
 
   const onKeyDown = event => {
     let next;
@@ -24,12 +27,12 @@ export default function Industries({ displayClass }) {
     event.preventDefault(); setActive(next); tabs.current.querySelectorAll('[role="tab"]')[next].focus();
   };
 
-  return <section data-ds-section aria-labelledby="industries-heading" className={`${container} ${sectionSpace}`}>
-    <SectionHeading eyebrow="The question changes by industry" title="Insight in your business context." displayClass={displayClass} id="industries-heading" />
-    <div data-ds-reveal ref={tabs} role="tablist" aria-label="Analytics by industry" onKeyDown={onKeyDown} className="grid grid-cols-2 gap-2 sm:grid-cols-3 xl:flex xl:flex-wrap">{industries.map((item, index) => <button key={item.key} type="button" role="tab" id={`industry-tab-${item.key}`} aria-selected={active === index} aria-controls="industry-panel" tabIndex={active === index ? 0 : -1} onClick={() => setActive(index)} className={`min-h-12 min-w-0 rounded-2xl border px-4 py-3 text-left text-[11px] leading-relaxed font-medium transition-colors sm:text-xs xl:rounded-full ${active === index ? "border-sky-600 bg-sky-600 text-white" : "border-sky-200 bg-white/80 text-sky-800 hover:border-sky-400"} ${focus}`}>{item.label}</button>)}</div>
-    <div ref={panel} data-ds-card id="industry-panel" role="tabpanel" aria-labelledby={`industry-tab-${industry.key}`} tabIndex={0} className={`mt-6 grid min-h-[370px] min-w-0 gap-8 rounded-[30px] border border-white/95 bg-white/85 p-6 backdrop-blur-md sm:p-9 lg:grid-cols-[1fr_1fr] lg:items-center lg:gap-16 lg:p-12 ${focus}`}>
-      <div data-ds-industry-content><p className="text-[10px] font-semibold tracking-[.13em] text-sky-600 uppercase">{industry.label}</p><h3 className={`${displayClass} mt-5 max-w-[560px] text-[clamp(28px,3.6vw,48px)] leading-[1.08] font-medium tracking-[-.045em]`}>{industry.title}</h3><p className="mt-5 max-w-[390px] text-sm leading-[1.8] text-sky-950/70">Start with a focused use case. Connect the information that helps your team act.</p></div>
-      <ul className="space-y-4">{industry.topics.map(topic => <li data-ds-industry-content key={topic} className="flex items-start gap-3 border-b border-sky-100 pb-4 text-sm leading-relaxed text-sky-800 last:border-0 last:pb-0"><Icon name="check" className="mt-0.5 size-4 shrink-0 text-sky-500" />{topic}</li>)}</ul>
+  return <Section data-ds-section aria-labelledby="industries-heading" className="bg-[#0b293e] text-white">
+    <SectionHeading eyebrow="The question changes by industry" title="Insight in your business context." text="Different industries. Different questions. One connected approach to finding the answers." displayClass={displayClass} id="industries-heading" light />
+    <div data-ds-reveal ref={tabs} role="tablist" aria-label="Analytics by industry" onKeyDown={onKeyDown} className="grid grid-cols-2 gap-2 sm:grid-cols-3 xl:flex xl:flex-wrap">{industries.map((item, index) => <button key={item.key} type="button" role="tab" id={`industry-tab-${item.key}`} aria-selected={active === index} aria-controls="industry-panel" tabIndex={active === index ? 0 : -1} onClick={() => setActive(index)} className={`min-h-12 min-w-0 rounded-lg border px-4 py-3 text-left text-[11px] leading-relaxed font-medium transition-colors sm:text-xs ${active === index ? "border-sky-400 bg-sky-400 text-sky-950" : "border-white/20 bg-white/5 text-slate-200 hover:border-sky-400 hover:bg-white/10"} ${focus}`}>{item.label}</button>)}</div>
+    <div ref={panel} data-ds-card id="industry-panel" role="tabpanel" aria-labelledby={`industry-tab-${industry.key}`} tabIndex={0} className={`mt-6 grid min-h-[350px] min-w-0 gap-8 rounded-2xl border border-white/15 bg-[#12364d] p-6 sm:p-9 lg:grid-cols-[1fr_1fr] lg:items-center lg:gap-16 lg:p-12 ${focus}`}>
+      <div data-ds-industry-content><p className="flex items-center gap-3 text-[10px] font-semibold tracking-[.13em] text-sky-300 uppercase"><Icon name="layers" className="size-5" />{industry.label}</p><h3 className={`${displayClass} mt-5 max-w-[560px] text-[clamp(28px,3.6vw,48px)] leading-[1.08] font-medium tracking-[-.045em]`}>{industry.title}</h3><p className="mt-5 max-w-[390px] text-sm leading-[1.8] text-slate-300">Start with a focused use case. Connect the information that helps your team act.</p></div>
+      <ul className="space-y-4">{industry.topics.map(topic => <li data-ds-industry-content key={topic} className="flex items-start gap-3 border-b border-white/10 pb-4 text-sm leading-relaxed text-slate-200 last:border-0 last:pb-0"><Icon name="check" className="mt-0.5 size-4 shrink-0 text-sky-400" />{topic}</li>)}</ul>
     </div>
-  </section>;
+  </Section>;
 }

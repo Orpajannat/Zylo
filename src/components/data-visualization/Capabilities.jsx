@@ -1,5 +1,5 @@
 import { capabilities } from "./visualizationData";
-import { container, Icon, SectionHeading, sectionSpace } from "./VisualUI";
+import { Icon, Section, SectionHeading } from "./VisualUI";
 
 function ChartArt({ type }) {
   return <svg viewBox="0 0 330 150" fill="none" className="h-auto w-full" aria-hidden="true"><path d="M20 130h290M20 20h290" stroke="#e0f2fe" strokeDasharray="2 6" />
@@ -8,5 +8,11 @@ function ChartArt({ type }) {
 }
 
 export default function Capabilities({ displayClass }) {
-  return <section data-dv-section id="visualization-capabilities" tabIndex={-1} aria-labelledby="capabilities-heading" className={`${container} ${sectionSpace} scroll-mt-28 outline-none`}><SectionHeading eyebrow="From the source to the screen" title="A clear view needs a connected foundation." text="Bring data preparation, reporting design, platform setup, and adoption into one visualization journey." displayClass={displayClass} id="capabilities-heading" /><div className="grid gap-5 md:grid-cols-2 sm:gap-6">{capabilities.map(item => <article data-dv-card key={item.key} className="flex min-w-0 flex-col overflow-hidden rounded-[28px] border border-white/95 bg-white/85 p-6 shadow-[0_18px_55px_-35px_#07598555] backdrop-blur-md sm:p-8"><div className="flex items-center justify-between gap-4"><p className="text-[10px] leading-relaxed font-semibold tracking-[.1em] text-sky-700 uppercase">{item.label}</p><Icon name={item.icon} className="size-5 shrink-0 text-sky-500" /></div><div className="mx-auto my-5 w-full max-w-[330px]"><ChartArt type={item.key} /></div><h3 className={`${displayClass} text-[clamp(26px,2.8vw,38px)] leading-[1.1] font-medium tracking-[-.04em] md:min-h-[2.2em]`}>{item.title}</h3><p className="mt-4 max-w-[520px] text-sm leading-[1.85] text-sky-950/75 md:min-h-[3.7em]">{item.text}</p><ul aria-label={`${item.title} focus areas`} className="mt-6 flex flex-wrap gap-2">{item.technologies.map(technology => <li key={technology} className="max-w-full rounded-full border border-sky-100 bg-sky-50/80 px-3 py-1.5 text-[10px] leading-relaxed text-sky-700">{technology}</li>)}</ul></article>)}</div></section>;
+  return <Section data-dv-section id="visualization-capabilities" tabIndex={-1} aria-labelledby="capabilities-heading" className="scroll-mt-28 bg-white outline-none">
+    <SectionHeading eyebrow="From the source to the screen" title="A clear view needs a connected foundation." text="Bring data preparation, reporting design, platform setup, and adoption into one visualization journey." displayClass={displayClass} id="capabilities-heading" />
+    <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">{capabilities.map((item, index) => <article data-dv-card key={item.key} className="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white">
+      <div className={`border-b border-slate-100 p-5 ${index % 2 ? "bg-[#edf8f6]" : "bg-[#edf6fc]"}`}><div className="mb-4 flex items-center justify-between gap-3"><span className="grid size-9 place-items-center rounded-lg border border-sky-200 bg-white"><Icon name={item.icon} className="size-4 text-sky-600" /></span><span className={`${displayClass} text-xl text-sky-800/40`} aria-hidden="true">0{index + 1}</span></div><ChartArt type={item.key} /></div>
+      <div className="flex flex-1 flex-col p-6"><p className="text-[10px] leading-relaxed font-semibold tracking-[.08em] text-sky-700 uppercase">{item.label}</p><h3 className={`${displayClass} mt-3 text-2xl leading-[1.15] font-medium tracking-[-.04em]`}>{item.title}</h3><p className="mt-4 text-sm leading-[1.85] text-sky-950/75">{item.text}</p><ul aria-label={`${item.title} focus areas`} className="mt-auto flex flex-wrap gap-2 pt-6">{item.technologies.map(technology => <li key={technology} className="max-w-full rounded-md border border-slate-200 bg-[#f8fafb] px-2.5 py-1.5 text-[10px] leading-relaxed text-sky-800">{technology}</li>)}</ul></div>
+    </article>)}</div>
+  </Section>;
 }
